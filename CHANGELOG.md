@@ -1,5 +1,15 @@
 # Teknoo Software - Space - Change Log
 
+## [2.6.6] - 2026-11-28
+### Stable Release
+
+#### Security
+- The worker transports sign every message, and refuse a message without a valid signature before reading it
+  (Symfony 8.2)
+
+#### Evolutions
+- Update of Symfony to 8.2.0 and of Scheb 2FA to 8.9.0
+
 ## [2.6.5] - 2026-11-27
 ### Stable Release
 

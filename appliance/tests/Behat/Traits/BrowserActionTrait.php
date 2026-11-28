@@ -29,6 +29,7 @@ use Behat\Gherkin\Node\TableNode;
 use Behat\Step\When;
 use OTPHP\TOTP;
 use PHPUnit\Framework\Assert;
+use Psr\Clock\ClockInterface;
 use Teknoo\East\Common\Object\TOTPAuth;
 use Teknoo\East\Common\Object\User;
 use Teknoo\East\Paas\Infrastructures\Doctrine\Object\ODM\Account;
@@ -213,9 +214,14 @@ trait BrowserActionTrait
     #[When('the user enter a valid TOTP code')]
     public function theUserEnterAValidTotpCode(): void
     {
+        // The clock of the application, the one the 2FA provider checks the code with
+        /** @var ClockInterface $clock */
+        $clock = $this->kernel->getContainer()->get('test.service_container')->get('clock');
+
         $this->submitTotpCode(
             code: TOTP::createFromSecret(
-                secret: (string) $this->recall(TOTPAuth::class)?->getTopSecret()
+                secret: (string) $this->recall(TOTPAuth::class)?->getTopSecret(),
+                clock: $clock,
             )->now()
         );
     }

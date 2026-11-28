@@ -115,3 +115,34 @@ Feature: Web interface to allow users to login
     When the user enter a valid TOTP code
     Then it is redirected to the recovery password page
     And a recovery session is opened
+
+  Scenario Outline: From the UI, a recovery session with its 2FA in progress is refused on the pages of the anonymous visitors
+    Given an account for "My Company" with the account namespace "my-company"
+    And a user, called "Dupont" "Jean" with the "dupont@teknoo.space" with the password "Test2@Test"
+    And the 2FA authentication is enabled for the last user
+    And the platform is booted
+    When a user goes to the recovery request page
+    And it submits the form:
+      | field             | value               |
+      | email_form.email  | dupont@teknoo.space |
+      | email_form._token | <auto>              |
+    Then The client must go to recovery request sent page
+    When the user click on the link in the notification
+    Then it must be redirected to the TOTP code page
+    When it opens the page of the route "<route>"
+    Then it must be redirected to the TOTP code page
+
+    Examples:
+      | route                        |
+      | space_subscription           |
+      | _teknoo_common_user_recovery |
+
+  Scenario: From the UI, a user signing in with its 2FA in progress is refused on the recovery request page
+    Given an account for "My Company" with the account namespace "my-company"
+    And a user, called "Dupont" "Jean" with the "dupont@teknoo.space" with the password "Test2@Test"
+    And the 2FA authentication is enabled for the last user
+    And the platform is booted
+    When the user sign in with "dupont@teknoo.space" and the password "Test2@Test"
+    Then it must be redirected to the TOTP code page
+    When a user goes to the recovery request page
+    Then it must be redirected to the TOTP code page

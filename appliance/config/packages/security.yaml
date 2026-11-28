@@ -98,24 +98,30 @@ security:
         #Account recovery
         - {
             path: '^/account/user/access/recovery',
-            roles: [PUBLIC_ACCESS, ~ROLE_RECOVERY],
             requires_channel: https,
-            allow_if: "!is_authenticated()"
+            allow_if: "is_granted('PUBLIC_ACCESS') and !is_granted('ROLE_RECOVERY') and !is_authenticated()"
         }
-        - { path: '^/my-settings/update-password', roles: [ROLE_USER, ROLE_PENDING, ROLE_RECOVERY], requires_channel: https }
+        - {
+            path: '^/my-settings/update-password',
+            allow_if: "is_granted('ROLE_USER') or is_granted('ROLE_PENDING') or is_granted('ROLE_RECOVERY')",
+            requires_channel: https
+        }
         #Account subscription
         - {
             path: '^/account/subscription',
-            roles: [PUBLIC_ACCESS, ~ROLE_RECOVERY],
             requires_channel: https,
-            allow_if: "!is_authenticated()"
+            allow_if: "is_granted('PUBLIC_ACCESS') and !is_granted('ROLE_RECOVERY') and !is_authenticated()"
         }
         #Account : 2fa
         - { path: '^/2fa/auth', roles: [IS_AUTHENTICATED_2FA_IN_PROGRESS], requires_channel: https }
         #Account : 2fa of a user, also without account (ROLE_PENDING)
-        - { path: '^/2fa/', roles: [ROLE_USER, ROLE_PENDING], requires_channel: https }
+        - {
+            path: '^/2fa/',
+            allow_if: "is_granted('ROLE_USER') or is_granted('ROLE_PENDING')",
+            requires_channel: https
+        }
         #Api : admin area
-        - { path: '^/api/v1/admin', roles: [ROLE_ADMIN, ~ROLE_RECOVERY] }
+        - { path: '^/api/v1/admin', allow_if: "is_granted('ROLE_ADMIN') and !is_granted('ROLE_RECOVERY')" }
         #Api : area of the members of an account, an administrator of Space is never a member of an account
         - {
             path: '^/api/v1/(projects?|account)(/|$)',
@@ -135,9 +141,21 @@ security:
             requires_channel: https
         }
         #Users without account (ROLE_PENDING) : only the dashboard, their settings, the support and the medias
-        - { path: '^/$', roles: [ROLE_USER, ROLE_PENDING], requires_channel: https }
-        - { path: '^/my-settings$', roles: [ROLE_USER, ROLE_PENDING], requires_channel: https }
-        - { path: '^/(contact|media)/', roles: [ROLE_USER, ROLE_PENDING], requires_channel: https }
+        - {
+            path: '^/$',
+            allow_if: "is_granted('ROLE_USER') or is_granted('ROLE_PENDING')",
+            requires_channel: https
+        }
+        - {
+            path: '^/my-settings$',
+            allow_if: "is_granted('ROLE_USER') or is_granted('ROLE_PENDING')",
+            requires_channel: https
+        }
+        - {
+            path: '^/(contact|media)/',
+            allow_if: "is_granted('ROLE_USER') or is_granted('ROLE_PENDING')",
+            requires_channel: https
+        }
         #Default
         - { path: '^/', roles: [ROLE_USER], requires_channel: https }
 

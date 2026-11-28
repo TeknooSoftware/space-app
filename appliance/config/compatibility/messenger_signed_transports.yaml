@@ -1,0 +1,13 @@
+# Loaded by the Kernel from Symfony 8.2, the first version with the `sign` option of a transport.
+# The handlers of these messages require a signature: their transports sign every message.
+framework:
+    messenger:
+        transports:
+            new_task:
+                sign: true
+            execute_job:
+                sign: true
+            history_sent:
+                sign: true
+            job_done:
+                sign: true

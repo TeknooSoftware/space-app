@@ -53,13 +53,16 @@ class GridFSMemoryRepository extends MemoryRepository implements GridFSRepositor
         throw new Exception('not implemented');
     }
 
-    public function uploadFromStream(string $filename, $source, ?UploadOptions $uploadOptions = null)
+    public function uploadFromStream(string $filename, $source, ?UploadOptions $uploadOptions = null): object
     {
         throw new Exception('not implemented');
     }
 
-    public function uploadFromFile(string $source, ?string $filename = null, ?UploadOptions $uploadOptions = null)
-    {
+    public function uploadFromFile(
+        string $source,
+        ?string $filename = null,
+        ?UploadOptions $uploadOptions = null,
+    ): object {
         throw new Exception('not implemented');
     }
 }

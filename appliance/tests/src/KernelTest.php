@@ -25,15 +25,22 @@ declare(strict_types=1);
 
 namespace Teknoo\Space\Tests\Unit\App;
 
+use Composer\InstalledVersions;
 use PHPUnit\Framework\Attributes\CoversClass;
 use Teknoo\Space\App\Kernel;
 use PHPUnit\Framework\TestCase;
 use ReflectionMethod;
 use Symfony\Component\Config\FileLocator;
+use Symfony\Component\Config\Loader\LoaderInterface;
 use Symfony\Component\Routing\Loader\Configurator\RoutingConfigurator;
 use Symfony\Component\Routing\Loader\PhpFileLoader;
 use Symfony\Component\Routing\RouteCollection;
 use Teknoo\East\Foundation\Extension\Manager;
+
+use function array_filter;
+use function array_values;
+use function is_string;
+use function version_compare;
 
 #[CoversClass(Kernel::class)]
 class KernelTest extends TestCase
@@ -58,6 +65,36 @@ class KernelTest extends TestCase
         foreach ($this->buildKernel()->registerBundles() as $bundle) {
             $this->assertIsObject($bundle);
         }
+    }
+
+    public function testRegisterContainerConfigurationLoadsTheOptionsOfTheInstalledSymfony(): void
+    {
+        $resources = [];
+        $loader = $this->createStub(LoaderInterface::class);
+        $loader
+            ->method('load')
+            ->willReturnCallback(
+                static function (mixed $resource) use (&$resources): null {
+                    $resources[] = $resource;
+
+                    return null;
+                }
+            );
+
+        $kernel = $this->buildKernel();
+        $kernel->registerContainerConfiguration($loader);
+
+        $signedTransports = $kernel->getProjectDir() . '/config/compatibility/messenger_signed_transports.yaml';
+        $serializerData = $kernel->getProjectDir() . '/config/compatibility/profiler_serializer_data.yaml';
+        $this->assertFileExists($signedTransports);
+        $this->assertFileExists($serializerData);
+
+        $expected = $serializerData;
+        if (version_compare((string) InstalledVersions::getVersion('symfony/framework-bundle'), '8.2', '>=')) {
+            $expected = $signedTransports;
+        }
+
+        $this->assertSame([$expected], array_values(array_filter($resources, is_string(...))));
     }
 
     public function testConfigureRoutes(): void

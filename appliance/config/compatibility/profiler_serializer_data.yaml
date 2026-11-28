@@ -1,0 +1,11 @@
+# Loaded by the Kernel before Symfony 8.2. Symfony 7.4 disables this data by default and deprecates to leave it so.
+# Symfony 8.1 deprecates the option itself.
+when@dev:
+    framework:
+        profiler:
+            collect_serializer_data: true
+
+when@test:
+    framework:
+        profiler:
+            collect_serializer_data: true

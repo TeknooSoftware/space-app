@@ -68,6 +68,7 @@ appliance/
 │                   #   Symfony/, Twig/, Endroid/, Recipe/ (ProvisioningPlanBowl)
 ├── extensions/     # Mounted extensions — gitignored, each self-contained and self-documented
 ├── config/         # PHP-DI + Symfony config — di.*.php files, env-var driven
+│                   #   compatibility/: options the Kernel loads according to the Symfony version
 ├── features/       # Behat .feature files (NOT in tests/)
 ├── templates/      # Twig templates (.html.twig and api/*.json.twig)
 ├── translations/   # Symfony translation catalogues
