@@ -1,5 +1,13 @@
 # Teknoo Software - Space - Change Log
 
+## [2.7.0-beta2] - Release pending
+### Beta Release
+
+#### Evolutions
+- Passkeys: a user registers passkeys in `/my-settings/passkeys` and signs in with one of them, without email and
+  password. The TOTP code is still asked when the 2FA is enabled. Disabled without `SPACE_PASSKEY_RP_ID`. Requires
+  East Common 4.13 and `web-auth/webauthn-lib`
+
 ## [2.7.0-beta1] - 2026-12-02
 ### Beta Release
 

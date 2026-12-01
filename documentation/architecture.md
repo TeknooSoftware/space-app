@@ -222,6 +222,8 @@ Account (Tenant)
 
 - **OAuth2 Integration**: Third-party authentication support
 - **Multi-Factor Authentication (MFA)**: TOTP-based 2FA with QR code generation
+- **Passkeys**: WebAuthn sign in, without email and password, from East Common (`SPACE_PASSKEY_*`). The TOTP code is
+  still asked after a passkey when the 2FA is enabled
 - **JWT Tokens**: API authentication
 - **Symfony Security**: Role-based access control (ROLE_USER, ROLE_ADMIN, ROLE_PENDING)
 - **Variable Encryption**: RSA/DSA encryption for sensitive persisted variables
