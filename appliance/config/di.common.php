@@ -133,5 +133,9 @@ return [
             'js/app.js',
             'js/space.js',
         ],
+        //Only on the pages of the passkeys, installed in public/bundles by `assets:install`
+        'passkey' => [
+            'bundles/teknooeastcommon/js/passkey.js',
+        ],
     ],
 ];
