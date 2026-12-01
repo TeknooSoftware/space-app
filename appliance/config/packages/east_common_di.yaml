@@ -7,5 +7,6 @@ di_bridge:
         - { priority: 20, file: '%kernel.project_dir%/vendor/teknoo/east-common/infrastructures/di.php' }
         - { priority: 20, file: '%kernel.project_dir%/vendor/teknoo/east-common/infrastructures/flysystem/di.php' }
         - { priority: 20, file: '%kernel.project_dir%/vendor/teknoo/east-common/infrastructures/minify/di.php' }
+        - { priority: 20, file: '%kernel.project_dir%/vendor/teknoo/east-common/infrastructures/webauthn/di.php' }
     import:
         Doctrine\Persistence\ObjectManager: 'doctrine_mongodb.odm.default_document_manager'

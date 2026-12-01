@@ -7950,6 +7950,83 @@
                                     },
                                     "additionalProperties": false
                                 },
+                                "passkey": {
+                                    "$ref": "#/$defs/types/object_null",
+                                    "properties": {
+                                        "provider": {
+                                            "$ref": "#/$defs/types/scalar"
+                                        },
+                                        "remember_me": {
+                                            "$ref": "#/$defs/types/boolean",
+                                            "default": true,
+                                            "deprecated": true,
+                                            "description": "Deprecated since symfony/security-bundle 8.2: Setting the \"security.firewalls..passkey.remember_me.remember_me\" configuration option has no effect and is deprecated. It will be removed in Symfony 9.0."
+                                        },
+                                        "success_handler": {
+                                            "$ref": "#/$defs/types/scalar"
+                                        },
+                                        "failure_handler": {
+                                            "$ref": "#/$defs/types/scalar"
+                                        },
+                                        "check_path": {
+                                            "$ref": "#/$defs/types/scalar",
+                                            "default": "/login_check"
+                                        },
+                                        "use_forward": {
+                                            "$ref": "#/$defs/types/boolean",
+                                            "default": false
+                                        },
+                                        "login_path": {
+                                            "$ref": "#/$defs/types/scalar",
+                                            "default": "/login"
+                                        },
+                                        "credential_parameter": {
+                                            "$ref": "#/$defs/types/scalar",
+                                            "default": "_passkey_credential"
+                                        },
+                                        "csrf_parameter": {
+                                            "$ref": "#/$defs/types/scalar",
+                                            "default": "_csrf_token"
+                                        },
+                                        "csrf_token_id": {
+                                            "$ref": "#/$defs/types/scalar",
+                                            "default": "authenticate"
+                                        },
+                                        "enable_csrf": {
+                                            "$ref": "#/$defs/types/boolean",
+                                            "default": false
+                                        },
+                                        "always_use_default_target_path": {
+                                            "$ref": "#/$defs/types/boolean",
+                                            "default": false
+                                        },
+                                        "default_target_path": {
+                                            "$ref": "#/$defs/types/scalar",
+                                            "default": "/"
+                                        },
+                                        "target_path_parameter": {
+                                            "$ref": "#/$defs/types/scalar",
+                                            "default": "_target_path"
+                                        },
+                                        "use_referer": {
+                                            "$ref": "#/$defs/types/boolean",
+                                            "default": false
+                                        },
+                                        "failure_path": {
+                                            "$ref": "#/$defs/types/scalar",
+                                            "default": null
+                                        },
+                                        "failure_forward": {
+                                            "$ref": "#/$defs/types/boolean",
+                                            "default": false
+                                        },
+                                        "failure_path_parameter": {
+                                            "$ref": "#/$defs/types/scalar",
+                                            "default": "_failure_path"
+                                        }
+                                    },
+                                    "additionalProperties": false
+                                },
                                 "bearer_token": {
                                     "$ref": "#/$defs/types/object_null",
                                     "properties": {

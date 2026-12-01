@@ -34,6 +34,15 @@ space_account_check:
         errorTemplate: '@@TeknooEastCommon/Error/default.html.twig'
         template: '@@TeknooSpace/Account/index.html.twig'
 
+space_account_passkey_check:
+    path: '/account/passkey/check'
+    schemes: ['https']
+    methods: ['POST']
+    defaults:
+        _controller: 'teknoo.east.common.endpoint.static'
+        errorTemplate: '@@TeknooEastCommon/Error/default.html.twig'
+        template: '@@TeknooSpace/Account/index.html.twig'
+
 space_account_settings:
     path: '/account/settings'
     methods: ['GET', 'POST', 'PUT']

@@ -16,6 +16,8 @@ twig:
         oauth:
             enabled: '%env(OAUTH_ENABLED)%'
             type: '%teknoo.space.oauth.server.type%'
+        passkey:
+            rpId: '%env(SPACE_PASSKEY_RP_ID)%'
     paths:
         '%kernel.project_dir%/templates/TeknooSpace': TeknooSpace
 

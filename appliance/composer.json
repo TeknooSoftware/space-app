@@ -111,7 +111,8 @@
         "twig/cssinliner-extra": "^3.26",
         "twig/extra-bundle": "^3.31.0",
         "twig/inky-extra": "^3.26",
-        "twig/twig": "^3.31.1"
+        "twig/twig": "^3.31.1",
+        "web-auth/webauthn-lib": "^5.3.17"
     },
     "require-dev": {
         "behat/behat": "^4.1.1",
