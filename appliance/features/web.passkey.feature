@@ -45,7 +45,12 @@ Feature: Web interface to register passkeys and to sign in with them
     Then it is redirected to the dashboard
     And a passkey session is opened
 
-  Scenario: From the UI, a session opened with a passkey reaches the security pages of the user
+  Scenario: From the UI, the login page gives the button and the script of the passkeys
+    Given the platform is booted
+    When it opens the page of the route "space_account_login"
+    Then the page gives the button and the script of the passkeys
+
+  Scenario Outline: From the UI, a session opened with a passkey reaches the security pages of the user
     Given a user, called "Dupont" "Jean" with the "dupont@teknoo.space" with the password "Test2@Test"
     And the platform is booted
     When the user sign in with "dupont@teknoo.space" and the password "Test2@Test"
@@ -53,11 +58,30 @@ Feature: Web interface to register passkeys and to sign in with them
     And the user logs out
     And the user signs in with its passkey
     Then a passkey session is opened
-    And the user can open the page "space_my_settings"
-    And the user can open the page "space_update_password"
-    And the user can open the page "_teknoo_common_api_keys_manage"
-    And the user can open the page "_teknoo_common_jwt_create"
-    And the user can open the page "_teknoo_common_passkeys_manage"
+    When it opens the page of the route "<route>"
+    Then get a valid web page
+
+    Examples:
+      | route                            |
+      | space_my_settings                |
+      | space_update_password            |
+      | _teknoo_common_2fa_google_enable |
+      | _teknoo_common_api_keys_manage   |
+      | _teknoo_common_jwt_create        |
+      | _teknoo_common_passkeys_manage   |
+
+  Scenario: From the UI, a recovery session can not manage the passkeys
+    Given a user, called "Dupont" "Jean" with the "dupont@teknoo.space" with the password "Test2@Test"
+    And the platform is booted
+    When a user goes to the recovery request page
+    And it submits the form:
+      | field             | value               |
+      | email_form.email  | dupont@teknoo.space |
+      | email_form._token | <auto>              |
+    And the user click on the link in the notification
+    Then a recovery session is opened
+    When it opens the page of the route "_teknoo_common_passkeys_manage"
+    Then the user must have a 403 error
 
   Scenario: From the UI, the password still works with a registered passkey
     Given a user, called "Dupont" "Jean" with the "dupont@teknoo.space" with the password "Test2@Test"

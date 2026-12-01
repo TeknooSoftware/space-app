@@ -207,18 +207,19 @@ trait PasskeyTrait
         Assert::assertInstanceOf(PasskeyAuthenticatedUser::class, $token->getUser());
     }
 
-    #[Then('the user can open the page :route')]
-    public function theUserCanOpenThePage(string $route): void
+    #[Then('the page gives the button and the script of the passkeys')]
+    public function thePageGivesTheButtonAndTheScriptOfThePasskeys(): void
     {
-        $this->executeRequest(method: 'GET', url: $this->getPathFromRoute($route));
-        $this->isAFinalResponse();
-        Assert::assertFalse($this->hasBeenRedirected);
-    }
+        $crawler = $this->createCrawler();
+        Assert::assertCount(1, $crawler->filter('[data-teknoo-passkey-sign-in]'));
+        Assert::assertCount(1, $crawler->filter('#passkey-sign-in-form [data-teknoo-passkey-credential]'));
 
-    #[Then('the user can not open the page :route')]
-    public function theUserCanNotOpenThePage(string $route): void
-    {
-        $this->executeRequest(method: 'GET', url: $this->getPathFromRoute($route));
-        Assert::assertSame(403, $this->response?->getStatusCode());
+        $script = $crawler->filter('script[src*="passkey"]');
+        Assert::assertCount(1, $script);
+
+        //The minifier builds the set `passkey` from the script installed by East Common in public/bundles
+        $this->executeRequest(method: 'GET', url: (string) $script->attr('src'));
+        Assert::assertSame(200, $this->response?->getStatusCode());
+        Assert::assertStringContainsString('data-teknoo-passkey-sign-in', (string) $this->response?->getContent());
     }
 }
