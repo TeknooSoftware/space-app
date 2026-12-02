@@ -6,6 +6,14 @@
 
 {% block bodyClass '' %}
 
+{% block javascript_additonals %}
+    {{ parent() }}
+    {% if passkey.rpId is not empty %}
+        <script nonce="{{ space_nonce() }}"
+                src="{{ path('_teknoo_common_minifier_js_version', {'setName': 'passkey', 'version': assetsVersion}) }}"></script>
+    {% endif %}
+{% endblock %}
+
 {% block pageWrapper %}
     {#  Hero Start  #}
     <section class="bg-home bg-circle-gradiant d-flex align-items-center">
@@ -68,8 +76,31 @@
                             </a>
                         {% endif %}
 
+                        {% if passkey.rpId is not empty %}
+                            <button type="button"
+                                    class="btn btn-soft-primary w-100 text-center mt-2"
+                                    id="passkey-sign-in"
+                                    data-teknoo-passkey-sign-in
+                                    data-options-url="{{ path('_teknoo_common_passkeys_login_options') }}"
+                                    data-form="#passkey-sign-in-form"
+                                    data-error-target="#passkey-error"
+                                    data-error-message="{{ 'teknoo.space.error.passkey.refused'|trans }}">
+                                <i class="ti ti-fingerprint"></i> {{ 'teknoo.space.action.passkey.sign_in'|trans }}
+                            </button>
+                            <div id="passkey-error" class="alert bg-soft-danger fw-medium space-form-error mt-2"
+                                 role="alert" hidden></div>
+                        {% endif %}
+
                         <input type="hidden" name="_csrf_token" value="{{ csrf_token('authenticate') }}">
                     </form>
+                    {% if passkey.rpId is not empty %}
+                        {# Posted by the JS of the passkeys, out of the form of the password #}
+                        <form id="passkey-sign-in-form" action="{{ path('space_account_passkey_check') }}"
+                              method="post" hidden>
+                            <input type="hidden" name="_passkey_credential" data-teknoo-passkey-credential>
+                            <input type="hidden" name="_csrf_token" value="{{ csrf_token('authenticate') }}">
+                        </form>
+                    {% endif %}
                 </div>{# end form #}
             </div> {# end col #}
         </div>{# end row #}

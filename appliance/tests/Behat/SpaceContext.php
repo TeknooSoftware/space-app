@@ -73,6 +73,7 @@ use Teknoo\Space\Tests\Behat\Traits\HistoryReaderTrait;
 use Teknoo\Space\Tests\Behat\Traits\HttpTrait;
 use Teknoo\Space\Tests\Behat\Traits\JwtTrait;
 use Teknoo\Space\Tests\Behat\Traits\KubernetesTrait;
+use Teknoo\Space\Tests\Behat\Traits\PasskeyTrait;
 use Teknoo\Space\Tests\Behat\Traits\NotificationTrait;
 use Teknoo\Space\Tests\Behat\Traits\PersistenceOperationTrait;
 use Teknoo\Space\Tests\Behat\Traits\PersistenceStepsTrait;
@@ -107,6 +108,7 @@ class SpaceContext implements Context
     use JwtTrait;
     use KubernetesTrait;
     use NotificationTrait;
+    use PasskeyTrait;
     use PersistenceOperationTrait;
     use PersistenceStepsTrait;
     use WorkerTrait;

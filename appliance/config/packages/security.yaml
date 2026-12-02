@@ -13,9 +13,11 @@ security:
             id: 'Teknoo\East\CommonBundle\Provider\ThirdPartyAuthenticatedUserProvider'
         with_recovery_access:
             id: 'Teknoo\East\CommonBundle\Provider\RecoveringAccessUserProvider'
+        with_passkey:
+            id: 'Teknoo\East\CommonBundle\Provider\PasskeyAuthenticatedUserProvider'
         normals_providers:
             chain:
-                providers: ['with_password', 'from_third_party']
+                providers: ['with_password', 'from_third_party', 'with_passkey']
         loginlinks_providers:
             chain:
                 providers: ['with_recovery_access', 'with_password']
@@ -76,6 +78,12 @@ security:
                 always_use_default_target_path: false
                 use_referer: true
                 enable_csrf: true
+            passkey:
+                provider: 'with_passkey'
+                check_path: 'space_account_passkey_check'
+                login_path: 'space_account_login'
+                default_target_path: 'space_dashboard'
+                enable_csrf: true
             remember_me:
                 secret: '%env(APP_REMEMBER_SECRET)%'
                 secure: true
@@ -104,6 +112,14 @@ security:
         - {
             path: '^/my-settings/update-password',
             allow_if: "is_granted('ROLE_USER') or is_granted('ROLE_PENDING') or is_granted('ROLE_RECOVERY')",
+            requires_channel: https
+        }
+        #Account : options of a sign in with a passkey, the passkey is the credential
+        - { path: '^/account/passkey/options$', roles: [PUBLIC_ACCESS], requires_channel: https }
+        #Account : passkeys of a user, also without account (ROLE_PENDING), not in a recovery session
+        - {
+            path: '^/my-settings/passkeys',
+            allow_if: "is_granted('ROLE_USER') or is_granted('ROLE_PENDING')",
             requires_channel: https
         }
         #Account subscription

@@ -58,6 +58,11 @@ use function explode;
 use function get_parent_class;
 use function hash;
 use function in_array;
+use function ucwords;
+use function str_starts_with;
+use function str_replace;
+use function lcfirst;
+use function is_object;
 use function is_array;
 use function is_iterable;
 use function key;
@@ -146,6 +151,34 @@ trait PersistenceOperationTrait
             }
 
             return true;
+        }
+
+        // A path through embedded documents, like MongoDB (`authData.passkeys.credential_id`): each part is a field of
+        // the mapping, in snake case, read from the property of the same name in camel case
+        if (str_contains($criteria, '.') && !str_contains($criteria, '.$') && !str_starts_with($criteria, '$')) {
+            $toProperty = static fn (string $field): string => lcfirst(str_replace('_', '', ucwords($field, '_')));
+            [$field, $subCriteria] = explode('.', $criteria, 2);
+            if (!str_contains($subCriteria, '.')) {
+                $subCriteria = $toProperty($subCriteria);
+            }
+
+            if ($roInstance->hasProperty($toProperty($field))) {
+                $subObjectsList = $roInstance->getProperty($toProperty($field))->getValue($object);
+                if (!is_iterable($subObjectsList)) {
+                    $subObjectsList = [$subObjectsList];
+                }
+
+                foreach ($subObjectsList as $subObject) {
+                    if (
+                        is_object($subObject)
+                        && $this->testACriteria($subCriteria, $value, new ReflectionObject($subObject), $subObject)
+                    ) {
+                        return true;
+                    }
+                }
+
+                return false;
+            }
         }
 
         if (str_contains($criteria, '.$')) {

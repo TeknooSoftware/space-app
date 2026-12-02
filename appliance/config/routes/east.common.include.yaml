@@ -33,3 +33,18 @@ _east_common_jwt:
         template: '@@TeknooSpace/User/jwt.form.html.twig'
         tokenTemplate: '@@TeknooSpace/User/jwt.token.html.twig'
         cleanHtml: "%teknoo.space.rendering.clean_html%"
+
+# Passkeys: options of a sign in (JSON), and the page of the passkeys of the user
+_east_common_passkeys_login:
+    resource: '@TeknooEastCommonBundle/config/passkeys_login_routing.yaml'
+    prefix: '/account'
+    schemes: ['https']
+
+_east_common_passkeys:
+    resource: '@TeknooEastCommonBundle/config/passkeys_routing.yaml'
+    prefix: '/my-settings'
+    schemes: ['https']
+    defaults:
+        errorTemplate: '@@TeknooEastCommon/Error/default.html.twig'
+        template: '@@TeknooSpace/User/passkeys.html.twig'
+        cleanHtml: "%teknoo.space.rendering.clean_html%"
