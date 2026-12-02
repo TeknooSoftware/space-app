@@ -1,6 +1,6 @@
 # Teknoo Software - Space - Change Log
 
-## [2.7.0-beta2] - Release pending
+## [2.7.0-beta2] - 2026-12-03
 ### Beta Release
 
 #### Evolutions
