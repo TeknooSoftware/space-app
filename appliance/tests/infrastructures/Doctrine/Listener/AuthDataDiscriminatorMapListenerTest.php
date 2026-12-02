@@ -39,6 +39,8 @@ use Teknoo\East\Common\Object\ApiKeyToken;
 use Teknoo\East\Common\Object\BearerToken;
 use Teknoo\East\Common\Object\BearerTokensAuth;
 use Teknoo\East\Common\Object\MediaMetadata;
+use Teknoo\East\Common\Object\Passkey;
+use Teknoo\East\Common\Object\PasskeysAuth;
 use Teknoo\East\Common\Object\RecoveryAccess;
 use Teknoo\East\Common\Object\StoredPassword;
 use Teknoo\East\Common\Object\ThirdPartyAuth;
@@ -111,6 +113,8 @@ class AuthDataDiscriminatorMapListenerTest extends TestCase
             self::LEGACY_API_KEYS_AUTH => ApiKeysAuth::class,
             BearerToken::class => BearerToken::class,
             BearerTokensAuth::class => BearerTokensAuth::class,
+            Passkey::class => Passkey::class,
+            PasskeysAuth::class => PasskeysAuth::class,
         ];
 
         $map = $metadata->fieldMappings['authData']['discriminatorMap'] ?? [];

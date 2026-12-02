@@ -1,0 +1,103 @@
+{# templates/TeknooSpace/User/passkeys.html.twig #}
+
+{% extends '@TeknooSpace/dashboard.form.html.twig' %}
+
+{% block title %}{{ 'teknoo.space.title.user.passkeys'|trans }} - {% endblock %}
+
+{% block instanceMainTitle %}<i class="ti ti-fingerprint"></i> {{ 'teknoo.space.title.user.passkeys'|trans }}{% endblock %}
+
+{% block breadcrumbListLink %}{{ path('_teknoo_common_passkeys_manage') }}{% endblock %}
+{% block breadcrumbFormTitle %}{{ 'teknoo.space.title.user.passkeys'|trans }}{% endblock %}
+{% block breadcrumInstanceTitle %}{{ space.user }}{% endblock %}
+
+{% block btnSaveLabel %}<i class="ti ti-fingerprint"></i> {{ 'teknoo.space.action.passkeys.add'|trans }}{% endblock %}
+
+{% block javascript_additonals %}
+    {{ parent() }}
+    <script nonce="{{ space_nonce() }}"
+            src="{{ path('_teknoo_common_minifier_js_version', {'setName': 'passkey', 'version': assetsVersion}) }}"></script>
+{% endblock %}
+
+{% block crudFormFields %}
+    <div class="row">
+        <div class="col-12">
+            <h3>{{ 'teknoo.space.title.user.passkeys.new'|trans }}</h3>
+            <p>{{ 'teknoo.space.text.user.passkeys.help'|trans }}</p>
+        </div>
+        {{ form_row(formView.name) }}
+        {{ form_widget(formView.credential, {'attr': {
+            'data-teknoo-passkey-register': '',
+            'data-teknoo-passkey-credential': '',
+            'data-options': passkeyCreationOptions,
+            'data-error-target': '#passkey-error',
+            'data-error-message': 'teknoo.space.error.passkey.refused'|trans,
+        }}) }}
+        <div class="col-12">
+            <div id="passkey-error" class="alert bg-soft-danger fw-medium space-form-error" role="alert" hidden></div>
+        </div>
+    </div>
+{% endblock %}
+
+{% block crudSecondaryForm %}
+    <div class="col-12">
+        <div class="rounded shadow p-4 bg-white mt-4">
+            <div class="row">
+                <div class="col-12">
+                    <h3>{{ 'teknoo.space.title.user.passkeys.list'|trans }}</h3>
+                </div>
+                <div class="col-12 mb-4">
+                    <table class="table mb-0 table-center">
+                        <thead class="bg-light">
+                        <tr>
+                            <th>{{ 'teknoo.space.text.user.passkeys.name'|trans }}</th>
+                            <th>{{ 'teknoo.space.text.user.passkeys.created_at'|trans }}</th>
+                            <th>{{ 'teknoo.space.text.user.passkeys.last_used_at'|trans }}</th>
+                            <th>{{ 'teknoo.space.text.user.passkeys.synced'|trans }}</th>
+                            <th>{{ 'teknoo.space.text.user.passkeys.to_delete'|trans }}</th>
+                        </tr>
+                        </thead>
+                        <tbody>
+                            {% set passkeysAuth = space.user.user.getOneAuthData('Teknoo\\East\\Common\\Object\\PasskeysAuth') %}
+                            {% if passkeysAuth is empty or passkeysAuth.passkeys is empty %}
+                                <tr class="table-row-even">
+                                    <td colspan="5">{{ 'teknoo.space.text.user.passkeys.empty'|trans }}</td>
+                                </tr>
+                            {% else %}
+                                {% for passkey in passkeysAuth.passkeys %}
+                                    <tr {% if loop.index0 is even %}class="table-row-even" {% else %}class="table-row-odd"{% endif %}>
+                                        <td>{{ passkey.name }}</td>
+                                        <td>{{ passkey.createdAt|date('Y M d H:i:s') }}</td>
+                                        {% if passkey.lastUsedAt is empty %}
+                                            <td>{{ 'teknoo.space.text.user.passkeys.never'|trans }}</td>
+                                        {% else %}
+                                            <td>{{ passkey.lastUsedAt|date('Y M d H:i:s') }}</td>
+                                        {% endif %}
+                                        {% if passkey.backedUp %}
+                                            <td>{{ 'teknoo.space.text.user.passkeys.yes'|trans }}</td>
+                                        {% else %}
+                                            <td>{{ 'teknoo.space.text.user.passkeys.no'|trans }}</td>
+                                        {% endif %}
+                                        <td>
+                                            {# A button of the form, with its own action: no nested form #}
+                                            <button type="submit"
+                                                    class="btn btn-link text-primary p-0 passkey-delete"
+                                                    formaction="{{ path('_teknoo_common_passkeys_delete', {'credentialId': passkey.credentialId}) }}"
+                                                    formmethod="post"
+                                                    formnovalidate
+                                                    name="_token"
+                                                    value="{{ csrf_token('teknoo_east_common_passkeys_delete') }}"
+                                                    data-confirm="{{ 'teknoo.space.text.confirm_delete'|trans }}"
+                                                    title="{{ 'teknoo.space.text.user.passkeys.to_delete'|trans }}">
+                                                <span class="mdi mdi-trash-can"></span>
+                                            </button>
+                                        </td>
+                                    </tr>
+                                {% endfor %}
+                            {% endif %}
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+{% endblock %}

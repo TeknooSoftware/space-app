@@ -33,7 +33,7 @@ the variables below; the compose files at the repository root apply this split p
 | `TEKNOO_PAAS_SECURITY_*` (message encryption)                                                                                                                                                                                                                             | public key only                                     | public + private keys                 | public + private keys                     | public + private keys   |
 | `SPACE_PERSISTED_VAR_SECURITY_*`                                                                                                                                                                                                                                          | public key, `AGENT_MODE=0`                          | public + private keys, `AGENT_MODE=1` | no                                        | no                      |
 | `MERCURE_PUBLISH_URL`, `MERCURE_JWT_TOKEN`, `MERCURE_JWT_ISSUER`                                                                                                                                                                                                          | yes                                                 | yes (`NewJob` updates)                | no                                        | no                      |
-| `MERCURE_SUBSCRIBER_URL`, `MERCURE_COOKIE_NAME`, `MAILER_*`, `OAUTH_*`, `SPACE_JWT_*`, `SPACE_VALKEY_*`, `SPACE_2FA_PROVIDER`, `SPACE_SUPPORT_CONTACT`, `SPACE_SHOW_HNC_FIELD`, `SPACE_CODE_*`, `SPACE_SUBSCRIPTION_*`, `SPACE_MAIL_*`, `SPACE_TRUSTED_HOSTS`             | yes                                                 | no                                    | no                                        | no                      |
+| `MERCURE_SUBSCRIBER_URL`, `MERCURE_COOKIE_NAME`, `MAILER_*`, `OAUTH_*`, `SPACE_JWT_*`, `SPACE_VALKEY_*`, `SPACE_2FA_PROVIDER`, `SPACE_PASSKEY_*`, `SPACE_SUPPORT_CONTACT`, `SPACE_SHOW_HNC_FIELD`, `SPACE_CODE_*`, `SPACE_SUBSCRIPTION_*`, `SPACE_MAIL_*`, `SPACE_TRUSTED_HOSTS`             | yes                                                 | no                                    | no                                        | no                      |
 | Clusters catalog (`SPACE_CLUSTER_CATALOG_*` or `SPACE_CLUSTER_NAME`/`TYPE`/`DASHBOARD`/`DASHBOARD_TYPE`, `SPACE_KUBERNETES_MASTER`/`CREATE_TOKEN`/`CA_VALUE`), `SPACE_KUBERNETES_CLIENT_*`, `SPACE_KUBERNETES_ROOT_NAMESPACE`                                             | yes (dashboard, account clusters, namespace naming) | yes                                   | `SPACE_KUBERNETES_CLIENT_*` only          | no                      |
 | `SPACE_DASHBOARD_EXTERNAL_ENABLED`                                                                                                                                                                                                                                        | yes (dashboard relay)                               | no                                    | no                                        | no                      |
 | `SPACE_KUBERNETES_CLUSTER_USE_HNC`, `SPACE_KUBERNETES_REGISTRY_ROOT_NAMESPACE`, `SPACE_KUBERNETES_SECRET_ACCOUNT_TOKEN_WAITING_TIME`, `SPACE_CLUSTER_ISSUER`, `SPACE_OCI_REGISTRY_*`, `SPACE_DC_REGISTRY_*`, `SPACE_NEW_TASK_WAITING_TIME`                                | no                                                  | yes                                   | no                                        | no                      |
@@ -316,6 +316,45 @@ SPACE_SHOW_HNC_FIELD=0
 
 ```bash
 SPACE_2FA_PROVIDER=google
+```
+
+### Passkeys
+
+A user registers passkeys in `/my-settings/passkeys`, then signs in with one of them from the login page, without
+its email and its password. The TOTP code is still asked after a passkey when the 2FA is enabled. Passkeys need
+HTTPS and the domain of Space. Read by the web process only.
+
+#### SPACE_PASSKEY_RP_ID
+
+- **Type**: String (domain)
+- **Optional**: Yes
+- **Default**: empty, the passkeys are disabled (no button, no link, the pages answer an error)
+- **Description**: Domain of Space for the authenticators (the WebAuthn relying party id). A passkey is bound to it
+
+```bash
+SPACE_PASSKEY_RP_ID=space.example.com
+```
+
+#### SPACE_PASSKEY_RP_NAME
+
+- **Type**: String
+- **Optional**: Yes
+- **Default**: `Teknoo Space`
+- **Description**: Name of Space given to the authenticators. Some of them show it beside the passkey
+
+```bash
+SPACE_PASSKEY_RP_NAME="Teknoo Space"
+```
+
+#### SPACE_PASSKEY_ALLOWED_ORIGINS
+
+- **Type**: String (origins, comma separated)
+- **Optional**: Yes
+- **Default**: empty, only `https://<SPACE_PASSKEY_RP_ID>` is accepted
+- **Description**: Origins of the browser accepted for the passkeys, for example a port in development
+
+```bash
+SPACE_PASSKEY_ALLOWED_ORIGINS=https://space.example.com,https://localhost:8443
 ```
 
 ## Session Storage

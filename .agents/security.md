@@ -72,6 +72,19 @@ Backup recovery codes are also generated.
 
 → `documentation/architecture.md#11-security--authentication`
 
+## Passkeys
+
+East Common 4.13 gives the passkeys (WebAuthn): Space only wires them. `security.yaml` has the provider
+`with_passkey` (also in the chain `normals_providers`, which refreshes the sessions) and the key `passkey` of the
+firewall `account_area` (check path `space_account_passkey_check`, CSRF `authenticate`). Its token, `PasskeyToken`,
+is in the `security_tokens` of scheb: the TOTP code is asked after a passkey. `access_control`: the options of a sign
+in (`/account/passkey/options`) are public, the page `/my-settings/passkeys` accepts `ROLE_USER` and `ROLE_PENDING`,
+never a recovery session. The removal of a passkey is a `POST` with the CSRF token
+`teknoo_east_common_passkeys_delete`. Without `SPACE_PASSKEY_RP_ID`, the passkeys are disabled.
+
+Behat cannot run the JS of the browser: `tests/Behat/WebAuthn/VirtualAuthenticator.php` (a copy of the one of East
+Common) answers in its place.
+
 ## SSH Key-Only Auth for Docker-Compose
 
 Docker-compose clusters use SSH key-only authentication (no password). The SSH private key and

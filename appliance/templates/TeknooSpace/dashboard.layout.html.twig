@@ -146,6 +146,16 @@
                                                                 </span>
                                                                 {{ 'teknoo.space.action.2fa'|trans }}
                                                             </a>
+                                                            {% if passkey.rpId is not empty and (is_granted('ROLE_USER') or is_granted('ROLE_PENDING')) %}
+                                                            <a class="dropdown-item text-dark"
+                                                               hreflang="{{ locale }}"
+                                                               href="{{ path('_teknoo_common_passkeys_manage') }}">
+                                                                <span class="mb-0 d-inline-block me-1">
+                                                                    <i class="ti ti-fingerprint"></i>
+                                                                </span>
+                                                                {{ 'teknoo.space.action.passkeys'|trans }}
+                                                            </a>
+                                                            {% endif %}
                                                             {% if is_granted('ROLE_USER') %}
                                                             <a class="dropdown-item text-dark"
                                                                hreflang="{{ locale }}"
