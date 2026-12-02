@@ -7,8 +7,8 @@
 - The query and the body of a request cannot change the view rendered by a page anymore (East Common 4.10.6)
 
 #### Evolutions
-- Documentation of the API for the signed in users: Swagger UI at `/documentation/api`, and the OpenAPI 3.1 document
-  at `/documentation/api/openapi.json`
+- Documentation of the API for the signed in users, linked in the menu of the user: Swagger UI at `/documentation/api`,
+  and the OpenAPI 3.1 document at `/documentation/api/openapi.json`
 - Update of East Foundation to 9.6.0 and of East Common to 4.11.1
 
 ## [2.6.6] - 2026-11-28
