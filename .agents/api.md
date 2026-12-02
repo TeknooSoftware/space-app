@@ -2,6 +2,9 @@
 
 Thin reference for the API layer. **See `documentation/` for full details.**
 
+The OpenAPI document (`/documentation/api/openapi.json`) and Swagger UI (`/documentation/api`) are built by East
+Common from the routes under `/api/`: a route needs no `openapi` option (`documentation/api.md`).
+
 ## Route File Organization
 
 **API v1 routes** (`config/routes/api/v1/`): 9 YAML files across 3 subdirectories. Every file is prefixed

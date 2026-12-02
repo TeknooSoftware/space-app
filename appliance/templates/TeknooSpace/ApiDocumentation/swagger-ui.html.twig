@@ -1,0 +1,18 @@
+{# templates/TeknooSpace/ApiDocumentation/swagger-ui.html.twig #}
+
+{% extends '@TeknooSpace/dashboard.static.html.twig' %}
+
+{% block title %}{{ 'teknoo.space.text.api_documentation'|trans }} - {% endblock %}
+{% block instanceMainTitle %}{{ 'teknoo.space.text.api_documentation'|trans }}{% endblock %}
+{% block breadcrumbListLink %}{{ path('_teknoo_common_openapi_ui') }}{% endblock %}
+{% block breadcrumbListTitle %}{{ 'teknoo.space.text.api_documentation'|trans }}{% endblock %}
+
+{% block mainContent %}
+    {% include '@TeknooEastCommon/OpenApi/swagger-ui.fragment.html.twig' with {
+        openApiUrl: path('_teknoo_common_openapi_document'),
+        swaggerUiCss: '/libs/swagger-ui/swagger-ui.css',
+        swaggerUiJs: '/libs/swagger-ui/swagger-ui-bundle.js',
+        nonce: space_nonce(),
+        deepLinking: false,
+    } only %}
+{% endblock %}
