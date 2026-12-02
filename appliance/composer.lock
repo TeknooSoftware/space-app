@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "2a0330bf13f2754503c3122d19bd6913",
+    "content-hash": "7b9ff49689b9ef2f8ae3c5aaa53c8835",
     "packages": [
         {
             "name": "bacon/bacon-qr-code",
@@ -11179,22 +11179,22 @@
         },
         {
             "name": "teknoo/east-common",
-            "version": "4.11.1",
+            "version": "4.12.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/TeknooSoftware/east-common.git",
-                "reference": "4b6e708f8c63376040908ea0440c97ab166e4119"
+                "reference": "0d6d4573b24c34b13e535c95ba6d805eb67f93c7"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/TeknooSoftware/east-common/zipball/4b6e708f8c63376040908ea0440c97ab166e4119",
-                "reference": "4b6e708f8c63376040908ea0440c97ab166e4119",
+                "url": "https://api.github.com/repos/TeknooSoftware/east-common/zipball/0d6d4573b24c34b13e535c95ba6d805eb67f93c7",
+                "reference": "0d6d4573b24c34b13e535c95ba6d805eb67f93c7",
                 "shasum": ""
             },
             "require": {
                 "php": "^8.4",
                 "php-di/php-di": "^7.1.1",
-                "teknoo/east-foundation": "^9.5.3",
+                "teknoo/east-foundation": "^9.6",
                 "teknoo/immutable": "^3.0.22",
                 "teknoo/recipe": "^7.3",
                 "teknoo/states": "^7.1.12"
@@ -11257,6 +11257,7 @@
                 "symfony/translation-contracts": "^3.6.1",
                 "symfony/twig-bridge": "^6.4.24||^7.4||^8.1",
                 "symfony/twig-bundle": "^6.4.24||^7.4||^8.1",
+                "symfony/type-info": "^7.4||^8.1",
                 "symfony/uid": "^6.4.24||^7.4||^8.1",
                 "symfony/ux-live-component": "^2.32||^3",
                 "symfony/ux-twig-component": "^2.32||^3",
@@ -11272,6 +11273,7 @@
                 "lexik/jwt-authentication-bundle": "Required to create JWT tokens from API keys or from the web form (steps and endpoints `jwt.*`).",
                 "symfony/serializer": "Required to use the Twig filters to render JSON API responses (`east_api_*`).",
                 "symfony/twig-bundle": "Required to use the Twig filters and the templates shipped for JSON API responses.",
+                "symfony/type-info": "Required to describe in the OpenAPI document the `data` of the answers, with the class of the loader.",
                 "symfony/uid": "Required when using the Doctrine ODM User mapping shipped by this library (UUID v7 id generation)."
             },
             "type": "library",
@@ -11327,21 +11329,21 @@
                     "type": "patreon"
                 }
             ],
-            "time": "2026-12-02T09:47:29+00:00",
-            "published-time": "2026-12-02T09:48:17+00:00"
+            "time": "2026-12-02T11:47:41+00:00",
+            "published-time": "2026-12-02T11:48:30+00:00"
         },
         {
             "name": "teknoo/east-common-symfony",
-            "version": "4.11.1",
+            "version": "4.12.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/TeknooSoftware/east-common-symfony.git",
-                "reference": "f7a7029729a1c141eef63f420729154b2363618a"
+                "reference": "7ce6f150156e41bec85ca84cdb2c33e424441018"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/TeknooSoftware/east-common-symfony/zipball/f7a7029729a1c141eef63f420729154b2363618a",
-                "reference": "f7a7029729a1c141eef63f420729154b2363618a",
+                "url": "https://api.github.com/repos/TeknooSoftware/east-common-symfony/zipball/7ce6f150156e41bec85ca84cdb2c33e424441018",
+                "reference": "7ce6f150156e41bec85ca84cdb2c33e424441018",
                 "shasum": ""
             },
             "require": {
@@ -11365,7 +11367,7 @@
                 "symfony/validator": "^6.4.24||^7.4||^8.1",
                 "symfony/yaml": "^6.4.24||^7.4||^8.1",
                 "teknoo/bridge-phpdi-symfony": "^7.2",
-                "teknoo/east-common": "^4.11.1",
+                "teknoo/east-common": "^4.12",
                 "teknoo/east-foundation-symfony": "^9.6",
                 "teknoo/immutable": "^3.0.22",
                 "teknoo/recipe": "^7.3",
@@ -11416,8 +11418,8 @@
                     "type": "patreon"
                 }
             ],
-            "time": "2026-12-02T09:48:43+00:00",
-            "published-time": "2026-12-02T09:49:01+00:00"
+            "time": "2026-12-02T11:49:02+00:00",
+            "published-time": "2026-12-02T11:49:25+00:00"
         },
         {
             "name": "teknoo/east-foundation",
