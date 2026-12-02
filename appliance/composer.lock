@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "ad0f11a7792a1a75413fd76d330e840d",
+    "content-hash": "73b6f06c696640662d638901b375c98c",
     "packages": [
         {
             "name": "bacon/bacon-qr-code",
@@ -4683,6 +4683,68 @@
             },
             "time": "2017-06-07T13:42:47+00:00",
             "published-time": "2017-06-07T13:48:38+00:00"
+        },
+        {
+            "name": "swagger-api/swagger-ui",
+            "version": "v5.36.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/swagger-api/swagger-ui.git",
+                "reference": "d157bfe091710f3a21d4c3be55985293d84b6e57"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/swagger-api/swagger-ui/zipball/d157bfe091710f3a21d4c3be55985293d84b6e57",
+                "reference": "d157bfe091710f3a21d4c3be55985293d84b6e57",
+                "shasum": ""
+            },
+            "type": "library",
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "Apache-2.0"
+            ],
+            "authors": [
+                {
+                    "name": "Anna Bodnia",
+                    "email": "anna.bodnia@gmail.com"
+                },
+                {
+                    "name": "Buu Nguyen",
+                    "email": "buunguyen@gmail.com"
+                },
+                {
+                    "name": "Josh Ponelat",
+                    "email": "jponelat@gmail.com"
+                },
+                {
+                    "name": "Kyle Shockey",
+                    "email": "kyleshockey1@gmail.com"
+                },
+                {
+                    "name": "Robert Barnwell",
+                    "email": "robert@robertismy.name"
+                },
+                {
+                    "name": "Sahar Jafari",
+                    "email": "shr.jafari@gmail.com"
+                }
+            ],
+            "description": " Swagger UI is a collection of HTML, Javascript, and CSS assets that dynamically generate beautiful documentation from a Swagger-compliant API.",
+            "homepage": "http://swagger.io",
+            "keywords": [
+                "api",
+                "documentation",
+                "openapi",
+                "specification",
+                "swagger",
+                "ui"
+            ],
+            "support": {
+                "issues": "https://github.com/swagger-api/swagger-ui/issues",
+                "source": "https://github.com/swagger-api/swagger-ui/tree/v5.36.0"
+            },
+            "time": "2026-11-23T07:25:52+00:00",
+            "published-time": "2026-11-23T07:26:49+00:00"
         },
         {
             "name": "symfony/amqp-messenger",
@@ -11117,22 +11179,22 @@
         },
         {
             "name": "teknoo/east-common",
-            "version": "4.10.5",
+            "version": "4.11.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/TeknooSoftware/east-common.git",
-                "reference": "45d0a5d3141f4e62b24d9ac45c0a8deb280cf359"
+                "reference": "03f6b5cb3a5015acbfa18811392b22081fad7bcb"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/TeknooSoftware/east-common/zipball/45d0a5d3141f4e62b24d9ac45c0a8deb280cf359",
-                "reference": "45d0a5d3141f4e62b24d9ac45c0a8deb280cf359",
+                "url": "https://api.github.com/repos/TeknooSoftware/east-common/zipball/03f6b5cb3a5015acbfa18811392b22081fad7bcb",
+                "reference": "03f6b5cb3a5015acbfa18811392b22081fad7bcb",
                 "shasum": ""
             },
             "require": {
                 "php": "^8.4",
                 "php-di/php-di": "^7.1.1",
-                "teknoo/east-foundation": "^9.4",
+                "teknoo/east-foundation": "^9.5.3",
                 "teknoo/immutable": "^3.0.22",
                 "teknoo/recipe": "^7.3",
                 "teknoo/states": "^7.1.12"
@@ -11265,21 +11327,21 @@
                     "type": "patreon"
                 }
             ],
-            "time": "2026-11-27T11:17:03+00:00",
-            "published-time": "2026-11-27T11:18:22+00:00"
+            "time": "2026-12-02T09:03:16+00:00",
+            "published-time": "2026-12-02T09:14:36+00:00"
         },
         {
             "name": "teknoo/east-common-symfony",
-            "version": "4.10.5",
+            "version": "4.11.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/TeknooSoftware/east-common-symfony.git",
-                "reference": "224ca643050f4a3b9d964cd340f481dcf63e757d"
+                "reference": "3b67538038b108959d1e47fe6a7fc4946d3ed9d1"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/TeknooSoftware/east-common-symfony/zipball/224ca643050f4a3b9d964cd340f481dcf63e757d",
-                "reference": "224ca643050f4a3b9d964cd340f481dcf63e757d",
+                "url": "https://api.github.com/repos/TeknooSoftware/east-common-symfony/zipball/3b67538038b108959d1e47fe6a7fc4946d3ed9d1",
+                "reference": "3b67538038b108959d1e47fe6a7fc4946d3ed9d1",
                 "shasum": ""
             },
             "require": {
@@ -11303,8 +11365,8 @@
                 "symfony/validator": "^6.4.24||^7.4||^8.1",
                 "symfony/yaml": "^6.4.24||^7.4||^8.1",
                 "teknoo/bridge-phpdi-symfony": "^7.2",
-                "teknoo/east-common": "^4.10.5",
-                "teknoo/east-foundation-symfony": "^9.5.3",
+                "teknoo/east-common": "^4.11",
+                "teknoo/east-foundation-symfony": "^9.6",
                 "teknoo/immutable": "^3.0.22",
                 "teknoo/recipe": "^7.3",
                 "teknoo/states": "^7.1.11",
@@ -11354,21 +11416,21 @@
                     "type": "patreon"
                 }
             ],
-            "time": "2026-11-27T11:18:48+00:00",
-            "published-time": "2026-11-27T11:19:05+00:00"
+            "time": "2026-12-02T09:17:59+00:00",
+            "published-time": "2026-12-02T09:18:21+00:00"
         },
         {
             "name": "teknoo/east-foundation",
-            "version": "9.5.3",
+            "version": "9.6.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/TeknooSoftware/east-foundation.git",
-                "reference": "b02f40fccd0e40735ad2fce41d1bafa4000df066"
+                "reference": "f09396755a8aad1e6d433e18f9d7e67e1364ef99"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/TeknooSoftware/east-foundation/zipball/b02f40fccd0e40735ad2fce41d1bafa4000df066",
-                "reference": "b02f40fccd0e40735ad2fce41d1bafa4000df066",
+                "url": "https://api.github.com/repos/TeknooSoftware/east-foundation/zipball/f09396755a8aad1e6d433e18f9d7e67e1364ef99",
+                "reference": "f09396755a8aad1e6d433e18f9d7e67e1364ef99",
                 "shasum": ""
             },
             "require": {
@@ -11460,21 +11522,21 @@
                     "type": "patreon"
                 }
             ],
-            "time": "2026-11-18T21:43:16+00:00",
-            "published-time": "2026-11-18T21:44:17+00:00"
+            "time": "2026-12-01T22:06:32+00:00",
+            "published-time": "2026-12-01T22:09:18+00:00"
         },
         {
             "name": "teknoo/east-foundation-symfony",
-            "version": "9.5.3",
+            "version": "9.6.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/TeknooSoftware/east-foundation-symfony.git",
-                "reference": "eff68b3cd239b0fcfe2d11db31ce07324533a9fc"
+                "reference": "d718f88f385d1229cdf6b7cd873833e5705d7c9e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/TeknooSoftware/east-foundation-symfony/zipball/eff68b3cd239b0fcfe2d11db31ce07324533a9fc",
-                "reference": "eff68b3cd239b0fcfe2d11db31ce07324533a9fc",
+                "url": "https://api.github.com/repos/TeknooSoftware/east-foundation-symfony/zipball/d718f88f385d1229cdf6b7cd873833e5705d7c9e",
+                "reference": "d718f88f385d1229cdf6b7cd873833e5705d7c9e",
                 "shasum": ""
             },
             "require": {
@@ -11490,7 +11552,7 @@
                 "symfony/serializer": "^6.4.24||^7.4||^8.1",
                 "symfony/yaml": "^6.4.24||^7.4||^8.1",
                 "teknoo/bridge-phpdi-symfony": "^7.1.2",
-                "teknoo/east-foundation": "^9.5.3",
+                "teknoo/east-foundation": "^9.6",
                 "teknoo/immutable": "^3.0.22",
                 "teknoo/recipe": "^7.2.2",
                 "teknoo/states": "^7.1.2"
@@ -11539,8 +11601,8 @@
                     "type": "patreon"
                 }
             ],
-            "time": "2026-11-18T21:44:50+00:00",
-            "published-time": "2026-11-18T21:45:15+00:00"
+            "time": "2026-12-01T22:15:44+00:00",
+            "published-time": "2026-12-01T22:16:28+00:00"
         },
         {
             "name": "teknoo/east-paas",

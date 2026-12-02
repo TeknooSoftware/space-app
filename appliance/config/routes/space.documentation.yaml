@@ -1,0 +1,26 @@
+# OpenAPI document of the API of Space, built by East Common from the routes under /api/
+_space_api_documentation_document:
+    resource: '@TeknooEastCommonBundle/config/openapi_document_routing.yaml'
+    prefix: '/documentation/api'
+    schemes: ['https']
+    defaults:
+        openApiTitle: 'Teknoo Space'
+        openApiVersion: '2.6.6'
+        openApiDescription: ''
+        openApiPaths: ['^/api/']
+        openApiSecuritySchemes:
+            bearerAuth:
+                type: 'http'
+                scheme: 'bearer'
+                bearerFormat: 'JWT'
+
+# Page of Swagger UI, in the layout of Space
+_space_api_documentation_ui:
+    resource: '@TeknooEastCommonBundle/config/openapi_ui_routing.yaml'
+    prefix: '/documentation/api'
+    trailing_slash_on_root: false
+    schemes: ['https']
+    defaults:
+        errorTemplate: '@@TeknooEastCommon/Error/default.html.twig'
+        template: '@@TeknooSpace/ApiDocumentation/swagger-ui.html.twig'
+        cleanHtml: "%teknoo.space.rendering.clean_html%"

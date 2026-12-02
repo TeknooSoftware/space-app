@@ -27,6 +27,7 @@
 /phpunitgen.php
 /public/build/css/*
 /public/build/js/*
+/public/libs/swagger-ui/
 /public/test.php
 /tests/Behat/jwt/private.pem
 /tests/Behat/jwt/public.pem
