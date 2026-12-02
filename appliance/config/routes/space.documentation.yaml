@@ -5,7 +5,7 @@ _space_api_documentation_document:
     schemes: ['https']
     defaults:
         openApiTitle: 'Teknoo Space'
-        openApiVersion: '2.6.6'
+        openApiVersion: '2.7.0'
         openApiDescription: ''
         openApiPaths: ['^/api/']
         openApiSecuritySchemes:
