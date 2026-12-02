@@ -5,6 +5,22 @@
 Space provides a RESTful API interface for programmatic access to all platform features. The API uses JWT (JSON Web
 Tokens) for authentication and follows standard HTTP conventions.
 
+## Documentation in Space
+
+A signed in user opens the documentation of the API with the link "API documentation" of its menu, at
+`/documentation/api`: a page of Swagger UI, which reads the OpenAPI 3.1 document `/documentation/api/openapi.json`.
+To try an operation, create a JWT token at `/my-settings/jwt-token` and give it to the button "Authorize".
+
+East Common builds this document from the routes under `/api/`. No route has an option for it:
+
+- the defaults of a route give its operations: the parameters, the body of its form, and its answers;
+- its template and its loader give the `data` of its answer, from the groups of the filter `space_api_*` and the
+  attributes `#[Normalize]` of the class;
+- the class of its object gives the tag and the summary of its operations, like `List Space Project`.
+
+The files of Swagger UI come from the Composer package `swagger-api/swagger-ui`, copied into
+`public/libs/swagger-ui/` by `composer install` and `composer update`.
+
 ## Authentication
 
 ### API Token Authentication

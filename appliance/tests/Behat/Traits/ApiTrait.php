@@ -25,6 +25,7 @@ declare(strict_types=1);
 
 namespace Teknoo\Space\Tests\Behat\Traits;
 
+use Behat\Gherkin\Node\PyStringNode;
 use Behat\Gherkin\Node\TableNode;
 use Behat\Step\Then;
 use Behat\Step\When;
@@ -70,6 +71,7 @@ use function array_slice;
 use function array_values;
 use function end;
 use function explode;
+use function is_array;
 use function json_decode;
 use function json_encode;
 use function str_contains;
@@ -77,6 +79,8 @@ use function str_starts_with;
 use function strlen;
 use function strtolower;
 use function trim;
+
+use const JSON_THROW_ON_ERROR;
 
 /**
  * @copyright Copyright (c) EIRL Richard Déloge (https://deloge.io - richard@deloge.io)
@@ -1028,6 +1032,42 @@ trait ApiTrait
             'application/json',
             $this->response->headers->get('Content-Type'),
         );
+    }
+
+    /**
+     * @param array<int|string, mixed> $expected
+     * @param array<int|string, mixed> $actual
+     */
+    private function assertJsonContains(array $expected, array $actual, string $path): void
+    {
+        foreach ($expected as $key => $value) {
+            Assert::assertArrayHasKey($key, $actual, "Missing key `{$path}.{$key}` in the response");
+
+            if (is_array($value)) {
+                Assert::assertIsArray($actual[$key], "`{$path}.{$key}` must be an array in the response");
+                $this->assertJsonContains($value, $actual[$key], "{$path}.{$key}");
+
+                continue;
+            }
+
+            Assert::assertSame($value, $actual[$key], "Bad value for `{$path}.{$key}` in the response");
+        }
+    }
+
+    #[Then('the JSON response contains:')]
+    public function theJsonResponseContains(PyStringNode $json): void
+    {
+        $expected = json_decode(json: $json->getRaw(), associative: true, flags: JSON_THROW_ON_ERROR);
+        Assert::assertIsArray($expected, 'The expected value is not a JSON object');
+
+        $actual = json_decode(
+            json: (string) $this->response->getContent(),
+            associative: true,
+            flags: JSON_THROW_ON_ERROR,
+        );
+        Assert::assertIsArray($actual, 'The response is not a JSON object');
+
+        $this->assertJsonContains($expected, $actual, '');
     }
 
     #[Then('the serialized success result')]
