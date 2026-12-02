@@ -38,6 +38,7 @@
 /vendor-bin/
 /extensions/*
 /config/reference.php
+/config/schema.json
 /behat.php
 /phpstan.neon
 /phpunit.xml
