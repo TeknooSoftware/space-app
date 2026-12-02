@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "73b6f06c696640662d638901b375c98c",
+    "content-hash": "2a0330bf13f2754503c3122d19bd6913",
     "packages": [
         {
             "name": "bacon/bacon-qr-code",
@@ -11179,16 +11179,16 @@
         },
         {
             "name": "teknoo/east-common",
-            "version": "4.11.0",
+            "version": "4.11.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/TeknooSoftware/east-common.git",
-                "reference": "03f6b5cb3a5015acbfa18811392b22081fad7bcb"
+                "reference": "4b6e708f8c63376040908ea0440c97ab166e4119"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/TeknooSoftware/east-common/zipball/03f6b5cb3a5015acbfa18811392b22081fad7bcb",
-                "reference": "03f6b5cb3a5015acbfa18811392b22081fad7bcb",
+                "url": "https://api.github.com/repos/TeknooSoftware/east-common/zipball/4b6e708f8c63376040908ea0440c97ab166e4119",
+                "reference": "4b6e708f8c63376040908ea0440c97ab166e4119",
                 "shasum": ""
             },
             "require": {
@@ -11327,21 +11327,21 @@
                     "type": "patreon"
                 }
             ],
-            "time": "2026-12-02T09:03:16+00:00",
-            "published-time": "2026-12-02T09:14:36+00:00"
+            "time": "2026-12-02T09:47:29+00:00",
+            "published-time": "2026-12-02T09:48:17+00:00"
         },
         {
             "name": "teknoo/east-common-symfony",
-            "version": "4.11.0",
+            "version": "4.11.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/TeknooSoftware/east-common-symfony.git",
-                "reference": "3b67538038b108959d1e47fe6a7fc4946d3ed9d1"
+                "reference": "f7a7029729a1c141eef63f420729154b2363618a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/TeknooSoftware/east-common-symfony/zipball/3b67538038b108959d1e47fe6a7fc4946d3ed9d1",
-                "reference": "3b67538038b108959d1e47fe6a7fc4946d3ed9d1",
+                "url": "https://api.github.com/repos/TeknooSoftware/east-common-symfony/zipball/f7a7029729a1c141eef63f420729154b2363618a",
+                "reference": "f7a7029729a1c141eef63f420729154b2363618a",
                 "shasum": ""
             },
             "require": {
@@ -11365,7 +11365,7 @@
                 "symfony/validator": "^6.4.24||^7.4||^8.1",
                 "symfony/yaml": "^6.4.24||^7.4||^8.1",
                 "teknoo/bridge-phpdi-symfony": "^7.2",
-                "teknoo/east-common": "^4.11",
+                "teknoo/east-common": "^4.11.1",
                 "teknoo/east-foundation-symfony": "^9.6",
                 "teknoo/immutable": "^3.0.22",
                 "teknoo/recipe": "^7.3",
@@ -11416,8 +11416,8 @@
                     "type": "patreon"
                 }
             ],
-            "time": "2026-12-02T09:17:59+00:00",
-            "published-time": "2026-12-02T09:18:21+00:00"
+            "time": "2026-12-02T09:48:43+00:00",
+            "published-time": "2026-12-02T09:49:01+00:00"
         },
         {
             "name": "teknoo/east-foundation",
