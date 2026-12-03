@@ -16,12 +16,8 @@ select#new_job_envName {
     text-transform: capitalize;
 }
 
-.btn.btn-small {
-    padding: 6px 8px;
-}
-
 .table-row-even td {
-    background-color: #efefef;
+    background-color: var(--bs-tertiary-bg);
 }
 
 .table-row-odd {
@@ -51,11 +47,12 @@ select#new_job_envName {
 }
 
 input[readonly].form-control,textarea[readonly].form-control {
-    background-color: #ced4da !important;
+    background-color: var(--bs-secondary-bg) !important;
+    color: var(--bs-secondary-color);
 }
 
 div.subforms div.subform.cluster-subform .row {
-    border-bottom: 1px #6c757d solid;
+    border-bottom: 2px var(--bs-border-color) solid;
 }
 
 div.subforms div.subform.cluster-subform {
@@ -77,4 +74,24 @@ div.accordion div.accordion-vh-limited {
 
 div.accordion .accordion-button.collapsed + .space-history-refresh {
     display: none;
+}
+
+/* Focused, the skip link shows above the fixed sidebar and the fixed header */
+.space-skip-link:focus {
+    position: fixed;
+    top: 8px;
+    left: 8px;
+    z-index: 2000;
+    padding: .5rem 1rem;
+    background-color: var(--tk-surface);
+    border: var(--tk-line-s) solid var(--tk-ink);
+    border-radius: var(--tk-radius-s);
+    box-shadow: var(--tk-shadow-btn);
+}
+
+/* The name of the environment must stay readable in the narrow column of the dashboard */
+select[data-submit-on-change] {
+    width: max-content;
+    min-width: 100%;
+    max-width: 90vw;
 }
