@@ -347,9 +347,18 @@ body {
   .page-wrapper .page-content .top-header .header-bar .btn {
     white-space: nowrap;
   }
+  /* Only the icon of a button is shown: its label stays in the page for the screen readers. */
   .page-wrapper .page-content .top-header .header-bar > ul .btn:not(.dropdown-toggle) {
-    padding-inline: .75rem;
-    font-size: .875rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: var(--tk-btn-height);
+    height: var(--tk-btn-height);
+    padding: 0;
+    font-size: 0;
+  }
+  .page-wrapper .page-content .top-header .header-bar > ul .btn:not(.dropdown-toggle) i {
+    font-size: 1.25rem;
   }
   .page-wrapper .page-content .top-header .header-bar .logo-icon .small {
     height: 18px;
