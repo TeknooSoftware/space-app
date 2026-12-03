@@ -322,6 +322,21 @@ body {
     display: block;
   }
 }
+/* The two icon buttons of the header are squares, as high as its other buttons. */
+.page-wrapper .page-content .top-header .header-bar .btn.btn-icon,
+.page-wrapper .page-content .top-header .header-bar .dropdown-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--tk-btn-height);
+  height: var(--tk-btn-height);
+}
+
+.page-wrapper .page-content .top-header .header-bar .dropdown-toggle .avatar {
+  width: 28px;
+  height: 28px;
+}
+
 /* On a phone, the actions of the header (a button with a label, the menu of the user) stay on one line. */
 @media (max-width: 575px) {
   .page-wrapper .page-content .top-header .header-bar > ul {
