@@ -15,6 +15,7 @@ space_api_v1_project_new:
         template: '@@TeknooSpace/api/Project/item.json.twig'
         writer: '@Teknoo\Space\Writer\Meta\SpaceProjectWriter'
         clusterCatalog: '@teknoo.space.clusters_catalog'
+        allowEmptyCredentials: true
 
 space_api_v1_project_edit:
     path: '/project/{id}'

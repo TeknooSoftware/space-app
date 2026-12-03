@@ -22,7 +22,7 @@
 {% block mainContent %}
     <div class="row">
         <div class="col-lg-3 mt-4">
-            <div class="card tk-card-main">
+            <div class="card">
                 <div class="card-body">
                     <h5 class="text-md-start text-center mb-0">{{ 'teknoo.space.text.accout.status.subscription_plan'|trans }}</h5>
                     <form>
@@ -43,7 +43,7 @@
         </div>{#end col#}
 
         <div class="col-lg-6 mt-4">
-            <div class="card tk-card-main p-4">
+            <div class="card p-4">
                 <h5 class="mb-0">{{ 'teknoo.space.text.accout.status.quota'|trans }}</h5>
                 <form>
                 {% for quota in subscriptionStatus.quota %}
@@ -91,7 +91,7 @@
         </div>{#end col#}
 
         <div class="col-lg-3 mt-4">
-            <div class="environments card tk-card-main p-4 {% if subscriptionStatus.envsExceeding %} border border-danger{% endif %}">
+            <div class="environments card p-4 {% if subscriptionStatus.envsExceeding %} border border-danger{% endif %}">
                 <h5 class="mb-0{% if subscriptionStatus.envsExceeding %} text-danger{% endif %}">{{ 'teknoo.space.text.accout.status.environments'|trans }}</h5>
                 <form>
                     <div class="row mt-4">
@@ -118,7 +118,7 @@
 
             </div>
 
-            <div class="projects card tk-card-main p-4 mt-4{% if subscriptionStatus.projectsExceeding %} border border-danger{% endif %}">
+            <div class="projects card p-4 mt-4{% if subscriptionStatus.projectsExceeding %} border border-danger{% endif %}">
                 <h5 class="mb-0{% if subscriptionStatus.projectsExceeding %} text-danger{% endif %}">{{ 'teknoo.space.text.accout.status.projects'|trans }}</h5>
                 <form>
                     <div class="row mt-4">

@@ -50,7 +50,7 @@ class PrepareProject
     public function __invoke(
         ManagerInterface $manager,
         Project $projectInstance,
-        AccountRegistry $accountRegistry,
+        ?AccountRegistry $accountRegistry = null,
     ): self {
         $projectInstance->setSourceRepository(
             new GitRepository(
@@ -60,17 +60,19 @@ class PrepareProject
             )
         );
 
-        $projectInstance->setImagesRegistry(
-            new ImageRegistry(
-                $accountRegistry->getRegistryUrl(),
-                new XRegistryAuth(
-                    username: $accountRegistry->getRegistryAccountName(),
-                    password: $accountRegistry->getRegistryPassword(),
-                    auth: $accountRegistry->getRegistryConfigName(),
-                    serverAddress: $accountRegistry->getRegistryUrl(),
+        if (null !== $accountRegistry) {
+            $projectInstance->setImagesRegistry(
+                new ImageRegistry(
+                    $accountRegistry->getRegistryUrl(),
+                    new XRegistryAuth(
+                        username: $accountRegistry->getRegistryAccountName(),
+                        password: $accountRegistry->getRegistryPassword(),
+                        auth: $accountRegistry->getRegistryConfigName(),
+                        serverAddress: $accountRegistry->getRegistryUrl(),
+                    )
                 )
-            )
-        );
+            );
+        }
 
         return $this;
     }

@@ -82,8 +82,8 @@ class UpdateProjectCredentialsFromAccountTest extends TestCase
             ($this->updateProjectCredentialsFromAccount)(
                 new SpaceProject($project),
                 $wallet,
-                $this->createStub(AccountRegistry::class),
                 $this->createStub(ClusterCatalog::class),
+                $this->createStub(AccountRegistry::class),
             )
         );
     }
@@ -131,8 +131,8 @@ class UpdateProjectCredentialsFromAccountTest extends TestCase
             ($this->updateProjectCredentialsFromAccount)(
                 new SpaceProject($project),
                 $wallet,
-                $accountRegistry,
                 $this->createStub(ClusterCatalog::class),
+                $accountRegistry,
             )
         );
     }
@@ -169,8 +169,8 @@ class UpdateProjectCredentialsFromAccountTest extends TestCase
             ($this->updateProjectCredentialsFromAccount)(
                 new SpaceProject($project),
                 $wallet,
-                $accountRegistry,
                 $this->createStub(ClusterCatalog::class),
+                $accountRegistry,
             )
         );
     }
@@ -282,8 +282,8 @@ class UpdateProjectCredentialsFromAccountTest extends TestCase
             ($this->updateProjectCredentialsFromAccount)(
                 new SpaceProject($project),
                 $wallet,
-                $this->createStub(AccountRegistry::class),
                 $clusterCatalog,
+                $this->createStub(AccountRegistry::class),
             )
         );
     }
@@ -372,8 +372,8 @@ class UpdateProjectCredentialsFromAccountTest extends TestCase
             ($this->updateProjectCredentialsFromAccount)(
                 new SpaceProject($project),
                 $wallet,
-                $this->createStub(AccountRegistry::class),
                 $clusterCatalog,
+                $this->createStub(AccountRegistry::class),
             )
         );
     }
@@ -423,8 +423,8 @@ class UpdateProjectCredentialsFromAccountTest extends TestCase
             ($this->updateProjectCredentialsFromAccount)(
                 new SpaceProject($project),
                 $wallet,
-                $this->createStub(AccountRegistry::class),
                 $this->createStub(ClusterCatalog::class),
+                $this->createStub(AccountRegistry::class),
             )
         );
     }
@@ -455,8 +455,8 @@ class UpdateProjectCredentialsFromAccountTest extends TestCase
             ($this->updateProjectCredentialsFromAccount)(
                 new SpaceProject($project),
                 $wallet,
-                $this->createStub(AccountRegistry::class),
                 $this->createStub(ClusterCatalog::class),
+                $this->createStub(AccountRegistry::class),
             )
         );
     }

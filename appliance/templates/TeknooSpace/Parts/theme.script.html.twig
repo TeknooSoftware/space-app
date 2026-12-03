@@ -1,0 +1,21 @@
+{# templates/TeknooSpace/Parts/theme.script.html.twig #}
+{# Day or night before the first paint: the choice of the header button, kept by the browser, else the system. #}
+<script nonce="{{ space_nonce() }}">
+    (function (root) {
+        var mode = null;
+        try {
+            mode = window.localStorage.getItem('space-theme:mode');
+        } catch (e) {
+            mode = null;
+        }
+
+        if ('dark' !== mode && 'light' !== mode) {
+            mode = 'light';
+            if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+                mode = 'dark';
+            }
+        }
+
+        root.setAttribute('data-bs-theme', mode);
+    })(document.documentElement);
+</script>
