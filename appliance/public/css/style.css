@@ -1182,8 +1182,8 @@ footer .footer-list li:last-child {
 }
 
 .features {
-  background-color: var(--bs-card-bg);
-  border: var(--tk-line) solid var(--tk-ink);
+  background-color: var(--tk-surface);
+  border: var(--tk-line-s) solid var(--tk-gris-nuage);
   border-radius: var(--tk-radius-l);
   text-decoration: none;
   /* A long value without a space (an URL in an error message) must stay in the tile */
@@ -1195,7 +1195,7 @@ footer .footer-list li:last-child {
 .features .icon {
   height: 65px;
   width: 65px;
-  border: var(--tk-line-s) solid var(--tk-ink);
+  border: var(--tk-line-s) solid var(--tk-gris-nuage);
   border-radius: var(--tk-radius-m);
   display: -webkit-box;
   display: -ms-flexbox;
@@ -1265,7 +1265,7 @@ footer .footer-list li:last-child {
 }
 
 .bg-overlay-white {
-  background-color: transparent;
+  background-color: rgba(255, 255, 255, 0.5);
 }
 
 .title-heading {
@@ -1558,7 +1558,7 @@ footer .footer-list li:last-child {
 }
 
 .bg-circle-gradiant {
-  background-color: var(--tk-band);
+  background: radial-gradient(circle at 50% 50%, rgba(var(--bs-primary-rgb), 0.1) 0%, rgba(var(--bs-primary-rgb), 0.1) 33.333%, rgba(var(--bs-primary-rgb), 0.3) 33.333%, rgba(var(--bs-primary-rgb), 0.3) 66.666%, rgba(var(--bs-primary-rgb), 0.5) 66.666%, rgba(var(--bs-primary-rgb), 0.5) 99.999%);
 }
 
 /*********************************/
