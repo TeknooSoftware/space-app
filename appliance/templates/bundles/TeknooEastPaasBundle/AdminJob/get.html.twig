@@ -98,7 +98,7 @@
                         'Teknoo\\East\\Paas\\Contracts\\Recipe\\Step\\Job\\DispatchResultInterface' == lastHistory.message
                         and [] == lastHistory.extra.result
                     %}
-                        <div class="alert alert-primary" role="alert">{{ 'teknoo.space.text.admin_job_success'|trans }}</div>
+                        <div class="alert alert-success" role="alert">{{ 'teknoo.space.text.admin_job_success'|trans }}</div>
                     {% else %}
                         <div class="alert alert-danger" role="alert">{{ 'teknoo.space.text.admin_job_failed'|trans }}</div>
                     {% endif %}
