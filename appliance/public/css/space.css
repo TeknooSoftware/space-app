@@ -95,3 +95,23 @@ select[data-submit-on-change] {
     min-width: 100%;
     max-width: 90vw;
 }
+
+/* The ink outlines of the charte are too strong for the application: cards and fields have a soft edge. Plain
+   selectors, so that the focus and the invalid states of a field still win. */
+.card {
+    --bs-card-border-width: var(--tk-line-s);
+    --bs-card-border-color: var(--tk-gris-nuage);
+}
+
+.form-control,
+.form-select,
+.input-group-text {
+    border-color: var(--tk-gris-nuage);
+}
+
+/* The shadow of a main card stays red, in the pale relief tone of the accent */
+:root {
+    --tk-card-slab: var(--tk-lift-card) var(--tk-lift-card) 0 var(--tk-accent-pale);
+    --bs-box-shadow: var(--tk-card-slab);
+    --bs-box-shadow-lg: var(--tk-card-slab);
+}
