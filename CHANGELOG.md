@@ -1,5 +1,12 @@
 # Teknoo Software - Space - Change Log
 
+## [2.7.0-beta4] - 2026-12-03
+### Beta Release
+
+#### Evolutions
+- New look with the theme "System Modern Normandie" of Teknoo, in place of the charte overlay: Bootstrap 5.3.9 and the
+  fonts of the system. A night mode follows the system, and a button of the header forces the day or the night
+
 ## [2.7.0-beta3] - 2026-12-03
 ### Beta Release
 

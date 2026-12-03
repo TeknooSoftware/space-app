@@ -531,30 +531,41 @@ namespaces, not a duplication.
 Custom data mappers in `infrastructures/Symfony/Form/DataMapper/`:
 `AbstractVarsMapper`, `AccountVarsMapper`, `ProjectVarsMapper`.
 
-### Stylesheets and the charte "Normandie"
+### Stylesheets, the theme and the night mode
 
-The web pages follow the graphic charte "Normandie" of Teknoo (red accent, anthracite, Outfit and Figtree fonts,
-outlines and solid shadows, no gradient and no animation). The set `default` of
-`teknoo.east.common.assets.sets.css` (`config/di.common.php`) loads the files in this order, and the order matters:
+The web pages use the theme "System Modern" of Teknoo with its palette "Normandie" (`ui/system.css-x-bootstrap`).
+The `<html>` element of `dashboard.layout.html.twig` and of `Dashboard/server-error.html.twig` has the classes
+`system-modern system-normandie`: only the modern version of the theme is used, with the fonts of the system. The set
+`default` of `teknoo.east.common.assets.sets.css` (`config/di.common.php`) loads the files in this order, and the
+order matters:
 
-1. `libs/bootstrap/css/bootstrap.min.css`: Bootstrap 5.3.8 as published by the project (not the recompiled 5.2.3 of
-   the Landrick theme). The JavaScript bundle of the same version is in `libs/bootstrap/js/`.
-2. `css/teknoo-normandie.css`: the overlay of the charte. It reads the variables of Bootstrap 5.3 and must come
-   right after it. The file is an **identical copy** of
-   `websites/teknoo.git/design/charte-graphique/bootstrap/teknoo-normandie.css`: never edit it here, copy the new
-   version of the charte over it.
+1. `libs/bootstrap/css/bootstrap.min.css`: Bootstrap 5.3.9. The JavaScript bundle of the same version is in
+   `libs/bootstrap/js/`.
+2. `css/bootstrap-system-theme.css`: the theme. It must come right after Bootstrap.
 3. The icon fonts (`materialdesignicons`, `icons.min.css`, `line.css`).
-4. `css/fonts.css`: the `@font-face` of Outfit and Figtree, self-hosted in `public/fonts/` (variable woff2, latin and
-   latin-ext, with their SIL OFL 1.1 licence texts `OFL-*.txt`). No `@import`: the minifier concatenates the
-   files, and a browser ignores an `@import` that is not at the top.
-5. `css/style.css`: the layout of the Landrick theme (sidebar, header, tiles), modified to use the variables of the
-   charte. It also defines again the classes that only the Landrick Bootstrap had (`bg-soft-*`, `btn-soft-*`,
-   `btn-icon`, table helpers), because the extensions use them.
-6. `css/space.css`: the rules of Space only.
+4. `css/style.css`: the layout of the Landrick theme (sidebar, header, tiles), with the variables of the theme. It also
+   defines again the classes that only the Landrick Bootstrap had (`bg-soft-*`, `btn-soft-*`, `btn-icon`, table
+   helpers), because the extensions use them. The secondary, success and danger buttons stay filled, above the soft
+   buttons.
+5. `css/space.css`: the rules of Space, and the components that the theme does not draw (accordion, text of an input
+   group, switch, floating label).
 
-A change of a stylesheet or of a font reaches the browsers only with a new `teknoo.space.assets.version`
+The files of the theme and of Bootstrap are **identical copies** of `css/bootstrap-system-theme.css`,
+`css/bootstrap.min.css` and `js/bootstrap.bundle.min.js` of the theme repository (commit `1a4d620` of `main`). Never
+edit them here: copy the new version over them. The retro fonts of the theme are not copied, the modern version never
+loads them.
+
+The night mode is `data-bs-theme="dark"` on `<html>`. The inline script `Parts/theme.script.html.twig` (with the
+nonce of the Content Security Policy) sets `light` or `dark` before the first paint: the choice kept by the browser
+(`localStorage`, key `space-theme:mode`), else the setting of the system. The button `.space-theme-toggle` of the
+header switches the mode (`public/js/space.js`). A choice equal to the setting of the system is forgotten: the page
+follows the system again. The sidebar is always dark (`data-bs-theme="dark"` on `#sidebar`), and Swagger UI stays on a
+day island. A logo shown by day has the class `logo-light-mode`, a logo shown by night `logo-dark-mode`.
+
+The minifier builds `public/build/css/default.<version>.min.css` only when this file is missing: in development,
+delete it after a change of a stylesheet. A change reaches the browsers only with a new `teknoo.space.assets.version`
 (`config/parameters.yaml`). The other files of Landrick in `public/css/` (`bootstrap*.css`, `colors/`, `*-dark*`,
-`*-rtl*`, `style.min.css`) are not loaded anymore.
+`*-rtl*`, `style.min.css`) are not loaded.
 
 ## Quality Assurance
 
