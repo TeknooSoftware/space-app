@@ -11,12 +11,12 @@
 {% block pageWrapper %}
     {% set formAction = formAction|default(app.request.getPathInfo() ~ "?locale=" ~ app.request.query.get('locale', 'en')) %}
     {#  Hero Start  #}
-    <section class="bg-home bg-circle-gradiant d-flex align-items-center">
+    <section id="contenu" class="bg-home bg-circle-gradiant d-flex align-items-center">
     <div class="bg-overlay bg-overlay-white"></div>
     <div class="container">
         <div class="row">
             <div class="col-12">
-                <div class="p-4 bg-white rounded shadow">
+                <div class="card tk-card-main p-4">
                     {% form_theme formView with ['bootstrap_5_layout.html.twig', '@TeknooSpace/fields.html.twig'] %}
                     {% if formActionRoute is defined and formActionRoute is not empty %}
                         {% set formAction = path(formActionRoute, formActionRouteParams) %}
@@ -41,7 +41,7 @@
                                 </div>
                             </div>
                             <div class="col-6">
-                                <div class="card shadow rounded border-0">
+                                <div class="card tk-card-main">
                                     <div class="card-body container">
                                         <div class="row">
                                             {{ form_row(formView.user.user.firstName) }}
@@ -62,7 +62,7 @@
                                 </div>
                             </div>
                             <div class="col-6">
-                                <div class="card shadow rounded border-0">
+                                <div class="card tk-card-main">
                                     <div class="card-body container">
                                         <div class="row">
                                             {{ form_row(
@@ -86,7 +86,7 @@
                                 </div>
                             </div>{#end col#}
                             <div class="col-12 mt-3">
-                                <div class="card shadow rounded border-0">
+                                <div class="card tk-card-main">
                                     <div class="card-body container">
                                         <div class="row">
                                             <div class="col-12">

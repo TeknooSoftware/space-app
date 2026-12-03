@@ -1,5 +1,14 @@
 # Teknoo Software - Space - Change Log
 
+## [2.7.0-beta3] - 2026-12-03
+### Release pending
+
+#### Evolutions
+- New look following the graphic charte "Normandie": Bootstrap 5.3.8, Outfit and Figtree fonts hosted by Space, a skip
+  link to the content. The classes of the Landrick theme used by the extensions are kept
+- Small screens: below 992 px the actions of a page are above its content, and on a phone the buttons of the header
+  show their icon only
+
 ## [2.7.0-beta2] - 2026-12-03
 ### Beta Release
 

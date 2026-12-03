@@ -31,6 +31,9 @@
     {% endblock %}{# html #}
     {% block body %}
         <body class="{% block bodyClass '' %}">
+        {% block skipLink %}
+            <a class="visually-hidden-focusable space-skip-link" href="#contenu">{{ 'teknoo.space.action.skip_to_content'|trans }}</a>
+        {% endblock %}{# skipLink #}
         {% block pageWrapper %}
             <div class="page-wrapper toggled">
                 {% block leftMenu %}
@@ -40,13 +43,13 @@
                 {% endblock %}{# leftMenu #}
 
                 {% block main %}
-                    <main class="page-content bg-light">
+                    <main id="contenu" class="page-content bg-light">
                         {% block topHeader %}
                             <div class="top-header">
                                 <div class="header-bar d-flex justify-content-between border-bottom">
                                     <div class="d-flex align-items-center">
                                         <a href="#" class="logo-icon me-3">
-                                            <img src="images/logo-light.svg" height="30" class="small" alt="">
+                                            <img src="images/logo-dark.svg" height="30" class="small" alt="">
                                             <span class="big">
                                     <img src="images/logo-dark.svg" height="24" class="logo-light-mode" alt="">
                                     <img src="images/logo-light.svg" height="24" class="logo-dark-mode" alt="">
@@ -81,7 +84,7 @@
                                                                      alt="{{ space.user.user }}">
                                                             {% endif %}
                                                         </button>
-                                                        <div class="dropdown-menu dd-menu dropdown-menu-end bg-white shadow border-0 mt-3 py-3"
+                                                        <div class="dropdown-menu dd-menu dropdown-menu-end mt-3 py-3"
                                                              style="min-width: 200px;">
                                                             <a class="dropdown-item d-flex align-items-center text-dark pb-3"
                                                                hreflang="{{ locale }}"
@@ -90,7 +93,7 @@
                                                                     and space.user.userData is defined
                                                                     and space.user.userData.picture is not empty %}
                                                                     <img src="{{ path('_teknoo_common_media', {"id": space.user.userData.picture.id}) }}"
-                                                                         class="avatar avatar-md-sm rounded-circle border shadow"
+                                                                         class="avatar avatar-md-sm rounded border"
                                                                          alt="{{ space.user.user }}">
                                                                 {% else %}
                                                                     <img src="images/icon/user.svg"
@@ -213,7 +216,7 @@
                         {% endblock %}{# containerFluid #}
 
                         {% block footer %}
-                            <footer class="bg-white shadow py-3">
+                            <footer class="tk-band-dark py-3">
                                 <div class="container-fluid">
                                     <div class="row align-items-center">
                                         <div class="col">
@@ -222,7 +225,7 @@
                                                     <script nonce="{{ space_nonce() }}">document.write(new Date().getFullYear())</script>
                                                     Space by <a href="https://teknoo.software" hreflang="{{ locale }}"
                                                                 title="Go to editor"><img
-                                                                src="images/logo-dark-teknoo.svg" height="14"
+                                                                src="images/logo-light-teknoo.svg" height="14"
                                                                 alt="Teknoo Sofware"></a>.
                                                 </p>
                                             </div>

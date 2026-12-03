@@ -35,8 +35,8 @@
                     "attr":{"action": formAction|default(app.request.getPathInfo() ~ "?locale=" ~ locale) }}) }}
             {% endif %}
             <div class="row">
-            <div class="col-3 mt-4 mt-lg-0 pt-2 pt-lg-0">
-                <div class="card border-0 sidebar sticky-bar rounded shadow bg-white">
+            <div class="col-12 col-lg-3 mt-4 mt-lg-0 pt-2 pt-lg-0">
+                <div class="card tk-card-main sidebar sticky-bar">
                     <div class="card-body">
                         {% block btnExtra '' %}
                         {% if isTranslatable is defined and true == isTranslatable and languagesList is defined %}
@@ -79,15 +79,15 @@
                     </div>
                 </div>
             </div>{# end col #}
-            <div class="col-9">
+            <div class="col-12 col-lg-9 mt-4 mt-lg-0">
                 <div class="row">
                     {% block blockExtra '' %}
 
                     <div class="col-12">
-                        <div class="rounded shadow p-4 bg-white">
+                        <div class="card tk-card-main p-4">
                             {% if objectSaved is defined and objectSaved is not empty %}
                                 {% block alertFormSuccess %}
-                                    <div class="alert bg-soft-success fw-medium space-form-success" role="alert">
+                                    <div class="alert alert-success fw-medium space-form-success" role="alert">
                                         <i class="uil uil-check-circle fs-5 align-middle me-1"></i>
                                         {{ 'teknoo.space.alert.data_saved'|trans }}
                                     </div>

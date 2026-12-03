@@ -24,7 +24,7 @@
 
 {% block crudSecondaryForm %}
     <div class="col-12">
-        <div class="rounded shadow p-4 bg-white mt-4">
+        <div class="card tk-card-main p-4 mt-4">
             <div class="row">
                 <div class="col-12"><h3>{{ 'teknoo.space.title.git'|trans }}</h3></div>
                 {{ form_row(formView.project.sourceRepository.pullUrl, {"largeRow": true}) }}
@@ -42,7 +42,7 @@
         </div>
     </div>
     <div class="col-12">
-        <div class="rounded shadow p-4 bg-white mt-4">
+        <div class="card tk-card-main p-4 mt-4">
             <div class="row">
                 <div class="col-12"><h3>{{ 'teknoo.space.title.image_builder'|trans }}</h3></div>
                 {{ form_row(formView.project.imagesRegistry.apiUrl) }}
@@ -60,7 +60,7 @@
         </div>
     </div>
     <div class="col-12">
-        <div class="rounded shadow p-4 bg-white mt-4">
+        <div class="card tk-card-main p-4 mt-4">
             <div class="row subforms"
                  data-subforms="clusters"
                  data-prototype="{{ form_widget(formView.project.clusters.vars.prototype)|e('html_attr') }}">
