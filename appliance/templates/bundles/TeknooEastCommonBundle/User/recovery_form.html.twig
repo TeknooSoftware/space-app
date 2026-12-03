@@ -8,12 +8,12 @@
 
 {% block pageWrapper %}
     {# Hero Start #}
-    <section class="bg-home bg-circle-gradiant d-flex align-items-center">
+    <section id="contenu" class="bg-home bg-circle-gradiant d-flex align-items-center">
     <div class="bg-overlay bg-overlay-white"></div>
     <div class="container">
         <div class="row">
             <div class="col-12">
-                <div class="card form-signin p-4 rounded shadow">
+                <div class="card tk-card-main form-signin p-4">
                     {% form_theme formView with ['bootstrap_5_layout.html.twig', '@TeknooSpace/fields.html.twig'] %}
                     {{ form_start(formView, {"attr":{"action": app.request.getPathInfo() ~ "?locale=" ~ locale }}) }}
                     <a href="{{ path('space_dashboard') }}">

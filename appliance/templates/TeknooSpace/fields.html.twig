@@ -133,7 +133,7 @@
             <div class="col-1 align-self-center">
                 <div class="form-group">
                     <button type="button"
-                            class="btn btn-icon action-remove btn-small"
+                            class="btn btn-icon action-remove"
                             aria-description="{{ 'teknoo.space.action.delete_item'|trans }}"
                             data-bs-toggle="tooltip"
                             data-bs-placement="bottom"
@@ -156,7 +156,7 @@
             <div class="col-1 align-self-center">
                 <div class="form-group">
                     <button type="button"
-                            class="btn btn-icon action-remove btn-small"
+                            class="btn btn-icon action-remove"
                             aria-description="{{ 'teknoo.space.action.delete_item'|trans }}"
                             data-bs-toggle="tooltip"
                             data-bs-placement="bottom"
@@ -176,7 +176,7 @@
             <div class="col-1 align-self-center">
                 <div class="form-group">
                     <button type="button"
-                            class="btn btn-icon action-remove btn-small"
+                            class="btn btn-icon action-remove"
                             aria-description="{{ 'teknoo.space.action.delete_item'|trans }}"
                             data-bs-toggle="tooltip"
                             data-bs-placement="bottom"
@@ -193,7 +193,7 @@
                         {{ 'teknoo.space.text.variables'|trans }}
                         <button type="button"
                                 data-subforms-id="variables"
-                                class="btn btn-outline-secondary btn-add-subform align-self-center">
+                                class="btn btn-outline-dark btn-add-subform align-self-center">
                             <i class="uil uil-focus-add"></i>
                             {{ 'teknoo.space.action.add_variable'|trans }}
                         </button>
@@ -226,7 +226,7 @@
             <div class="col-1 align-self-center">
                 <div class="form-group">
                     <button type="button"
-                            class="btn btn-icon action-remove btn-small"
+                            class="btn btn-icon action-remove"
                             aria-description="{{ 'teknoo.space.action.delete_item'|trans }}"
                             data-bs-toggle="tooltip"
                             data-bs-placement="bottom"
@@ -246,7 +246,7 @@
             <div class="col-1 align-self-center">
                 <div class="form-group">
                     <button type="button"
-                            class="btn btn-icon action-remove btn-small"
+                            class="btn btn-icon action-remove"
                             aria-description="{{ 'teknoo.space.action.delete_item'|trans }}"
                             data-bs-toggle="tooltip"
                             data-bs-placement="bottom"
@@ -263,7 +263,7 @@
                         {{ 'teknoo.space.text.variables'|trans }}
                         <button type="button"
                                 data-subforms-id="variables"
-                                class="btn btn-outline-secondary btn-add-subform align-self-center">
+                                class="btn btn-outline-dark btn-add-subform align-self-center">
                             <i class="uil uil-focus-add"></i>
                             {{ 'teknoo.space.action.add_variable'|trans }}
                         </button>
@@ -296,7 +296,7 @@
             <div class="col-1 align-self-center">
                 <div class="form-group">
                     <button type="button"
-                            class="btn btn-icon action-remove btn-small"
+                            class="btn btn-icon action-remove"
                             aria-description="{{ 'teknoo.space.action.delete_item'|trans }}"
                             data-bs-toggle="tooltip"
                             data-bs-placement="bottom"
@@ -331,7 +331,7 @@
             <div class="col-1 align-self-center">
                 <div class="form-group">
                     <button type="button"
-                            class="btn btn-icon action-remove btn-small"
+                            class="btn btn-icon action-remove"
                             aria-description="{{ 'teknoo.space.action.delete_item'|trans }}"
                             data-bs-toggle="tooltip"
                             data-bs-placement="bottom"
@@ -362,7 +362,7 @@
                             formnovalidate
                             name="_token"
                             value="{{ csrf_token('teknoo_space_account_task') }}"
-                            class="ml-1 btn btn-icon btn-small disableable-on-update"
+                            class="ml-1 btn btn-icon disableable-on-update"
                             aria-description="{{ 'teknoo.space.action.environment.reinstall'|trans }}"
                             data-bs-toggle="tooltip"
                             data-bs-placement="bottom"
@@ -372,7 +372,7 @@
                     </button>
                     {% endif %}
                     <button type="button"
-                            class="btn btn-icon action-remove btn-small"
+                            class="btn btn-icon action-remove"
                             aria-description="{{ 'teknoo.space.action.delete_item'|trans }}"
                             data-bs-toggle="tooltip"
                             data-bs-placement="bottom"
@@ -392,7 +392,7 @@
             <div class="col-1 align-self-center">
                 <div class="form-group">
                     <button type="button"
-                            class="btn btn-icon action-remove btn-small"
+                            class="btn btn-icon action-remove"
                             aria-description="{{ 'teknoo.space.action.delete_item'|trans }}"
                             data-bs-toggle="tooltip"
                             data-bs-placement="bottom"
@@ -408,7 +408,7 @@
 {%- block form_errors -%}
     {%- if errors|length > 0 -%}
         {%- for error in errors -%}
-            <div class="alert bg-soft-danger fw-medium space-form-error" role="alert">
+            <div class="alert alert-danger fw-medium space-form-error" role="alert">
                 <i class="uil uil-exclamation-octagon fs-5 align-middle me-1"></i> {{ error.message|trans }}
             </div>
         {%- endfor -%}

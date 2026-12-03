@@ -28,7 +28,7 @@
 {% block addsFormButton %}
     <button type="button"
             data-subforms-id="quotas"
-            class="btn btn-outline-secondary btn-full-large btn-add-subform mb-2">
+            class="btn btn-outline-dark btn-full-large btn-add-subform mb-2">
         <i class="uil uil-focus-add"></i>
         {{ 'teknoo.space.action.add_quota'|trans }}
     </button>
@@ -36,7 +36,7 @@
 
 {% block crudSecondaryForm %}
     <div class="col-12">
-        <div class="rounded shadow p-4 bg-white mt-4">
+        <div class="card tk-card-main p-4 mt-4">
             <div class="row subforms"
                  data-subforms="quotas"
                  data-prototype="{{ form_widget(formView.account.quotas.vars.prototype)|e('html_attr') }}">
@@ -50,7 +50,7 @@
         </div>
     </div>
     <div class="col-12">
-        <div class="rounded shadow p-4 bg-white mt-4">
+        <div class="card tk-card-main p-4 mt-4">
             <div class="row">
                 {{ form_row(formView.accountData.legalName, {"largeRow": true}) }}
                 {{ form_row(formView.accountData.streetAddress, {"largeRow": true}) }}
