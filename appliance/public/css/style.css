@@ -2106,10 +2106,12 @@ a.text-primary:hover,
   color: var(--bs-danger-text-emphasis) !important;
 }
 
+/* The secondary button of the charte. The theme also uses the outline-light button on the light page. */
 .btn-soft-primary,
 .btn-soft-secondary,
 .btn-soft-success,
-.btn-soft-light {
+.btn-soft-light,
+.page-content .btn-outline-light {
   --tk-btn-press: var(--tk-lift-btn);
   --bs-btn-box-shadow: var(--tk-btn-slab);
   --bs-btn-color: var(--tk-ink);
@@ -2120,17 +2122,6 @@ a.text-primary:hover,
   --bs-btn-disabled-color: var(--tk-muted);
   --bs-btn-disabled-bg: var(--tk-gris-clair);
   --bs-btn-disabled-border-color: var(--tk-gris-nuage);
-}
-
-/* The theme uses the outline-light button on the light page, where the charte has the anthracite button. On an
-   anthracite field (a band tk-band-dark) the button of the overlay is kept. */
-.page-content .btn-outline-light {
-  --bs-btn-color: var(--tk-on-dark);
-  --bs-btn-bg: var(--tk-ink);
-  --bs-btn-border-color: var(--tk-ink-edge);
-  --bs-btn-box-shadow: var(--tk-btn-ink-slab);
-  --bs-btn-active-color: var(--tk-on-dark);
-  --bs-btn-active-bg: var(--tk-ink);
 }
 
 .btn.btn-icon {
