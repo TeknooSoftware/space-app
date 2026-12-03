@@ -49,8 +49,8 @@ class UpdateProjectCredentialsFromAccount
     public function __invoke(
         SpaceProject $spaceProject,
         AccountWallet $accountWallet,
-        AccountRegistry $accountRegistry,
         ClusterCatalog $clusterCatalog,
+        ?AccountRegistry $accountRegistry = null,
     ): UpdateProjectCredentialsFromAccount {
         $eastProject = $spaceProject->project;
         $eastProject->visit(
@@ -61,7 +61,10 @@ class UpdateProjectCredentialsFromAccount
                     $eastProject,
                     $accountRegistry,
                 ): void {
-                    if (!$imageRegistry instanceof ImageRegistry) {
+                    if (
+                        !$imageRegistry instanceof ImageRegistry
+                        || !$accountRegistry instanceof AccountRegistry
+                    ) {
                         return;
                     }
 
