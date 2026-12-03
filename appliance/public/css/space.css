@@ -115,3 +115,9 @@ select[data-submit-on-change] {
     --bs-box-shadow: var(--tk-card-slab);
     --bs-box-shadow-lg: var(--tk-card-slab);
 }
+
+/* The theme button of the header shows the moon by day and the sun by night */
+html[data-bs-theme="dark"] .space-theme-icon-dark,
+html:not([data-bs-theme="dark"]) .space-theme-icon-light {
+    display: none;
+}

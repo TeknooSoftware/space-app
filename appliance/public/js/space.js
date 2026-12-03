@@ -30,7 +30,83 @@ function refreshClusterSubForm(subform) {
   });
 }
 
+// Day or night: the choice of the header button, kept by the browser, else the setting of the system. The inline
+// script of the head sets the same mode before the first paint.
+const spaceThemeKey = 'space-theme:mode';
+
+function spaceSystemTheme() {
+  if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
+    return 'dark';
+  }
+
+  return 'light';
+}
+
+function spaceStoredTheme() {
+  let mode = null;
+  try {
+    mode = window.localStorage.getItem(spaceThemeKey);
+  } catch (e) {
+    return null;
+  }
+
+  if ('dark' === mode || 'light' === mode) {
+    return mode;
+  }
+
+  return null;
+}
+
+// The button names the mode it switches to
+function spaceApplyTheme(mode) {
+  document.documentElement.setAttribute('data-bs-theme', mode);
+  document.querySelectorAll('.space-theme-toggle').forEach(function (button) {
+    let label = button.dataset.labelDark;
+    if ('dark' === mode) {
+      label = button.dataset.labelLight;
+    }
+
+    button.setAttribute('aria-label', label);
+    button.setAttribute('title', label);
+  });
+}
+
+// A choice equal to the system is forgotten: the page follows the system again
+function spaceToggleTheme() {
+  let mode = 'dark';
+  if ('dark' === document.documentElement.getAttribute('data-bs-theme')) {
+    mode = 'light';
+  }
+
+  try {
+    if (mode === spaceSystemTheme()) {
+      window.localStorage.removeItem(spaceThemeKey);
+    } else {
+      window.localStorage.setItem(spaceThemeKey, mode);
+    }
+  } catch (e) {
+    // The browser keeps nothing: the mode lasts until the next page
+  }
+
+  spaceApplyTheme(mode);
+}
+
 document.addEventListener("DOMContentLoaded",function () {
+  spaceApplyTheme(spaceStoredTheme() ?? spaceSystemTheme());
+
+  window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', function () {
+    if (null === spaceStoredTheme()) {
+      spaceApplyTheme(spaceSystemTheme());
+    }
+  });
+
+  // Another tab changed the choice
+  window.addEventListener('storage', function (event) {
+    if (spaceThemeKey === event.key) {
+      spaceApplyTheme(spaceStoredTheme() ?? spaceSystemTheme());
+    }
+  });
+
   // The Content Security Policy blocks inline handlers like `onclick`: links to confirm define `data-confirm`
   document.addEventListener('click', function (event) {
     let link = event.target.closest('[data-confirm]');
@@ -48,6 +124,12 @@ document.addEventListener("DOMContentLoaded",function () {
   document.addEventListener('click',function (event) {
     let button = event.target.closest('button');
     if (!button) {
+      return false;
+    }
+
+    if (button.classList.contains('space-theme-toggle')) {
+      spaceToggleTheme();
+
       return false;
     }
 
