@@ -531,6 +531,31 @@ namespaces, not a duplication.
 Custom data mappers in `infrastructures/Symfony/Form/DataMapper/`:
 `AbstractVarsMapper`, `AccountVarsMapper`, `ProjectVarsMapper`.
 
+### Stylesheets and the charte "Normandie"
+
+The web pages follow the graphic charte "Normandie" of Teknoo (red accent, anthracite, Outfit and Figtree fonts,
+outlines and solid shadows, no gradient and no animation). The set `default` of
+`teknoo.east.common.assets.sets.css` (`config/di.common.php`) loads the files in this order, and the order matters:
+
+1. `libs/bootstrap/css/bootstrap.min.css`: Bootstrap 5.3.8 as published by the project (not the recompiled 5.2.3 of
+   the Landrick theme). The JavaScript bundle of the same version is in `libs/bootstrap/js/`.
+2. `css/teknoo-normandie.css`: the overlay of the charte. It reads the variables of Bootstrap 5.3 and must come
+   right after it. The file is an **identical copy** of
+   `websites/teknoo.git/design/charte-graphique/bootstrap/teknoo-normandie.css`: never edit it here, copy the new
+   version of the charte over it.
+3. The icon fonts (`materialdesignicons`, `icons.min.css`, `line.css`).
+4. `css/fonts.css`: the `@font-face` of Outfit and Figtree, self-hosted in `public/fonts/` (variable woff2, latin and
+   latin-ext, with their SIL OFL 1.1 licence texts `OFL-*.txt`). No `@import`: the minifier concatenates the
+   files, and a browser ignores an `@import` that is not at the top.
+5. `css/style.css`: the layout of the Landrick theme (sidebar, header, tiles), modified to use the variables of the
+   charte. It also defines again the classes that only the Landrick Bootstrap had (`bg-soft-*`, `btn-soft-*`,
+   `btn-icon`, table helpers), because the extensions use them.
+6. `css/space.css`: the rules of Space only.
+
+A change of a stylesheet or of a font reaches the browsers only with a new `teknoo.space.assets.version`
+(`config/parameters.yaml`). The other files of Landrick in `public/css/` (`bootstrap*.css`, `colors/`, `*-dark*`,
+`*-rtl*`, `style.min.css`) are not loaded anymore.
+
 ## Quality Assurance
 
 ### Running QA Checks

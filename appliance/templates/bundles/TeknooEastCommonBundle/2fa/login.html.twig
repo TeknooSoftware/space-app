@@ -7,12 +7,12 @@
 {% block bodyClass '' %}
 
 {% block pageWrapper %}
-    <section class="bg-home bg-circle-gradiant d-flex align-items-center">
+    <section id="contenu" class="bg-home bg-circle-gradiant d-flex align-items-center">
     <div class="bg-overlay bg-overlay-white"></div>
     <div class="container">
         <div class="row">
             <div class="col-12">
-                <div class="form-signin p-4 bg-white rounded shadow">
+                <div class="form-signin card tk-card-main p-4">
                     {# Authentication errors #}
                     {% if authenticationError %}
                         <p id="2fa-error" class="text-center">

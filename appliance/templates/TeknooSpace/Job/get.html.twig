@@ -61,8 +61,8 @@
 
 {% block formParentBlock %}
     <div class="row">
-        <div class="col-3 mt-4 mt-lg-0 pt-2 pt-lg-0">
-            <div class="card border-0 sidebar sticky-bar rounded shadow bg-white">
+        <div class="col-12 col-lg-3 mt-4 mt-lg-0 pt-2 pt-lg-0">
+            <div class="card tk-card-main sidebar sticky-bar">
                 <div class="card-body">
                     <div class="widget">
                         {% if jobInstance.project is not empty %}
@@ -97,7 +97,7 @@
                 </div>
             </div>
         </div>{# end col #}
-        <div class="col-9">
+        <div class="col-12 col-lg-9 mt-4 mt-lg-0">
             {% set lastHistory = jobInstance.history %}
             {% if lastHistory is empty %}
                 <div class="alert alert-secondary" role="alert">{{ 'teknoo.space.text.job_not_started'|trans }}</div>
@@ -115,7 +115,7 @@
                     {% endif %}
                 {% endif %}
             {% endif %}
-            <div class="table-responsive bg-white shadow rounded">
+            <div class="table-responsive card tk-card-main">
                 <table class="table table-fixed mb-0 table-center">
                     {% block listTableHeader %}
                         <thead class="bg-light">
