@@ -120,10 +120,17 @@ select[data-submit-on-change] {
     outline-offset: -2px;
 }
 
+/* The dark edge of the fields of the theme is too strong for the application: a field has the pale edge of
+   Bootstrap. The hover, the focus and the validation states of the theme still win. */
+.system-modern .form-control,
+.system-modern .form-select {
+    border-color: var(--bs-border-color);
+}
+
 /* Nor the text of an input group: it takes the ground, the edge and the radius of a field */
 .input-group-text {
     background-color: var(--sm-field-bg);
-    border-color: var(--sm-field-border);
+    border-color: var(--bs-border-color);
     border-radius: var(--sm-r-md);
     color: var(--sm-ink-2);
 }
