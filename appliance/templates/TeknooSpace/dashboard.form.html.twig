@@ -36,7 +36,7 @@
             {% endif %}
             <div class="row">
             <div class="col-12 col-lg-3 mt-4 mt-lg-0 pt-2 pt-lg-0">
-                <div class="card tk-card-main sidebar sticky-bar">
+                <div class="card sidebar sticky-bar">
                     <div class="card-body">
                         {% block btnExtra '' %}
                         {% if isTranslatable is defined and true == isTranslatable and languagesList is defined %}
@@ -84,11 +84,10 @@
                     {% block blockExtra '' %}
 
                     <div class="col-12">
-                        <div class="card tk-card-main p-4">
+                        <div class="card p-4">
                             {% if objectSaved is defined and objectSaved is not empty %}
                                 {% block alertFormSuccess %}
                                     <div class="alert alert-success fw-medium space-form-success" role="alert">
-                                        <i class="uil uil-check-circle fs-5 align-middle me-1"></i>
                                         {{ 'teknoo.space.alert.data_saved'|trans }}
                                     </div>
                                 {% endblock %}

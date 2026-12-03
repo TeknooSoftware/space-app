@@ -115,11 +115,10 @@ return [
     'teknoo.east.common.assets.sets.css' => [
         'default' => [
             'libs/bootstrap/css/bootstrap.min.css',
-            'css/teknoo-normandie.css',
+            'css/bootstrap-system-theme.css',
             'libs/@mdi/font/css/materialdesignicons.min.css',
             'css/icons.min.css',
             'libs/@iconscout/unicons/css/line.css',
-            'css/fonts.css',
             'css/style.css',
             'css/space.css',
         ],

@@ -68,6 +68,7 @@ space_project_new:
         template: '@@TeknooSpace/Project/new.html.twig'
         writer: '@Teknoo\Space\Writer\Meta\SpaceProjectWriter'
         clusterCatalog: '@teknoo.space.clusters_catalog'
+        allowEmptyCredentials: true
 
 space_project_delete:
     path: '/project/{id}/delete'
