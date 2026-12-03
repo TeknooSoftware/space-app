@@ -1,7 +1,7 @@
 # Teknoo Software - Space - Change Log
 
 ## [2.7.0-beta3] - 2026-12-03
-### Release pending
+### Beta Release
 
 #### Evolutions
 - New look following the graphic charte "Normandie": Bootstrap 5.3.8, Outfit and Figtree fonts hosted by Space, a skip
