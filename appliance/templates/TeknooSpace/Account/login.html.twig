@@ -21,7 +21,7 @@
     <div class="container">
         <div class="row">
             <div class="col-12">
-                <div class="form-signin card tk-card-main p-4">
+                <div class="form-signin card p-4">
                     {% set authenticationError = authenticationUtils.getLastAuthenticationError(true) %}
                     <form action="{{ path('space_account_check') }}" method="post" class="">
                         <a href="{{ path('space_dashboard') }}">
@@ -35,7 +35,7 @@
                         <h5 class="mb-3 text-center">{{ 'teknoo.space.text.login'|trans }}</h5>
                         {% if authenticationError %}
                             <div class="alert alert-danger fw-medium space-form-error" role="alert">
-                                <i class="uil uil-exclamation-octagon fs-5 align-middle me-1"></i> <span
+                                <span
                                         id="login-error">{{ authenticationError.message|trans }}</span>
                             </div>
                         {% endif %}
@@ -61,11 +61,11 @@
                             </div>
                             <p class="forgot-pass mb-0">
                                 <a href="{{ path('_teknoo_common_user_recovery') }}"
-                                   class="text-dark small fw-bold">{{ 'teknoo.space.action.forgot_password'|trans }}</a>
+                                   class="text-body-emphasis small fw-bold">{{ 'teknoo.space.action.forgot_password'|trans }}</a>
                             </p>
                             <p class="forgot-pass mb-0">
                                 <a href="{{ path('space_subscription') }}"
-                                   class="text-dark small fw-bold">{{ 'teknoo.space.action.subscribe'|trans }}</a>
+                                   class="text-body-emphasis small fw-bold">{{ 'teknoo.space.action.subscribe'|trans }}</a>
                             </p>
                         </div>
 

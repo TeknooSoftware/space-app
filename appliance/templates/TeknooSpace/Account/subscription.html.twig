@@ -16,7 +16,7 @@
     <div class="container">
         <div class="row">
             <div class="col-12">
-                <div class="card tk-card-main p-4">
+                <div class="card p-4">
                     {% form_theme formView with ['bootstrap_5_layout.html.twig', '@TeknooSpace/fields.html.twig'] %}
                     {% if formActionRoute is defined and formActionRoute is not empty %}
                         {% set formAction = path(formActionRoute, formActionRouteParams) %}
@@ -44,7 +44,7 @@
                                 </div>
                             </div>
                             <div class="col-6">
-                                <div class="card tk-card-main">
+                                <div class="card">
                                     <div class="card-body container">
                                         <div class="row">
                                             {{ form_row(formView.user.user.firstName) }}
@@ -65,7 +65,7 @@
                                 </div>
                             </div>
                             <div class="col-6">
-                                <div class="card tk-card-main">
+                                <div class="card">
                                     <div class="card-body container">
                                         <div class="row">
                                             {{ form_row(
@@ -89,7 +89,7 @@
                                 </div>
                             </div>{#end col#}
                             <div class="col-12 mt-3">
-                                <div class="card tk-card-main">
+                                <div class="card">
                                     <div class="card-body container">
                                         <div class="row">
                                             <div class="col-12">
@@ -103,11 +103,11 @@
 
                                             <div class="mx-auto">
                                                 <p class="mb-0 mt-3 text-center">
-                                                    <small class="text-dark me-2">
+                                                    <small class="text-body-emphasis me-2">
                                                         {{ 'teknoo.space.text.already_have_account'|trans }}
                                                     </small>
                                                     <a href="{{ path('space_account_login') }}"
-                                                       class="text-dark fw-bold">
+                                                       class="text-body-emphasis fw-bold">
                                                         {{ 'teknoo.space.text.sign_in'|trans }}
                                                     </a>
                                                 </p>

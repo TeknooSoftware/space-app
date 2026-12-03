@@ -409,7 +409,7 @@
     {%- if errors|length > 0 -%}
         {%- for error in errors -%}
             <div class="alert alert-danger fw-medium space-form-error" role="alert">
-                <i class="uil uil-exclamation-octagon fs-5 align-middle me-1"></i> {{ error.message|trans }}
+                {{ error.message|trans }}
             </div>
         {%- endfor -%}
     {%- endif -%}

@@ -102,7 +102,7 @@
                                                         </button>
                                                         <div class="dropdown-menu dd-menu dropdown-menu-end mt-3 py-3"
                                                              style="min-width: 200px;">
-                                                            <a class="dropdown-item d-flex align-items-center text-dark pb-3"
+                                                            <a class="dropdown-item d-flex align-items-center pb-3"
                                                                hreflang="{{ locale }}"
                                                                href="{{ path('space_my_settings') }}">
                                                                 {% if space.user is defined
@@ -130,7 +130,7 @@
                                                                     {% endif %}
                                                                 </div>
                                                             </a>
-                                                            <a class="dropdown-item text-dark"
+                                                            <a class="dropdown-item"
                                                                hreflang="{{ locale }}"
                                                                href="{{ path('space_dashboard') }}">
                                                                 <span class="mb-0 d-inline-block me-1">
@@ -138,7 +138,7 @@
                                                                 </span>
                                                                 {{ 'teknoo.space.action.dashboard'|trans }}
                                                             </a>
-                                                            <a class="dropdown-item text-dark"
+                                                            <a class="dropdown-item"
                                                                hreflang="{{ locale }}"
                                                                href="{{ path('space_my_settings') }}">
                                                                 <span class="mb-0 d-inline-block me-1">
@@ -147,7 +147,7 @@
                                                                 {{ 'teknoo.space.action.my-settings'|trans }}
                                                             </a>
                                                             {% if space.account is defined and space.account is not empty %}
-                                                                <a class="dropdown-item text-dark"
+                                                                <a class="dropdown-item"
                                                                    hreflang="{{ locale }}"
                                                                    href="{{ path('space_account_settings') }}">
                                                                     <span class="mb-0 d-inline-block me-1">
@@ -157,7 +157,7 @@
                                                                 </a>
                                                             {% endif %}
                                                             <div class="dropdown-divider border-top"></div>
-                                                            <a class="dropdown-item text-dark"
+                                                            <a class="dropdown-item"
                                                                hreflang="{{ locale }}"
                                                                href="{{ path(space_2fa_route_finder(app.user, 'enable')) }}">
                                                                 <span class="mb-0 d-inline-block me-1">
@@ -166,7 +166,7 @@
                                                                 {{ 'teknoo.space.action.2fa'|trans }}
                                                             </a>
                                                             {% if passkey.rpId is not empty and (is_granted('ROLE_USER') or is_granted('ROLE_PENDING')) %}
-                                                            <a class="dropdown-item text-dark"
+                                                            <a class="dropdown-item"
                                                                hreflang="{{ locale }}"
                                                                href="{{ path('_teknoo_common_passkeys_manage') }}">
                                                                 <span class="mb-0 d-inline-block me-1">
@@ -176,7 +176,7 @@
                                                             </a>
                                                             {% endif %}
                                                             {% if is_granted('ROLE_USER') %}
-                                                            <a class="dropdown-item text-dark"
+                                                            <a class="dropdown-item"
                                                                hreflang="{{ locale }}"
                                                                href="{{ path('_teknoo_common_jwt_create') }}">
                                                                 <span class="mb-0 d-inline-block me-1">
@@ -184,7 +184,7 @@
                                                                 </span>
                                                                 {{ 'teknoo.space.action.jwt'|trans }}
                                                             </a>
-                                                            <a class="dropdown-item text-dark"
+                                                            <a class="dropdown-item"
                                                                hreflang="{{ locale }}"
                                                                href="{{ path('_teknoo_common_api_keys_manage') }}">
                                                                 <span class="mb-0 d-inline-block me-1">
@@ -196,7 +196,7 @@
                                                             {{ space_extension('space_top_header_menu') }}
                                                             {% if is_granted('ROLE_USER') %}
                                                                 <div class="dropdown-divider border-top"></div>
-                                                                <a class="dropdown-item text-dark"
+                                                                <a class="dropdown-item"
                                                                    hreflang="{{ locale }}"
                                                                    href="{{ path('_teknoo_common_openapi_ui') }}">
                                                                     <span class="mb-0 d-inline-block me-1">
@@ -206,7 +206,7 @@
                                                                 </a>
                                                             {% endif %}
                                                             <div class="dropdown-divider border-top"></div>
-                                                            <a class="dropdown-item text-dark"
+                                                            <a class="dropdown-item"
                                                                hreflang="{{ locale }}"
                                                                href="{{ path('space_account_logout') }}">
                                                                 <span class="mb-0 d-inline-block me-1">
@@ -232,7 +232,7 @@
                         {% endblock %}{# containerFluid #}
 
                         {% block footer %}
-                            <footer class="tk-band-dark py-3">
+                            <footer class="py-3">
                                 <div class="container-fluid">
                                     <div class="row align-items-center">
                                         <div class="col">

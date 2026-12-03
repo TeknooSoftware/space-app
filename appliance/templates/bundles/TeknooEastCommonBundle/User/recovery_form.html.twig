@@ -13,7 +13,7 @@
     <div class="container">
         <div class="row">
             <div class="col-12">
-                <div class="card tk-card-main form-signin p-4">
+                <div class="card form-signin p-4">
                     {% form_theme formView with ['bootstrap_5_layout.html.twig', '@TeknooSpace/fields.html.twig'] %}
                     {{ form_start(formView, {"attr":{"action": app.request.getPathInfo() ~ "?locale=" ~ locale }}) }}
                     <a href="{{ path('space_dashboard') }}">
@@ -39,11 +39,11 @@
                     </button>
                     <div class="col-12 text-center mt-3">
                         <p class="mb-0 mt-3">
-                            <small class="text-dark me-2">
+                            <small class="text-body-emphasis me-2">
                                 {{ 'teknoo.space.text.remember_password'|trans }}
                             </small>
                             <a href="{{ path('space_account_login') }}"
-                               class="text-dark fw-bold">
+                               class="text-body-emphasis fw-bold">
                                 {{ 'teknoo.space.action.sign_in'|trans }}
                             </a>
                         </p>
