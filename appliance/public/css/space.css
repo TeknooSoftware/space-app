@@ -83,10 +83,10 @@ div.accordion .accordion-button.collapsed + .space-history-refresh {
     left: 8px;
     z-index: 2000;
     padding: .5rem 1rem;
-    background-color: var(--tk-surface);
-    border: var(--tk-line-s) solid var(--tk-ink);
-    border-radius: var(--tk-radius-s);
-    box-shadow: var(--tk-shadow-btn);
+    background-color: var(--sm-glass-strong);
+    border: 1px solid var(--sm-glass-border);
+    border-radius: var(--sm-r-sm);
+    box-shadow: 3px 3px 0 var(--sm-offset), var(--bs-box-shadow);
 }
 
 /* The name of the environment must stay readable in the narrow column of the dashboard */
@@ -96,24 +96,106 @@ select[data-submit-on-change] {
     max-width: 90vw;
 }
 
-/* The ink outlines of the charte are too strong for the application: cards and fields have a soft edge. Plain
-   selectors, so that the focus and the invalid states of a field still win. */
-.card {
-    --bs-card-border-width: var(--tk-line-s);
-    --bs-card-border-color: var(--tk-gris-nuage);
+/* In the page, the white and light grounds of the template are the glass of the theme, by day and by night */
+.page-content .bg-white {
+    background-color: var(--sm-glass) !important;
 }
 
-.form-control,
-.form-select,
+.page-content .bg-light {
+    background-color: var(--sm-cap-bg) !important;
+}
+
+/* The theme does not draw the accordion: it takes the rules, the radius and the focus ring of the theme */
+.accordion {
+    --bs-accordion-bg: transparent;
+    --bs-accordion-border-color: var(--sm-hairline-strong);
+    --bs-accordion-border-radius: var(--sm-r-md);
+    --bs-accordion-inner-border-radius: calc(var(--sm-r-md) - 1px);
+    --bs-accordion-active-bg: var(--bs-primary-bg-subtle);
+    --bs-accordion-active-color: var(--bs-primary-text-emphasis);
+}
+
+.accordion .accordion-button:focus-visible {
+    outline: 2px solid var(--sm-focus);
+    outline-offset: -2px;
+}
+
+/* Nor the text of an input group: it takes the ground, the edge and the radius of a field */
 .input-group-text {
-    border-color: var(--tk-gris-nuage);
+    background-color: var(--sm-field-bg);
+    border-color: var(--sm-field-border);
+    border-radius: var(--sm-r-md);
+    color: var(--sm-ink-2);
 }
 
-/* The shadow of a main card stays red, in the pale relief tone of the accent */
-:root {
-    --tk-card-slab: var(--tk-lift-card) var(--tk-lift-card) 0 var(--tk-accent-pale);
-    --bs-box-shadow: var(--tk-card-slab);
-    --bs-box-shadow-lg: var(--tk-card-slab);
+/* The theme gives one padding to a floating field: the value would be written over its label. When the label floats,
+   the field takes back the padding of Bootstrap. */
+.form-floating > .form-control:focus,
+.form-floating > .form-control:not(:placeholder-shown),
+.form-floating > .form-select {
+    padding-top: 1.625rem;
+    padding-bottom: .625rem;
+}
+
+.form-floating > .form-control:-webkit-autofill {
+    padding-top: 1.625rem;
+    padding-bottom: .625rem;
+}
+
+/* The label of a floating field is its placeholder: the placeholder of the theme would be drawn under it. The label
+   starts where the value of the field starts. */
+.form-floating > .form-control::placeholder {
+    color: transparent;
+}
+
+.form-floating > label {
+    padding-left: .875rem;
+    padding-right: .875rem;
+}
+
+/* Nor the switch: it keeps the track and the knob of Bootstrap, on the field and the accent of the theme */
+.form-check.form-switch {
+    padding-left: 2.75rem;
+}
+
+.form-switch .form-check-input[type="checkbox"] {
+    width: 2em;
+    margin-left: -2.75rem;
+    border-radius: 2em;
+    background-image: var(--bs-form-switch-bg);
+    background-position: left center;
+    background-size: contain;
+}
+
+.form-switch .form-check-input[type="checkbox"]:checked {
+    background-image: var(--bs-form-switch-bg);
+    background-position: right center;
+    background-size: contain;
+}
+
+/* The day island of Swagger UI is a pane of glass of the theme, readable by night too */
+.space-swagger-ui {
+    background-color: var(--sm-glass-strong);
+    border: 1px solid var(--sm-glass-border);
+    border-radius: var(--sm-r-lg);
+    color: var(--bs-body-color);
+    padding: .5rem 1rem;
+}
+
+/* A link written as a button keeps the height of its text */
+.btn.btn-link.p-0 {
+    min-height: 0;
+}
+
+/* An item of a menu with its own icon does not take the icon gutter of the theme */
+.dropdown-menu .dropdown-item:has(i) {
+    padding-left: var(--bs-dropdown-item-padding-x);
+}
+
+/* The dark logo by day, the light logo by night. The sidebar is always dark and shows its own light logo. */
+html[data-bs-theme="dark"] .logo-light-mode,
+html:not([data-bs-theme="dark"]) .logo-dark-mode {
+    display: none !important;
 }
 
 /* The theme button of the header shows the moon by day and the sun by night */

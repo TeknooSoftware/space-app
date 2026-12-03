@@ -18,7 +18,10 @@
                     {{ form_start(formView, {"attr":{"action": app.request.getPathInfo() ~ "?locale=" ~ locale }}) }}
                     <a href="{{ path('space_dashboard') }}">
                         <img src="images/logo-dark.svg"
-                             class="avatar avatar-login d-block mx-auto"
+                             class="avatar avatar-login d-block mx-auto logo-light-mode"
+                             alt="Teknoo Space">
+                        <img src="images/logo-light.svg"
+                             class="avatar avatar-login d-block mx-auto logo-dark-mode"
                              alt="Teknoo Space">
                     </a>
                     <h5 class="mb-3 text-center">{{ 'teknoo.space.title.reset_password'|trans }}</h5>

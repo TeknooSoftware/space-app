@@ -5,8 +5,8 @@
    Version: 4.7.0
    File Description: Main Css file of the template
 
-   Modified for the graphic charter "Normandie" (see teknoo-normandie.css, loaded before this file): no color, font,
-   radius, transition or soft shadow of the theme is written here anymore, the layout is kept.
+   Modified for the theme System Modern Normandie (see bootstrap-system-theme.css, loaded before this file): no color,
+   font, radius, transition or soft shadow of the template is written here anymore, the layout is kept.
 */
 body {
   overflow-x: hidden !important;
@@ -26,7 +26,8 @@ body {
   height: 100vh;
 }
 .page-wrapper .sidebar-wrapper {
-  background-color: var(--tk-dark);
+  background-color: var(--bs-body-bg);
+  color: var(--bs-body-color);
   width: 300px;
   height: 100%;
   max-height: 100%;
@@ -137,7 +138,7 @@ body {
   width: 36px;
   height: 36px;
   background-color: transparent;
-  border: var(--tk-line-s) solid var(--tk-dark-rule);
+  border: 1px solid var(--bs-border-color);
   display: -webkit-inline-box !important;
   display: -ms-inline-flexbox !important;
   display: inline-flex !important;
@@ -149,16 +150,16 @@ body {
           justify-content: center;
   font-size: 16px;
   text-align: center;
-  border-radius: var(--tk-radius-s);
+  border-radius: var(--sm-r-sm);
 }
 .page-wrapper .sidebar-wrapper .sidebar-menu li:hover i, .page-wrapper .sidebar-wrapper .sidebar-menu li.active i {
-  background-color: var(--tk-or);
-  border-color: var(--tk-or);
-  color: var(--tk-anthracite);
+  background-color: var(--bs-primary);
+  border-color: var(--bs-primary);
+  color: var(--sm-on-accent);
 }
 .page-wrapper .sidebar-wrapper .sidebar-menu .sidebar-dropdown > a:after {
   content: "\f0142" !important;
-  color: var(--tk-on-dark-muted);
+  color: var(--bs-secondary-color);
   font-family: "Material Design Icons";
   font-size: 14px;
   position: absolute;
@@ -171,7 +172,7 @@ body {
   right: 17px;
 }
 .page-wrapper .sidebar-wrapper .sidebar-menu .sidebar-dropdown:hover > a:after, .page-wrapper .sidebar-wrapper .sidebar-menu .sidebar-dropdown.active > a:after {
-  color: var(--tk-on-dark);
+  color: var(--bs-emphasis-color);
 }
 .page-wrapper .sidebar-wrapper .sidebar-menu .sidebar-dropdown .sidebar-submenu {
   display: none;
@@ -185,7 +186,7 @@ body {
 }
 .page-wrapper .sidebar-wrapper .sidebar-menu .sidebar-dropdown .sidebar-submenu ul li a:before {
   content: "\f09df" !important;
-  color: var(--tk-on-dark-muted);
+  color: var(--bs-secondary-color);
   font-family: "Material Design Icons";
   margin-right: 4px;
   font-size: 16px;
@@ -202,7 +203,7 @@ body {
 }
 .page-wrapper .sidebar-wrapper.sidebar-dark,
 .page-wrapper .sidebar-wrapper.sidebar-colored {
-  background-color: var(--tk-dark);
+  background-color: var(--bs-body-bg);
 }
 .page-wrapper .sidebar-wrapper.sidebar-colored .sidebar-brand .sidebar-colored, .page-wrapper .sidebar-wrapper.sidebar-dark .sidebar-brand .sidebar-colored {
   display: inline-block;
@@ -215,20 +216,20 @@ body {
 }
 .page-wrapper .sidebar-wrapper .btn.btn-icon {
   background-color: transparent !important;
-  color: var(--tk-on-dark-muted) !important;
-  border: var(--tk-line-s) solid var(--tk-dark-rule) !important;
+  color: var(--bs-secondary-color) !important;
+  border: 1px solid var(--bs-border-color) !important;
   box-shadow: none;
 }
 .page-wrapper .sidebar-wrapper .sidebar-header,
 .page-wrapper .sidebar-wrapper .sidebar-menu {
-  border-top: var(--tk-line-s) solid var(--tk-dark-rule);
+  border-top: 1px solid var(--bs-border-color);
 }
-/* The sidebar is an anthracite field: the text is white or cloud grey, the accent is the gold, never the red. */
+/* The sidebar is a night island (data-bs-theme="dark"), by day too: the text is white or grey, the accent is the gold. */
 .page-wrapper .sidebar-wrapper .sidebar-header .user-info .user-role,
 .page-wrapper .sidebar-wrapper .sidebar-header .user-info .user-status,
 .page-wrapper .sidebar-wrapper .sidebar-brand > a,
 .page-wrapper .sidebar-wrapper .sidebar-menu li a {
-  color: var(--tk-on-dark-muted);
+  color: var(--bs-secondary-color);
   font-weight: 600;
 }
 .page-wrapper .sidebar-wrapper .sidebar-menu li a {
@@ -243,7 +244,7 @@ body {
 .page-wrapper .sidebar-wrapper .sidebar-menu .sidebar-dropdown.active > a,
 .page-wrapper .sidebar-wrapper .sidebar-header .user-info,
 .page-wrapper .sidebar-wrapper .sidebar-brand > a:hover {
-  color: var(--tk-on-dark) !important;
+  color: var(--bs-emphasis-color) !important;
 }
 .page-wrapper .sidebar-wrapper .sidebar-menu li a:hover,
 .page-wrapper .sidebar-wrapper .sidebar-menu li a:focus-visible {
@@ -274,9 +275,12 @@ body {
   max-height: 70px;
   left: 0px;
 }
+/* The glass of the header is on a layer behind it, as for the navbar of the theme: the header is not a backdrop root,
+   and the menu of the user blurs the page. */
 .page-wrapper .page-content .top-header .header-bar {
-  background: var(--tk-surface);
-  border-bottom: var(--tk-line) solid var(--tk-ink) !important;
+  background: transparent;
+  border-bottom: 1px solid var(--sm-hairline) !important;
+  isolation: isolate;
   height: 71px;
   position: relative;
   -webkit-box-pack: justify;
@@ -286,6 +290,17 @@ body {
       -ms-flex-align: center;
           align-items: center;
   padding: 24px;
+}
+.page-wrapper .page-content .top-header .header-bar::before {
+  -webkit-backdrop-filter: var(--sm-blur);
+  backdrop-filter: var(--sm-blur);
+  background-color: var(--sm-glass-strong);
+  box-shadow: inset 0 -1px 0 var(--sm-highlight), 0 10px 30px -18px rgba(var(--sm-shadow-rgb), .35);
+  content: "";
+  inset: 0;
+  pointer-events: none;
+  position: absolute;
+  z-index: -1;
 }
 @media (max-width: 425px) {
   .page-wrapper .page-content .top-header .header-bar {
@@ -311,25 +326,20 @@ body {
 .page-wrapper .page-content .top-header .header-bar .logo-icon .big {
   display: none;
 }
-.page-wrapper .page-content .top-header .header-bar .logo-icon .big .logo-dark-mode {
-  display: none;
-}
-.page-wrapper .page-content .top-header .header-bar .logo-icon .big .logo-light-mode {
-  display: inline-block;
-}
 @media (min-width: 768px) and (max-width: 1024px) {
   .page-wrapper .page-content .top-header .header-bar .logo-icon .big {
     display: block;
   }
 }
-/* The two icon buttons of the header are squares, as high as its other buttons. */
+/* The icon buttons of the header are squares, as high as a button of the theme. */
 .page-wrapper .page-content .top-header .header-bar .btn.btn-icon,
 .page-wrapper .page-content .top-header .header-bar .dropdown-toggle {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: var(--tk-btn-height);
-  height: var(--tk-btn-height);
+  width: 2.5rem;
+  height: 2.5rem;
+  min-width: 0;
 }
 
 .page-wrapper .page-content .top-header .header-bar .dropdown-toggle .avatar {
@@ -352,8 +362,9 @@ body {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    width: var(--tk-btn-height);
-    height: var(--tk-btn-height);
+    width: 2.5rem;
+    height: 2.5rem;
+    min-width: 0;
     padding: 0;
     font-size: 0;
   }
@@ -463,7 +474,8 @@ body {
 footer {
   position: relative;
   color: var(--bs-secondary-color);
-  background: var(--bs-body-bg);
+  background: transparent;
+  border-top: 1px solid var(--sm-hairline);
   height: 58px;
 }
 footer .text-foot {
@@ -483,7 +495,7 @@ footer .footer-list li {
 footer .footer-list li a {
 }
 footer .footer-list li a:hover {
-  color: var(--tk-on-dark);
+  color: var(--bs-emphasis-color);
 }
 footer .footer-list li:last-child {
   margin-bottom: 0;
@@ -1056,14 +1068,14 @@ footer .footer-list li:last-child {
   color: var(--bs-primary) !important;
 }
 .features.feature-primary .icon {
-  color: var(--tk-accent-ink) !important;
-  background-color: var(--tk-band) !important;
+  color: var(--bs-primary-text-emphasis) !important;
+  background-color: var(--bs-primary-bg-subtle) !important;
 }
 .features.feature-primary .link {
   color: var(--bs-primary) !important;
 }
 .features.feature-primary.key-feature .icon {
-  background: var(--tk-band) !important;
+  background: var(--bs-primary-bg-subtle) !important;
 }
 .features.feature-bg-primary:hover {
   background-color: var(--bs-primary) !important;
@@ -1181,13 +1193,20 @@ footer .footer-list li:last-child {
   background-color: var(--bs-body-color) !important;
 }
 
+/* A tile is a card of the theme */
 .features {
-  background-color: var(--tk-surface);
-  border: var(--tk-line-s) solid var(--tk-gris-nuage);
-  border-radius: var(--tk-radius-l);
+  background-color: var(--sm-glass);
+  border: 1px solid var(--sm-glass-border);
+  border-radius: var(--sm-r-lg);
+  box-shadow: inset 0 1px 0 var(--sm-highlight), 3px 3px 0 var(--sm-offset), var(--bs-box-shadow);
+  color: var(--bs-body-color);
   text-decoration: none;
   /* A long value without a space (an URL in an error message) must stay in the tile */
   overflow-wrap: anywhere;
+}
+.features:hover {
+  color: var(--bs-body-color);
+  text-decoration: none;
 }
 .features .flex-1 {
   min-width: 0;
@@ -1195,8 +1214,8 @@ footer .footer-list li:last-child {
 .features .icon {
   height: 65px;
   width: 65px;
-  border: var(--tk-line-s) solid var(--tk-gris-nuage);
-  border-radius: var(--tk-radius-m);
+  border: 1px solid var(--sm-hairline-strong);
+  border-radius: var(--sm-r-md);
   display: -webkit-box;
   display: -ms-flexbox;
   display: flex;
@@ -1254,7 +1273,7 @@ footer .footer-list li:last-child {
 }
 
 .bg-overlay {
-  background-color: var(--tk-dark);
+  background-color: var(--bs-dark);
   position: absolute;
   top: 0;
   right: 0;
@@ -1265,7 +1284,7 @@ footer .footer-list li:last-child {
 }
 
 .bg-overlay-white {
-  background-color: rgba(255, 255, 255, 0.5);
+  background-color: rgba(var(--bs-body-bg-rgb), 0.5);
 }
 
 .title-heading {
@@ -2086,8 +2105,7 @@ html[dir=rtl] .tns-visually-hidden {
 /*   defined                     */
 /*===============================*/
 /* The templates of Space and of its extensions use them. They are written with the variables of Bootstrap, fed by
-   teknoo-normandie.css: a tinted block has the text, the edge of 2 px and the tint of its colour; a soft button is the
-   white button with an anthracite edge, pressed into its shadow under the pointer. */
+   bootstrap-system-theme.css: a tinted block has the text, the pale edge and the tint of its colour. */
 
 /* The theme marks its links with text-primary. In the charte a link is azure and underlined, never red: the link keeps
    the link colour of Bootstrap and turns anthracite under the pointer. */
@@ -2102,71 +2120,112 @@ a.text-primary:hover,
 
 .bg-soft-primary {
   background-color: var(--bs-primary-bg-subtle) !important;
-  border: var(--tk-line-s) solid var(--bs-primary-text-emphasis) !important;
+  border: 1px solid var(--bs-primary-border-subtle) !important;
   color: var(--bs-primary-text-emphasis) !important;
 }
 
 .bg-soft-secondary {
   background-color: var(--bs-secondary-bg-subtle) !important;
-  border: var(--tk-line-s) solid var(--bs-secondary-text-emphasis) !important;
+  border: 1px solid var(--bs-secondary-border-subtle) !important;
   color: var(--bs-secondary-text-emphasis) !important;
 }
 
 .bg-soft-success {
   background-color: var(--bs-success-bg-subtle) !important;
-  border: var(--tk-line-s) solid var(--bs-success-text-emphasis) !important;
+  border: 1px solid var(--bs-success-border-subtle) !important;
   color: var(--bs-success-text-emphasis) !important;
 }
 
 .bg-soft-info {
   background-color: var(--bs-info-bg-subtle) !important;
-  border: var(--tk-line-s) solid var(--bs-info-text-emphasis) !important;
+  border: 1px solid var(--bs-info-border-subtle) !important;
   color: var(--bs-info-text-emphasis) !important;
 }
 
 .bg-soft-danger {
   background-color: var(--bs-danger-bg-subtle) !important;
-  border: var(--tk-line-s) solid var(--bs-danger-text-emphasis) !important;
+  border: 1px solid var(--bs-danger-border-subtle) !important;
   color: var(--bs-danger-text-emphasis) !important;
 }
 
-/* The pale buttons of the theme are the lowest levels, under the filled and the outlined buttons of the overlay: a
-   pale edge and a pale shadow, then a colour for each one. */
-.btn-soft-primary,
-.btn-soft-secondary,
-.btn-soft-success,
-.btn-soft-light,
-.page-content .btn-outline-light {
-  --tk-btn-press: var(--tk-lift-btn);
-  --bs-btn-box-shadow: var(--tk-lift-btn) var(--tk-lift-btn) 0 var(--tk-gris-nuage);
-  --bs-btn-color: var(--tk-ink);
-  --bs-btn-bg: var(--tk-surface);
-  --bs-btn-border-color: var(--tk-gris-nuage);
-  --bs-btn-disabled-color: var(--tk-muted);
-  --bs-btn-disabled-bg: var(--tk-gris-clair);
-  --bs-btn-disabled-border-color: var(--tk-gris-nuage);
+/* The secondary, success and danger buttons stay filled, as the primary button: they take the solid recipe of the
+   theme, with their own colour. */
+.btn.btn-secondary,
+.btn.btn-success,
+.btn.btn-danger {
+  --bs-btn-color: var(--sm-t-on);
+  --bs-btn-bg: var(--sm-t);
+  --bs-btn-border-color: var(--sm-t);
+  --bs-btn-hover-color: var(--sm-t-on);
+  --bs-btn-hover-bg: var(--sm-t-hover);
+  --bs-btn-hover-border-color: var(--sm-t-hover);
+  --bs-btn-active-color: var(--sm-t-on);
+  --bs-btn-active-bg: var(--sm-t-active);
+  --bs-btn-active-border-color: var(--sm-t-active);
+  --bs-btn-box-shadow: inset 0 1px 0 rgba(255, 255, 255, .22), 0 6px 16px -6px rgba(var(--sm-t-rgb), .55), 2px 2px 0 var(--sm-offset);
+  --sm-btn-sheen: linear-gradient(180deg, rgba(255, 255, 255, .16), rgba(255, 255, 255, 0) 60%);
 }
 
-.btn-soft-primary {
+/* The pale buttons of the template are under the buttons of the theme: a soft button is the pale tone of its colour,
+   without edge or offset shadow, filled with its colour under the pointer. The light buttons are the lowest level:
+   the neutral glass of the theme, with a thin edge and a grey text. */
+.btn.btn-soft-primary,
+.btn.btn-soft-secondary,
+.btn.btn-soft-success {
+  --bs-btn-box-shadow: inset 0 1px 0 var(--sm-highlight);
+}
+
+.btn.btn-soft-primary {
   --bs-btn-color: var(--bs-primary-text-emphasis);
   --bs-btn-bg: var(--bs-primary-bg-subtle);
   --bs-btn-border-color: var(--bs-primary-bg-subtle);
+  --bs-btn-hover-color: var(--sm-on-accent);
+  --bs-btn-hover-bg: var(--bs-primary);
+  --bs-btn-hover-border-color: var(--bs-primary);
 }
 
-.btn-soft-secondary {
-  --bs-btn-bg: var(--tk-gris-bande);
-  --bs-btn-border-color: var(--tk-gris-bande);
+.btn.btn-soft-secondary {
+  --bs-btn-color: var(--bs-secondary-text-emphasis);
+  --bs-btn-bg: var(--bs-secondary-bg-subtle);
+  --bs-btn-border-color: var(--bs-secondary-bg-subtle);
+  --bs-btn-hover-color: var(--bs-white);
+  --bs-btn-hover-bg: var(--bs-secondary);
+  --bs-btn-hover-border-color: var(--bs-secondary);
 }
 
-.btn-soft-success {
+.btn.btn-soft-success {
   --bs-btn-color: var(--bs-success-text-emphasis);
   --bs-btn-bg: var(--bs-success-bg-subtle);
   --bs-btn-border-color: var(--bs-success-bg-subtle);
+  --bs-btn-hover-color: var(--bs-white);
+  --bs-btn-hover-bg: var(--bs-success);
+  --bs-btn-hover-border-color: var(--bs-success);
+  --bs-btn-active-color: var(--bs-white);
+  --bs-btn-active-bg: var(--bs-success);
+  --bs-btn-active-border-color: var(--bs-success);
 }
 
-.btn-soft-light {
-  --bs-btn-color: var(--tk-muted);
-  --bs-btn-border-color: var(--tk-gris-clair);
+/* The dark outlined button takes the colour of the text: by night, it keeps a visible edge */
+.btn.btn-outline-dark {
+  --sm-t: var(--bs-emphasis-color);
+  --sm-t-rgb: var(--bs-emphasis-color-rgb);
+  --sm-t-active: var(--bs-emphasis-color);
+  --sm-t-on: var(--bs-body-bg);
+  --sm-t-text: var(--bs-emphasis-color);
+}
+
+.btn.btn-soft-light,
+.page-content .btn.btn-outline-light {
+  --bs-btn-color: var(--bs-secondary-color);
+  --bs-btn-bg: var(--sm-control-bg);
+  --bs-btn-border-color: var(--sm-hairline-strong);
+  --bs-btn-hover-color: var(--sm-ink);
+  --bs-btn-hover-bg: var(--sm-control-bg-hover);
+  --bs-btn-hover-border-color: rgba(var(--sm-accent-rgb), .45);
+  --bs-btn-active-color: var(--sm-on-accent);
+  --bs-btn-active-bg: var(--bs-primary);
+  --bs-btn-active-border-color: var(--bs-primary);
+  --bs-btn-box-shadow: none;
 }
 
 .btn.btn-icon {
@@ -2182,6 +2241,7 @@ a.text-primary:hover,
       -ms-flex-pack: center;
           justify-content: center;
   padding: 0;
+  min-width: 0;
 }
 .btn.btn-icon .icons {
   height: 16px;

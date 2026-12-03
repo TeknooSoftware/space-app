@@ -47,13 +47,14 @@
                 {% endblock %}{# leftMenu #}
 
                 {% block main %}
-                    <main id="contenu" class="page-content bg-light">
+                    <main id="contenu" class="page-content">
                         {% block topHeader %}
                             <div class="top-header">
                                 <div class="header-bar d-flex justify-content-between border-bottom">
                                     <div class="d-flex align-items-center">
                                         <a href="#" class="logo-icon me-3">
-                                            <img src="images/logo-dark.svg" height="30" class="small" alt="">
+                                            <img src="images/logo-dark.svg" height="30" class="small logo-light-mode" alt="">
+                                            <img src="images/logo-light.svg" height="30" class="small logo-dark-mode" alt="">
                                             <span class="big">
                                     <img src="images/logo-dark.svg" height="24" class="logo-light-mode" alt="">
                                     <img src="images/logo-light.svg" height="24" class="logo-dark-mode" alt="">
@@ -240,8 +241,10 @@
                                                     <script nonce="{{ space_nonce() }}">document.write(new Date().getFullYear())</script>
                                                     Space by <a href="https://teknoo.software" hreflang="{{ locale }}"
                                                                 title="Go to editor"><img
+                                                                src="images/logo-dark-teknoo.svg" height="14"
+                                                                class="logo-light-mode" alt="Teknoo Sofware"><img
                                                                 src="images/logo-light-teknoo.svg" height="14"
-                                                                alt="Teknoo Sofware"></a>.
+                                                                class="logo-dark-mode" alt="Teknoo Sofware"></a>.
                                                 </p>
                                             </div>
                                         </div>
