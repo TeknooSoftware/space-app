@@ -2106,22 +2106,43 @@ a.text-primary:hover,
   color: var(--bs-danger-text-emphasis) !important;
 }
 
-/* The secondary button of the charte. The theme also uses the outline-light button on the light page. */
+/* The pale buttons of the theme are the lowest levels, under the filled and the outlined buttons of the overlay: a
+   pale edge and a pale shadow, then a colour for each one. */
 .btn-soft-primary,
 .btn-soft-secondary,
 .btn-soft-success,
 .btn-soft-light,
 .page-content .btn-outline-light {
   --tk-btn-press: var(--tk-lift-btn);
-  --bs-btn-box-shadow: var(--tk-btn-slab);
+  --bs-btn-box-shadow: var(--tk-lift-btn) var(--tk-lift-btn) 0 var(--tk-gris-nuage);
   --bs-btn-color: var(--tk-ink);
   --bs-btn-bg: var(--tk-surface);
-  --bs-btn-border-color: var(--tk-ink);
-  --bs-btn-active-color: var(--tk-on-dark);
-  --bs-btn-active-bg: var(--tk-ink);
+  --bs-btn-border-color: var(--tk-gris-nuage);
   --bs-btn-disabled-color: var(--tk-muted);
   --bs-btn-disabled-bg: var(--tk-gris-clair);
   --bs-btn-disabled-border-color: var(--tk-gris-nuage);
+}
+
+.btn-soft-primary {
+  --bs-btn-color: var(--bs-primary-text-emphasis);
+  --bs-btn-bg: var(--bs-primary-bg-subtle);
+  --bs-btn-border-color: var(--bs-primary-bg-subtle);
+}
+
+.btn-soft-secondary {
+  --bs-btn-bg: var(--tk-gris-bande);
+  --bs-btn-border-color: var(--tk-gris-bande);
+}
+
+.btn-soft-success {
+  --bs-btn-color: var(--bs-success-text-emphasis);
+  --bs-btn-bg: var(--bs-success-bg-subtle);
+  --bs-btn-border-color: var(--bs-success-bg-subtle);
+}
+
+.btn-soft-light {
+  --bs-btn-color: var(--tk-muted);
+  --bs-btn-border-color: var(--tk-gris-clair);
 }
 
 .btn.btn-icon {
