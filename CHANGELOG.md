@@ -3,6 +3,10 @@
 ## [2.7.0-beta4] - 2026-12-03
 ### Beta Release
 
+#### Fixes
+- A project can be created, from the web and the API, on an account without a registry: the creation was refused. The
+  project then gets no image registry from the account
+
 #### Evolutions
 - New look with the theme "System Modern Normandie" of Teknoo, in place of the charte overlay: Bootstrap 5.3.9 and the
   fonts of the system. A night mode follows the system, and a button of the header forces the day or the night
