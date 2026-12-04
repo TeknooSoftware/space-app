@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "50130e52beaba5309fce88a2d9fd1930",
+    "content-hash": "0ac8de49530a3ee77510e2a2472a162e",
     "packages": [
         {
             "name": "bacon/bacon-qr-code",
@@ -1935,16 +1935,16 @@
         },
         {
             "name": "laminas/laminas-diactoros",
-            "version": "3.10.0",
+            "version": "3.10.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/laminas/laminas-diactoros.git",
-                "reference": "5939fbc03e9043e5d27050ed584de263b869c57f"
+                "reference": "b8c8c3cd636e3b56fb421688470ce14fffa231d2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/laminas/laminas-diactoros/zipball/5939fbc03e9043e5d27050ed584de263b869c57f",
-                "reference": "5939fbc03e9043e5d27050ed584de263b869c57f",
+                "url": "https://api.github.com/repos/laminas/laminas-diactoros/zipball/b8c8c3cd636e3b56fb421688470ce14fffa231d2",
+                "reference": "b8c8c3cd636e3b56fb421688470ce14fffa231d2",
                 "shasum": ""
             },
             "require": {
@@ -2020,8 +2020,8 @@
                     "type": "custom"
                 }
             ],
-            "time": "2026-11-04T10:34:30+00:00",
-            "published-time": "2026-11-04T10:56:11+00:00"
+            "time": "2026-12-04T14:56:46+00:00",
+            "published-time": "2026-12-04T14:57:48+00:00"
         },
         {
             "name": "laravel/serializable-closure",
@@ -12689,16 +12689,16 @@
         },
         {
             "name": "teknoo/states",
-            "version": "7.1.14",
+            "version": "7.1.15",
             "source": {
                 "type": "git",
                 "url": "https://github.com/TeknooSoftware/states.git",
-                "reference": "fbc753982f1e4926479a2110ae6034ca37fadfee"
+                "reference": "346f0301fd9eaa8df5cf26350fc226ea1809b8c9"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/TeknooSoftware/states/zipball/fbc753982f1e4926479a2110ae6034ca37fadfee",
-                "reference": "fbc753982f1e4926479a2110ae6034ca37fadfee",
+                "url": "https://api.github.com/repos/TeknooSoftware/states/zipball/346f0301fd9eaa8df5cf26350fc226ea1809b8c9",
+                "reference": "346f0301fd9eaa8df5cf26350fc226ea1809b8c9",
                 "shasum": ""
             },
             "require": {
@@ -12710,7 +12710,7 @@
                 "doctrine/orm": "^3.6.2",
                 "nikic/php-parser": "^5.7",
                 "phpstan/phpdoc-parser": "^2.3.2",
-                "phpstan/phpstan": "^2.3.6",
+                "phpstan/phpstan": "^2.4.0",
                 "phpunit/phpunit": "^13.2",
                 "roave/security-advisories": "dev-latest",
                 "squizlabs/php_codesniffer": "^4.0.1",
@@ -12772,8 +12772,8 @@
                     "type": "patreon"
                 }
             ],
-            "time": "2026-11-16T12:52:39+00:00",
-            "published-time": "2026-11-16T12:53:27+00:00"
+            "time": "2026-12-04T22:28:31+00:00",
+            "published-time": "2026-12-04T22:29:39+00:00"
         },
         {
             "name": "tijsverkoyen/css-to-inline-styles",
@@ -13206,16 +13206,16 @@
         },
         {
             "name": "web-auth/webauthn-lib",
-            "version": "5.3.17",
+            "version": "5.3.18",
             "source": {
                 "type": "git",
                 "url": "https://github.com/web-auth/webauthn-lib.git",
-                "reference": "7f38dbcf07cd22ec104fa6eb720df22eb4196b47"
+                "reference": "5fb645912480c0bb4d33b4c3fe5895dc97f83237"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/web-auth/webauthn-lib/zipball/7f38dbcf07cd22ec104fa6eb720df22eb4196b47",
-                "reference": "7f38dbcf07cd22ec104fa6eb720df22eb4196b47",
+                "url": "https://api.github.com/repos/web-auth/webauthn-lib/zipball/5fb645912480c0bb4d33b4c3fe5895dc97f83237",
+                "reference": "5fb645912480c0bb4d33b4c3fe5895dc97f83237",
                 "shasum": ""
             },
             "require": {
@@ -13276,7 +13276,7 @@
                 "webauthn"
             ],
             "support": {
-                "source": "https://github.com/web-auth/webauthn-lib/tree/5.3.17"
+                "source": "https://github.com/web-auth/webauthn-lib/tree/5.3.18"
             },
             "funding": [
                 {
@@ -13288,8 +13288,8 @@
                     "type": "patreon"
                 }
             ],
-            "time": "2026-11-23T18:46:47+00:00",
-            "published-time": "2026-11-24T07:58:53+00:00"
+            "time": "2026-12-04T09:04:46+00:00",
+            "published-time": "2026-12-04T10:22:48+00:00"
         },
         {
             "name": "webmozart/assert",
@@ -14352,11 +14352,11 @@
         },
         {
             "name": "phpstan/phpstan",
-            "version": "2.3.7",
+            "version": "2.4.0",
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/phpstan/phpstan/zipball/90c91c2498849ab8cc4e873864bbf1cb2bf6ea12",
-                "reference": "90c91c2498849ab8cc4e873864bbf1cb2bf6ea12",
+                "url": "https://api.github.com/repos/phpstan/phpstan/zipball/ea68c21b4f16a6969196a8c663dcf58e7bae5504",
+                "reference": "ea68c21b4f16a6969196a8c663dcf58e7bae5504",
                 "shasum": ""
             },
             "require": {
@@ -14412,8 +14412,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-19T10:31:11+00:00",
-            "published-time": "2026-11-19T10:31:27+00:00"
+            "time": "2026-12-04T09:27:29+00:00",
+            "published-time": "2026-12-04T09:28:08+00:00"
         },
         {
             "name": "phpstan/phpstan-symfony",
@@ -14875,16 +14875,16 @@
         },
         {
             "name": "phpunit/phpunit",
-            "version": "13.5.0",
+            "version": "13.5.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/sebastianbergmann/phpunit.git",
-                "reference": "cb9a141f02a3c8067286cae219f4514a2ddfd771"
+                "reference": "ede8276846c273958e0ba99365099573ddaa8a39"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/sebastianbergmann/phpunit/zipball/cb9a141f02a3c8067286cae219f4514a2ddfd771",
-                "reference": "cb9a141f02a3c8067286cae219f4514a2ddfd771",
+                "url": "https://api.github.com/repos/sebastianbergmann/phpunit/zipball/ede8276846c273958e0ba99365099573ddaa8a39",
+                "reference": "ede8276846c273958e0ba99365099573ddaa8a39",
                 "shasum": ""
             },
             "require": {
@@ -14956,7 +14956,7 @@
             "support": {
                 "issues": "https://github.com/sebastianbergmann/phpunit/issues",
                 "security": "https://github.com/sebastianbergmann/phpunit/security/policy",
-                "source": "https://github.com/sebastianbergmann/phpunit/tree/13.5.0"
+                "source": "https://github.com/sebastianbergmann/phpunit/tree/13.5.1"
             },
             "funding": [
                 {
@@ -14964,8 +14964,8 @@
                     "type": "other"
                 }
             ],
-            "time": "2026-12-04T04:21:11+00:00",
-            "published-time": "2026-12-04T04:27:48+00:00"
+            "time": "2026-12-04T09:37:08+00:00",
+            "published-time": "2026-12-04T09:38:22+00:00"
         },
         {
             "name": "roave/security-advisories",
@@ -14973,12 +14973,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/Roave/SecurityAdvisories.git",
-                "reference": "fd969d06e2b571be7d1bbfc6d705f5157693a2da"
+                "reference": "99d253efa42adb372b9ce5e1e2abb61a28ec8539"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Roave/SecurityAdvisories/zipball/fd969d06e2b571be7d1bbfc6d705f5157693a2da",
-                "reference": "fd969d06e2b571be7d1bbfc6d705f5157693a2da",
+                "url": "https://api.github.com/repos/Roave/SecurityAdvisories/zipball/99d253efa42adb372b9ce5e1e2abb61a28ec8539",
+                "reference": "99d253efa42adb372b9ce5e1e2abb61a28ec8539",
                 "shasum": ""
             },
             "conflict": {
@@ -15481,7 +15481,7 @@
                 "lara-zeus/artemis": ">=1,<=1.0.6",
                 "lara-zeus/dynamic-dashboard": ">=3,<=3.0.1",
                 "laravel/fortify": "<1.11.1",
-                "laravel/framework": "<12.74|>=13,<13.43",
+                "laravel/framework": "<12.74|>=13,<13.44.1",
                 "laravel/laravel": ">=5.4,<5.4.22",
                 "laravel/passport": ">=13,<13.7.1",
                 "laravel/pulse": "<1.3.1",
@@ -15689,7 +15689,7 @@
                 "phpcsstandards/phpcsutils": ">=1.0.0.0-alpha1,<1.2.3",
                 "phpems/phpems": ">=6,<=6.1.3",
                 "phpfastcache/phpfastcache": "<6.1.5|>=7,<7.1.2|>=8,<8.0.7",
-                "phpmailer/phpmailer": "<6.5",
+                "phpmailer/phpmailer": "<7.4",
                 "phpmussel/phpmussel": ">=1,<1.6",
                 "phpmyadmin/phpmyadmin": "<5.2.2",
                 "phpmyfaq/phpmyfaq": "<4.2.0.0-alpha",
@@ -16077,8 +16077,8 @@
                 "web-token/jwt-encryption-algorithm-experimental": "<=3.2.10",
                 "web-token/jwt-encryption-algorithm-rsa": "<=3.2.10",
                 "web-token/jwt-experimental": "<4.1.11|>=4.2,<4.2.6",
-                "web-token/jwt-framework": "<3.4.13|>=4,<4.0.9|>=4.1,<4.1.11|>=4.2,<4.2.6",
-                "web-token/jwt-library": "<3.4.13|>=4,<4.0.9|>=4.1,<4.1.11|>=4.2,<4.2.6",
+                "web-token/jwt-framework": "<4.2.10|>=4.3,<4.3.1",
+                "web-token/jwt-library": "<4.2.10|>=4.3,<4.3.1",
                 "web-token/jwt-signature": "<=3.2.10",
                 "web-token/jwt-signature-algorithm-rsa": "<=3.2.10",
                 "web-tp3/wec_map": "<3.0.3",
@@ -16209,8 +16209,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-03T23:56:08+00:00",
-            "published-time": "2026-12-03T23:56:14+00:00"
+            "time": "2026-12-04T21:49:59+00:00",
+            "published-time": "2026-12-04T21:50:04+00:00"
         },
         {
             "name": "sebastian/cli-parser",
