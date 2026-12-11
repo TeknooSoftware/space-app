@@ -1,5 +1,37 @@
 # Teknoo Software - Space - Change Log
 
+## [2.7.0] - 2026-12-11
+### Stable Release
+
+#### Security
+- Query parameters and request bodies can no longer override the view a page renders
+
+#### Fixes
+- Users can now create a project through the web interface or the API even if their account has no image registry.
+  In that case, the project inherits no registry from the account
+
+#### Evolutions
+- Signed-in users can open the API documentation from the user menu. Swagger UI is at `/documentation/api` and the
+  OpenAPI 3.1 document is at `/documentation/api/openapi.json`
+- Users can register passkeys at `/my-settings/passkeys` and sign in without entering an email address or password.
+  Set `SPACE_PASSKEY_RP_ID` to enable passkeys. Users with two-factor authentication enabled still enter a TOTP code
+- Teknoo's "System Modern Normandie" theme uses Bootstrap 5.3.9 and system fonts. It supports the Landrick classes
+  used by extensions and follows the system preference for light or dark mode. Users can switch modes in the header
+- A skip link takes keyboard users to the main content. On screens narrower than 992 px, page actions appear above
+  the content. On phones, header buttons show only their icons
+- Updated components
+  - East Common 4.13.0, East Foundation 9.6.0 and Teknoo States 7.1.15
+  - Symfony 8.2.1, with maintenance releases 8.1.14 and 7.4.26 on the earlier branches
+  - Symfony polyfills 1.44.1 for APCu, DeepClone, Intl Grapheme, Intl ICU, Mbstring and PHP 8.6
+  - Guzzle 8.7.0, Guzzle PSR-7 3.6.1 and Laminas Diactoros 3.10.1
+  - Illuminate 13.46.0 and Webmozart Assert 2.6.0
+  - Scheb 2FA 8.9.1, Endroid QR Code 6.3.0, `web-auth/webauthn-lib` 5.3.18 and `web-auth/cose-lib` 4.9.0
+  - Spomky-Labs `cbor-php` 3.5.0, OTPHP 11.6.0 and PKI Framework 1.6.4, with AES Key Wrap 7.0.1
+- Updated development tools
+  - PHPUnit 13.5.2 with PHP Code Coverage 14.6.1 and `sebastian/version-requirement` 1.0.0
+  - PHPStan 2.4.0, PHPStan Extension Installer 1.4.4 and PHPDoc Parser 2.6.1
+  - Masterminds HTML5 2.13.0
+
 ## [2.7.0-beta4] - 2026-12-03
 ### Beta Release
 

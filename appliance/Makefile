@@ -144,7 +144,7 @@ lint: 		## To detect error in PHP file causing compilation errors
 
 phpstan: 	## To run code analyze with PHPStan to prevent bugs
 	@[ -f phpstan.neon ] || cp phpstan.dist.neon phpstan.neon
-	${PHP} -d memory_limit=256M vendor/bin/phpstan analyse
+	${PHP} -d memory_limit=512M vendor/bin/phpstan analyse
 
 phpcs: 		## To check if the code follow the PSR 12
 	${PHP} vendor/bin/phpcs --standard=PSR12 --extensions=php --ignore=config/secrets,config/reference.php,domain/Object/DTO/SpaceAccount.php,domain/Object/Persisted/AccountData.php,domain/Object/Persisted/AccountCluster.php domain/ src/ infrastructures/ tests/ config/ extensions/
