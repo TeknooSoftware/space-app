@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "ad4b4774a06b2a17b57602f925cf8b29",
+    "content-hash": "2e7b54314a1faa84a9461242b775c27f",
     "packages": [
         {
             "name": "bacon/bacon-qr-code",
@@ -803,16 +803,16 @@
         },
         {
             "name": "doctrine/mongodb-odm-bundle",
-            "version": "5.6.1",
+            "version": "5.6.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/doctrine/DoctrineMongoDBBundle.git",
-                "reference": "9a27385790f8c0dc481cb49960a420000a45b3fc"
+                "reference": "708d562b61e2d2516f23b8e9db25b9180dace3bc"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/doctrine/DoctrineMongoDBBundle/zipball/9a27385790f8c0dc481cb49960a420000a45b3fc",
-                "reference": "9a27385790f8c0dc481cb49960a420000a45b3fc",
+                "url": "https://api.github.com/repos/doctrine/DoctrineMongoDBBundle/zipball/708d562b61e2d2516f23b8e9db25b9180dace3bc",
+                "reference": "708d562b61e2d2516f23b8e9db25b9180dace3bc",
                 "shasum": ""
             },
             "require": {
@@ -885,10 +885,10 @@
             ],
             "support": {
                 "issues": "https://github.com/doctrine/DoctrineMongoDBBundle/issues",
-                "source": "https://github.com/doctrine/DoctrineMongoDBBundle/tree/5.6.1"
+                "source": "https://github.com/doctrine/DoctrineMongoDBBundle/tree/5.6.2"
             },
-            "time": "2026-10-13T07:30:51+00:00",
-            "published-time": "2026-10-13T07:32:41+00:00"
+            "time": "2026-12-01T09:26:34+00:00",
+            "published-time": "2026-12-11T19:20:38+00:00"
         },
         {
             "name": "doctrine/persistence",
