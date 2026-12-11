@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "fab37bed0f9246158e00b53a29bb04f9",
+    "content-hash": "ad4b4774a06b2a17b57602f925cf8b29",
     "packages": [
         {
             "name": "bacon/bacon-qr-code",
@@ -4627,16 +4627,16 @@
         },
         {
             "name": "scheb/2fa-backup-code",
-            "version": "v8.9.0",
+            "version": "v8.9.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/scheb/2fa-backup-code.git",
-                "reference": "0cde72df00349de4d23cd58e14b41329e4201ac6"
+                "reference": "8cbc983eb452151c7982329f6dc05fe22730cdf9"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/scheb/2fa-backup-code/zipball/0cde72df00349de4d23cd58e14b41329e4201ac6",
-                "reference": "0cde72df00349de4d23cd58e14b41329e4201ac6",
+                "url": "https://api.github.com/repos/scheb/2fa-backup-code/zipball/8cbc983eb452151c7982329f6dc05fe22730cdf9",
+                "reference": "8cbc983eb452151c7982329f6dc05fe22730cdf9",
                 "shasum": ""
             },
             "require": {
@@ -4656,7 +4656,7 @@
             "authors": [
                 {
                     "name": "Christian Scheb",
-                    "email": "me@christianscheb.de"
+                    "email": "git@christianscheb.de"
                 }
             ],
             "description": "Extends scheb/2fa-bundle with backup codes support",
@@ -4670,23 +4670,29 @@
                 "two-step"
             ],
             "support": {
-                "source": "https://github.com/scheb/2fa-backup-code/tree/v8.9.0"
+                "source": "https://github.com/scheb/2fa-backup-code/tree/v8.9.1"
             },
-            "time": "2026-11-28T14:51:44+00:00",
-            "published-time": "2026-11-28T15:00:08+00:00"
+            "funding": [
+                {
+                    "url": "https://github.com/scheb",
+                    "type": "github"
+                }
+            ],
+            "time": "2026-12-06T12:54:02+00:00",
+            "published-time": "2026-12-10T21:49:46+00:00"
         },
         {
             "name": "scheb/2fa-bundle",
-            "version": "v8.9.0",
+            "version": "v8.9.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/scheb/2fa-bundle.git",
-                "reference": "56becece2a18dab01e0c73a92e1044fd3da348be"
+                "reference": "2cd26c40ab08d5173986bcea91037ab742b9a71b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/scheb/2fa-bundle/zipball/56becece2a18dab01e0c73a92e1044fd3da348be",
-                "reference": "56becece2a18dab01e0c73a92e1044fd3da348be",
+                "url": "https://api.github.com/repos/scheb/2fa-bundle/zipball/2cd26c40ab08d5173986bcea91037ab742b9a71b",
+                "reference": "2cd26c40ab08d5173986bcea91037ab742b9a71b",
                 "shasum": ""
             },
             "require": {
@@ -4725,7 +4731,7 @@
             "authors": [
                 {
                     "name": "Christian Scheb",
-                    "email": "me@christianscheb.de"
+                    "email": "git@christianscheb.de"
                 }
             ],
             "description": "A generic interface to implement two-factor authentication in Symfony applications",
@@ -4738,23 +4744,29 @@
                 "two-step"
             ],
             "support": {
-                "source": "https://github.com/scheb/2fa-bundle/tree/v8.9.0"
+                "source": "https://github.com/scheb/2fa-bundle/tree/v8.9.1"
             },
-            "time": "2026-11-28T14:51:44+00:00",
-            "published-time": "2026-11-28T14:59:33+00:00"
+            "funding": [
+                {
+                    "url": "https://github.com/scheb",
+                    "type": "github"
+                }
+            ],
+            "time": "2026-12-10T21:38:09+00:00",
+            "published-time": "2026-12-10T21:49:47+00:00"
         },
         {
             "name": "scheb/2fa-google-authenticator",
-            "version": "v8.9.0",
+            "version": "v8.9.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/scheb/2fa-google-authenticator.git",
-                "reference": "7f6ed1d8c431190c6420662ae8381f0b2aa8547e"
+                "reference": "7196800a76fed2ed4de4eadff024d60817ef33ce"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/scheb/2fa-google-authenticator/zipball/7f6ed1d8c431190c6420662ae8381f0b2aa8547e",
-                "reference": "7f6ed1d8c431190c6420662ae8381f0b2aa8547e",
+                "url": "https://api.github.com/repos/scheb/2fa-google-authenticator/zipball/7196800a76fed2ed4de4eadff024d60817ef33ce",
+                "reference": "7196800a76fed2ed4de4eadff024d60817ef33ce",
                 "shasum": ""
             },
             "require": {
@@ -4778,7 +4790,7 @@
             "authors": [
                 {
                     "name": "Christian Scheb",
-                    "email": "me@christianscheb.de"
+                    "email": "git@christianscheb.de"
                 }
             ],
             "description": "Extends scheb/2fa-bundle with two-factor authentication using Google Authenticator",
@@ -4792,23 +4804,29 @@
                 "two-step"
             ],
             "support": {
-                "source": "https://github.com/scheb/2fa-google-authenticator/tree/v8.9.0"
+                "source": "https://github.com/scheb/2fa-google-authenticator/tree/v8.9.1"
             },
-            "time": "2026-11-28T14:51:44+00:00",
-            "published-time": "2026-11-28T14:59:33+00:00"
+            "funding": [
+                {
+                    "url": "https://github.com/scheb",
+                    "type": "github"
+                }
+            ],
+            "time": "2026-12-06T12:54:02+00:00",
+            "published-time": "2026-12-10T21:50:42+00:00"
         },
         {
             "name": "scheb/2fa-totp",
-            "version": "v8.9.0",
+            "version": "v8.9.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/scheb/2fa-totp.git",
-                "reference": "8afd2b0b79c43bbfcac44dcd2d97b34ea606d9df"
+                "reference": "35ca1fd2d1f1422e1c1bc9047fd9622044fe4150"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/scheb/2fa-totp/zipball/8afd2b0b79c43bbfcac44dcd2d97b34ea606d9df",
-                "reference": "8afd2b0b79c43bbfcac44dcd2d97b34ea606d9df",
+                "url": "https://api.github.com/repos/scheb/2fa-totp/zipball/35ca1fd2d1f1422e1c1bc9047fd9622044fe4150",
+                "reference": "35ca1fd2d1f1422e1c1bc9047fd9622044fe4150",
                 "shasum": ""
             },
             "require": {
@@ -4832,7 +4850,7 @@
             "authors": [
                 {
                     "name": "Christian Scheb",
-                    "email": "me@christianscheb.de"
+                    "email": "git@christianscheb.de"
                 }
             ],
             "description": "Extends scheb/2fa-bundle with two-factor authentication using TOTP",
@@ -4846,10 +4864,16 @@
                 "two-step"
             ],
             "support": {
-                "source": "https://github.com/scheb/2fa-totp/tree/v8.9.0"
+                "source": "https://github.com/scheb/2fa-totp/tree/v8.9.1"
             },
-            "time": "2026-11-28T14:51:44+00:00",
-            "published-time": "2026-11-28T14:59:32+00:00"
+            "funding": [
+                {
+                    "url": "https://github.com/scheb",
+                    "type": "github"
+                }
+            ],
+            "time": "2026-12-06T12:54:02+00:00",
+            "published-time": "2026-12-10T21:50:50+00:00"
         },
         {
             "name": "spomky-labs/aes-key-wrap",
@@ -15047,12 +15071,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/Roave/SecurityAdvisories.git",
-                "reference": "8b8be0af14acfb33fd07a9acd41cb52938264731"
+                "reference": "93d12ddd8749083853a05be41a32c39eb4aee4bc"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Roave/SecurityAdvisories/zipball/8b8be0af14acfb33fd07a9acd41cb52938264731",
-                "reference": "8b8be0af14acfb33fd07a9acd41cb52938264731",
+                "url": "https://api.github.com/repos/Roave/SecurityAdvisories/zipball/93d12ddd8749083853a05be41a32c39eb4aee4bc",
+                "reference": "93d12ddd8749083853a05be41a32c39eb4aee4bc",
                 "shasum": ""
             },
             "conflict": {
@@ -15555,7 +15579,7 @@
                 "lara-zeus/artemis": ">=1,<=1.0.6",
                 "lara-zeus/dynamic-dashboard": ">=3,<=3.0.1",
                 "laravel/fortify": "<1.11.1",
-                "laravel/framework": "<12.74|>=13,<13.44.1",
+                "laravel/framework": "<12.76|>=13,<13.46",
                 "laravel/laravel": ">=5.4,<5.4.22",
                 "laravel/passport": ">=13,<13.7.1",
                 "laravel/pulse": "<1.3.1",
@@ -15847,6 +15871,7 @@
                 "reportico-web/reportico": "<=8.1",
                 "rhukster/dom-sanitizer": "<1.0.10",
                 "rhyru9/waffle": "<0.2.1",
+                "riari/laravel-forum": ">=7.0.3,<7.0.4|>=8,<8.0.2",
                 "rissc/module-printformer": "<101.7.8",
                 "rmccue/requests": ">=1.6,<1.8",
                 "roadiz/documents": "<2.3.42|>=2.4,<2.5.44|>=2.6,<2.6.28|>=2.7,<2.7.9",
@@ -15943,7 +15968,9 @@
                 "spatie/schema-org": ">=3.23.1,<3.23.2|>=4,<4.0.2",
                 "spencer14420/sp-php-email-handler": "<1",
                 "spipu/html2pdf": "<5.2.8",
+                "spiral/framework": "<3.13.1|>=3.14,<3.17.1",
                 "spiral/roadrunner": "<2025.1",
+                "spiral/session": "<3.13.1|>=3.14,<3.17.1",
                 "spomky-labs/cbor-php": "<3.3.5|>=3.4,<3.4.3",
                 "spomky-labs/otphp": "<11.4.5|>=11.5,<11.5.2",
                 "spomky-labs/pki-framework": "<1.6.4",
@@ -16285,8 +16312,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-10T00:36:37+00:00",
-            "published-time": "2026-12-10T00:36:42+00:00"
+            "time": "2026-12-11T07:56:35+00:00",
+            "published-time": "2026-12-11T07:56:40+00:00"
         },
         {
             "name": "sebastian/cli-parser",
