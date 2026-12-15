@@ -780,7 +780,12 @@ JSON;
 
         $mountSubPath = '';
         if ($useImageVolumes) {
-            $mountSubPath = ",\n                                        \"subPath\": \"/foo/bar\"";
+            $mountSubPath = ",\n                                        \"subPath\": \"foo/bar\"";
+        }
+
+        $statefulSetMaxUnavailable = 'null';
+        if (version_compare($versionLevel, '1.37', '>=')) {
+            $statefulSetMaxUnavailable = '1';
         }
 
         $nameHnc = trim($hncSuffix, '-');
@@ -1400,17 +1405,6 @@ JSON;
                 "podFailurePolicy": {
                     "rules": [
                         {
-                            "action": "Ignore",
-                            "onExitCodes": {
-                                "operator": "In",
-                                "values": [
-                                    0,
-                                    5
-                                ],
-                                "containerName": "php-translation"
-                            }
-                        },
-                        {
                             "action": "FailJob",
                             "onExitCodes": {
                                 "operator": "In",
@@ -1776,7 +1770,8 @@ EOF;
             "spec": {
                 "replicas": 1,
                 "strategy": {
-                    "type": "Recreate"
+                    "type": "Recreate",
+                    "rollingUpdate": null
                 },
                 "selector": {
                     "matchLabels": {
@@ -1898,11 +1893,10 @@ EOF;
             "spec": {
                 "replicas": 2,
                 "serviceName": "{$projectPrefix}php-pods",
-                "strategy": {
+                "updateStrategy": {
                     "type": "RollingUpdate",
                     "rollingUpdate": {
-                        "maxSurge": 2,
-                        "maxUnavailable": 1
+                        "maxUnavailable": {$statefulSetMaxUnavailable}
                     }
                 },
                 "selector": {

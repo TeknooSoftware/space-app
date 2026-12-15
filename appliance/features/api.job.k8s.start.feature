@@ -119,6 +119,7 @@ Feature: API endpoints to create new job and deploy project
 
     Examples:
       | version |
+      | 1.37    |
       | 1.36    |
       | 1.35    |
 
