@@ -882,7 +882,9 @@ SPACE_KUBERNETES_CLIENT_ALLOW_TOKEN_FILE=false
 - **Default**: `1.30`
 - **Description**: Target Kubernetes API level used by the manifest transcribers.
   `1.32`+ emits native image-volume sources instead of init-container + emptyDir.
-  `1.36`+ adds `hostUsers: false` to pod specs.
+  `1.36`+ adds `hostUsers: false` to pod specs. Kubernetes cannot mount a NFS volume in these pods: a project with a
+  persistent volume on a NFS storage class, like the default `SPACE_STORAGE_CLASS`, must add
+  `disable-user-isolation: true` in the `defaults` section of its `.paas.yaml` (from its version `v1.1`).
 
 ```bash
 SPACE_KUBERNETES_VERSION_LEVEL=1.30
