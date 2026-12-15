@@ -1,5 +1,30 @@
 # Teknoo Software - Space - Change Log
 
+## [2.7.1] - 2026-12-15
+### Stable Release
+
+#### Fixes
+- Kubernetes Deployments: a pod can change from `rolling-upgrade` to `recreate`
+- Kubernetes StatefulSets: the upgrade strategy was ignored. With `on-delete`, pods are now replaced only when they are
+  deleted
+- Kubernetes CronJobs: a deployment no longer kills the running jobs
+- Kubernetes Jobs: jobs with `success-on` or `fail-on` were refused. Only `0` is allowed in `success-on`, other codes
+  are refused before the images are built
+- Kubernetes volumes: pods using the section `volumes` were refused with `SPACE_KUBERNETES_VERSION_LEVEL` at `1.32`+
+
+#### Evolutions
+- Support Kubernetes 1.37: `max-unavailable-pods` is applied to StatefulSets with `SPACE_KUBERNETES_VERSION_LEVEL` at
+  `1.37`
+- Updated components
+  - East PaaS 5.11.10
+  - Doctrine MongoDB ODM Bundle 5.6.2, Endroid QR Code 6.4.0 and KnpU OAuth2 Client Bundle 2.20.3
+  - PHP-HTTP Client Common 2.7.4 and `web-auth/webauthn-lib` 5.3.19
+- Updated development tools
+  - `sebastian/comparator` 8.4.1
+
+#### Documentation
+- NFS volumes need `disable-user-isolation: true` with `SPACE_KUBERNETES_VERSION_LEVEL` at `1.36`+
+
 ## [2.7.0] - 2026-12-11
 ### Stable Release
 
