@@ -609,7 +609,8 @@ the web application and the four workers do not receive the same set.
             * `SPACE_KUBERNETES_VERSION_LEVEL` : (string) Target Kubernetes API level used by the manifest transcribers.
               `1.30` by default. `1.32`+ emits native image-volume sources instead of init-container + emptyDir.
               `1.36`+ adds `hostUsers: false` to pod specs: a project with a NFS volume must add
-              `disable-user-isolation: true` in the `defaults` section of its `.paas.yaml` (`v1.1`+). *Optional*
+              `disable-user-isolation: true` in the `defaults` section of its `.paas.yaml` (`v1.1`+).
+              `1.37`+ applies `max-unavailable-pods` to the stateful pods. *Optional*
             * `SPACE_STORAGE_CLASS` : (string) Default storage class name to use in PVC.
               `nfs.csi.k8s.io` by default. *Optional*
             * `SPACE_KUBERNETES_INGRESS_DEFAULT_CLASS`: (string) Default value of `ingressClassName` in

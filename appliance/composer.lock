@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "7dd06b2ac113b505620dd4bef99e10ac",
+    "content-hash": "54350b384fc0df73f1017fd248f51122",
     "packages": [
         {
             "name": "bacon/bacon-qr-code",
@@ -12254,16 +12254,16 @@
         },
         {
             "name": "teknoo/east-paas",
-            "version": "5.11.9",
+            "version": "5.11.10",
             "source": {
                 "type": "git",
                 "url": "https://github.com/TeknooSoftware/east-paas.git",
-                "reference": "b77b05bb56a14c51a74571211160e8c9f4065f73"
+                "reference": "df83552f3a8bd1abafea06917e516db3788022c6"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/TeknooSoftware/east-paas/zipball/b77b05bb56a14c51a74571211160e8c9f4065f73",
-                "reference": "b77b05bb56a14c51a74571211160e8c9f4065f73",
+                "url": "https://api.github.com/repos/TeknooSoftware/east-paas/zipball/df83552f3a8bd1abafea06917e516db3788022c6",
+                "reference": "df83552f3a8bd1abafea06917e516db3788022c6",
                 "shasum": ""
             },
             "require": {
@@ -12410,21 +12410,21 @@
                     "type": "patreon"
                 }
             ],
-            "time": "2026-11-25T11:15:57+00:00",
-            "published-time": "2026-11-25T11:16:30+00:00"
+            "time": "2026-12-15T13:04:07+00:00",
+            "published-time": "2026-12-15T13:09:23+00:00"
         },
         {
             "name": "teknoo/east-paas-symfony",
-            "version": "5.11.9",
+            "version": "5.11.10",
             "source": {
                 "type": "git",
                 "url": "https://github.com/TeknooSoftware/east-paas-symfony.git",
-                "reference": "7af57247aa4a5e28c847cee02ad98c2f4a4971ed"
+                "reference": "81937de11a4f8fb4780a4b245a47a019256f986a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/TeknooSoftware/east-paas-symfony/zipball/7af57247aa4a5e28c847cee02ad98c2f4a4971ed",
-                "reference": "7af57247aa4a5e28c847cee02ad98c2f4a4971ed",
+                "url": "https://api.github.com/repos/TeknooSoftware/east-paas-symfony/zipball/81937de11a4f8fb4780a4b245a47a019256f986a",
+                "reference": "81937de11a4f8fb4780a4b245a47a019256f986a",
                 "shasum": ""
             },
             "require": {
@@ -12460,10 +12460,10 @@
                 "teknoo/bridge-phpdi-symfony": "^7.2",
                 "teknoo/east-common-symfony": "^4.10.1",
                 "teknoo/east-foundation-symfony": "^9.4",
-                "teknoo/east-paas": "^5.11.7",
+                "teknoo/east-paas": "^5.11.10",
                 "teknoo/immutable": "^3.0.22",
                 "teknoo/kubernetes-client": "^2.2",
-                "teknoo/recipe": "^7.3",
+                "teknoo/recipe": "^7.3.4",
                 "teknoo/states": "^7.1.13"
             },
             "require-dev": {
@@ -12522,8 +12522,8 @@
                     "type": "patreon"
                 }
             ],
-            "time": "2026-11-23T11:07:27+00:00",
-            "published-time": "2026-11-23T11:08:45+00:00"
+            "time": "2026-12-15T13:10:20+00:00",
+            "published-time": "2026-12-15T13:10:46+00:00"
         },
         {
             "name": "teknoo/immutable",
