@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "0ff076ea694ae62f599278562adf7f0f",
+    "content-hash": "7dd06b2ac113b505620dd4bef99e10ac",
     "packages": [
         {
             "name": "bacon/bacon-qr-code",
@@ -1055,16 +1055,16 @@
         },
         {
             "name": "endroid/qr-code",
-            "version": "6.3.1",
+            "version": "6.4.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/endroid/qr-code.git",
-                "reference": "fb412a3fcb691d794858ba382110bf515487fab9"
+                "reference": "a719d7069cdb5f11b2b3418ceaf9a8f8ac48d30a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/endroid/qr-code/zipball/fb412a3fcb691d794858ba382110bf515487fab9",
-                "reference": "fb412a3fcb691d794858ba382110bf515487fab9",
+                "url": "https://api.github.com/repos/endroid/qr-code/zipball/a719d7069cdb5f11b2b3418ceaf9a8f8ac48d30a",
+                "reference": "a719d7069cdb5f11b2b3418ceaf9a8f8ac48d30a",
                 "shasum": ""
             },
             "require": {
@@ -1115,7 +1115,7 @@
             ],
             "support": {
                 "issues": "https://github.com/endroid/qr-code/issues",
-                "source": "https://github.com/endroid/qr-code/tree/6.3.1"
+                "source": "https://github.com/endroid/qr-code/tree/6.4.0"
             },
             "funding": [
                 {
@@ -1123,8 +1123,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-12T12:25:20+00:00",
-            "published-time": "2026-12-12T12:26:50+00:00"
+            "time": "2026-12-15T08:03:40+00:00",
+            "published-time": "2026-12-15T08:04:33+00:00"
         },
         {
             "name": "friendsofphp/proxy-manager-lts",
@@ -15071,18 +15071,18 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/Roave/SecurityAdvisories.git",
-                "reference": "7ce6c4d700dbc156cd5c2b36d14b88b195f2771c"
+                "reference": "6d44af58b9fdcc56c12c4ce790378e973e1be0e9"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Roave/SecurityAdvisories/zipball/7ce6c4d700dbc156cd5c2b36d14b88b195f2771c",
-                "reference": "7ce6c4d700dbc156cd5c2b36d14b88b195f2771c",
+                "url": "https://api.github.com/repos/Roave/SecurityAdvisories/zipball/6d44af58b9fdcc56c12c4ce790378e973e1be0e9",
+                "reference": "6d44af58b9fdcc56c12c4ce790378e973e1be0e9",
                 "shasum": ""
             },
             "conflict": {
                 "3f/pygmentize": "<1.2",
                 "adaptcms/adaptcms": "<=1.3",
-                "adawolfa/isdoc": "<1.4.3|>=1.5,<1.5.1|>=1.6,<1.6.1",
+                "adawolfa/isdoc": "<1.3.7|>=1.4,<1.4.3|>=1.5,<1.5.1|>=1.6,<1.6.1",
                 "admidio/admidio": "<=5.0.11",
                 "adminneo-org/adminneo": "<5.5.1",
                 "adodb/adodb-php": "<=5.22.9",
@@ -16312,8 +16312,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-14T10:29:30+00:00",
-            "published-time": "2026-12-14T10:29:35+00:00"
+            "time": "2026-12-15T08:18:23+00:00",
+            "published-time": "2026-12-15T08:18:28+00:00"
         },
         {
             "name": "sebastian/cli-parser",
