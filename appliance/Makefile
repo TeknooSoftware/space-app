@@ -65,21 +65,21 @@ dev-install: clean
 	${COMPOSER} thanks
 	@$(MAKE) warmup
 
-update: 	## Install and update all dependencies according to composer configuration, without dev libraries, build Symfony app and warmup caches
+update: 	## Ud update all dependencies according to composer configuration, without dev libraries, build Symfony app and warmup caches
         	## Set the env var DEPENDENCIES to lowest to download lowest vendors versions instead of lasts versions
 ifeq ($(DEPENDENCIES), lowest)
 	COMPOSER_MEMORY_LIMIT=-1 ${COMPOSER} update --prefer-lowest --no-dev --prefer-dist --no-interaction;
 else
-	COMPOSER_MEMORY_LIMIT=-1 ${COMPOSER} install --prefer-dist --no-dev --no-interaction;
+	COMPOSER_MEMORY_LIMIT=-1 ${COMPOSER} update --prefer-dist --no-dev --no-interaction;
 endif
 	@$(MAKE) warmup
 
-dev-update: 	## Install and update all dependencies according to composer configuration,
+dev-update: 	## Update all dependencies according to composer configuration,
              	## Set the env var DEPENDENCIES to lowest to download lowest vendors versions instead of lasts versions
 ifeq ($(DEPENDENCIES), lowest)
 	COMPOSER_MEMORY_LIMIT=-1 ${COMPOSER} update --prefer-lowest --prefer-dist --no-interaction;
 else
-	COMPOSER_MEMORY_LIMIT=-1 ${COMPOSER} install --prefer-dist --no-interaction;
+	COMPOSER_MEMORY_LIMIT=-1 ${COMPOSER} update --prefer-dist --no-interaction;
 endif
 	@$(MAKE) warmup
 
