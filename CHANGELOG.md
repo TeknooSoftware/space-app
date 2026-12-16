@@ -1,5 +1,20 @@
 # Teknoo Software - Space - Change Log
 
+## [2.7.2] - 2026-12-16
+### Stable Release
+
+#### Security
+- Update of Monolog to 3.14.0: the default store of `DeduplicationHandler` is no longer shared between the users of a
+  host, and a log message can no longer turn a plain-text mail of `MailHandler` into HTML
+
+#### Evolutions
+- Updated components
+  - Guzzle 8.8.0 and Guzzle PSR-7 3.6.2
+  - Illuminate 13.47.0
+- Updated development tools
+  - PHPUnit 13.5.3 with PHP Code Coverage 14.6.2 and `sebastian/complexity` 6.0.1
+  - Composer Xdebug Handler 3.1.1
+
 ## [2.7.1] - 2026-12-15
 ### Stable Release
 

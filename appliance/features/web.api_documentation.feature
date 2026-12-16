@@ -40,7 +40,7 @@ Feature: Documentation of the API
       """
       {
         "openapi": "3.1.0",
-        "info": {"title": "Teknoo Space", "version": "2.7.1"},
+        "info": {"title": "Teknoo Space", "version": "2.7.2"},
         "paths": {
           "/api/v1/projects": {
             "get": {
