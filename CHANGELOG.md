@@ -1,5 +1,19 @@
 # Teknoo Software - Space - Change Log
 
+## [2.7.3] - 2026-12-16
+### Stable Release
+
+#### Security
+- Update of Symfony to 8.2.2, and 7.4.27 as minimum for Symfony 7.4 (CVE-2026-149632)
+
+#### Evolutions
+- The "Remember me" checkbox is removed from the login page: it had no effect. Use a passkey to sign in without a
+password
+- The env var `APP_REMEMBER_SECRET` is no longer used: it can be removed once this version is deployed
+- Updated development tools
+- PHPUnit 13.5.4 with PHP Code Coverage 14.6.3
+- East Foundation 9.6.1
+
 ## [2.7.2] - 2026-12-16
 ### Stable Release
 

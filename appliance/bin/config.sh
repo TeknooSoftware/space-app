@@ -376,7 +376,6 @@ if [ -f "$ENV_LOCAL_FILE" ]; then
 else
   [ "$DRY_RUN" = "1" ] || echo "Creating new $ENV_LOCAL_FILE file"
 
-  APP_REMEMBER_SECRET=$(cat /proc/sys/kernel/random/uuid | sed 's/[-]//g' | sha256sum | head -c 48; echo)
   APP_SECRET=$(cat /proc/sys/kernel/random/uuid | sed 's/[-]//g' | sha256sum | head -c 48; echo)
   SPACE_CODE_GENERATOR_SALT=$(cat /proc/sys/kernel/random/uuid | sed 's/[-]//g' | sha256sum | head -c 48; echo)
   TEKNOO_PAAS_SECURITY_PRIVATE_KEY_PASSPHRASE=$(cat /proc/sys/kernel/random/uuid | sed 's/[-]//g' | sha256sum | head -c 48; echo)
@@ -404,8 +403,7 @@ else
   if [ "$useSfSeret" = "y" ]; then
       cp .env.local.dist "$ENV_LOCAL_FILE"
 
-      echo "Set random secrets: APP_REMEMBER_SECRET, APP_SECRET and SPACE_CODE_GENERATOR_SALT, TEKNOO_PAAS_SECURITY_PRIVATE_KEY_PASSPHRASE, SPACE_PERSISTED_VAR_SECURITY_PRIVATE_KEY_PASSPHRASE, SPACE_JWT_PASSPHRASE"
-      updateSecret "APP_REMEMBER_SECRET" "$APP_REMEMBER_SECRET"
+      echo "Set random secrets: APP_SECRET and SPACE_CODE_GENERATOR_SALT, TEKNOO_PAAS_SECURITY_PRIVATE_KEY_PASSPHRASE, SPACE_PERSISTED_VAR_SECURITY_PRIVATE_KEY_PASSPHRASE, SPACE_JWT_PASSPHRASE"
       updateSecret "APP_SECRET" "$APP_SECRET"
       updateSecret "SPACE_CODE_GENERATOR_SALT" "$SPACE_CODE_GENERATOR_SALT"
       updateSecret "SPACE_JWT_PASSPHRASE" "$SPACE_JWT_PASSPHRASE"
@@ -414,8 +412,7 @@ else
   else
       cp .env.local.unsecure.dist "$ENV_LOCAL_FILE"
 
-      echo "Set random secrets in $ENV_LOCAL_FILE: APP_REMEMBER_SECRET, APP_SECRET and SPACE_CODE_GENERATOR_SALT"
-      updateFile "$ENV_LOCAL_FILE" "APP_REMEMBER_SECRET" "$APP_REMEMBER_SECRET"
+      echo "Set random secrets in $ENV_LOCAL_FILE: APP_SECRET and SPACE_CODE_GENERATOR_SALT"
       updateFile "$ENV_LOCAL_FILE" "APP_SECRET" "$APP_SECRET"
       updateFile "$ENV_LOCAL_FILE" "SPACE_CODE_GENERATOR_SALT" "$SPACE_CODE_GENERATOR_SALT"
       updateFile "$ENV_LOCAL_FILE" "SPACE_JWT_PASSPHRASE" "$SPACE_JWT_PASSPHRASE"
@@ -424,7 +421,6 @@ else
   fi
 
   if [ "$useDockerCompose" = "y" ]; then
-      updateFile "$DOCKER_COMPOSE_OVERRIDE_FILE" "APP_REMEMBER_SECRET" "$APP_REMEMBER_SECRET"
       updateFile "$DOCKER_COMPOSE_OVERRIDE_FILE" "APP_SECRET" "$APP_SECRET"
       updateFile "$DOCKER_COMPOSE_OVERRIDE_FILE" "SPACE_CODE_GENERATOR_SALT" "$SPACE_CODE_GENERATOR_SALT"
       updateFile "$DOCKER_COMPOSE_OVERRIDE_FILE" "SPACE_JWT_PASSPHRASE" "$SPACE_JWT_PASSPHRASE"

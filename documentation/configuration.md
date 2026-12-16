@@ -70,17 +70,6 @@ APP_ENV=prod
 APP_SECRET=your_random_32_char_secret_here
 ```
 
-#### APP_REMEMBER_SECRET
-
-- **Type**: String (random)
-- **Required**: Yes
-- **Description**: Secret for "remember me" functionality
-- **Generation**: Use `php -r "echo bin2hex(random_bytes(32));"`
-
-```bash
-APP_REMEMBER_SECRET=another_random_32_char_secret
-```
-
 #### SPACE_HOSTNAME
 
 - **Type**: String (URL)
@@ -2081,7 +2070,6 @@ Here's a complete `.env.local` example for production:
 ###> symfony/framework-bundle ###
 APP_ENV=prod
 APP_SECRET=a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6
-APP_REMEMBER_SECRET=z9y8x7w6v5u4t3s2r1q0p9o8n7m6l5k4
 ###< symfony/framework-bundle ###
 
 ###> doctrine/mongodb-odm-bundle ###

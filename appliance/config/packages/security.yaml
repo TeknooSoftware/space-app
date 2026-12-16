@@ -84,10 +84,6 @@ security:
                 login_path: 'space_account_login'
                 default_target_path: 'space_dashboard'
                 enable_csrf: true
-            remember_me:
-                secret: '%env(APP_REMEMBER_SECRET)%'
-                secure: true
-                httponly: true
             logout:
                 path: 'space_account_logout'
                 target: 'space_dashboard'

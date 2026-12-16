@@ -6,7 +6,6 @@ services:
     web:
         environment:
             - APP_ENV=dev
-            - APP_REMEMBER_SECRET=ToChange!
             - APP_SECRET=ToChange!
             - MAILER_DSN=ToChange!
             - MAILER_REPLY_TO_ADDRESS=ToChange!

@@ -295,7 +295,6 @@ the web application and the four workers do not receive the same set.
         * `MONGODB_NAME` : (string) database name.
     * Symfony
         * `APP_SECRET` : (string) `framework.secret` value.
-        * `APP_REMEMBER_SECRET` : (string) `remember_me.secret` value in Symfony firewall.
         * `MESSENGER_NEW_TASK_DSN` : (string) Messenger DSN to push to event bus (like AMQP) to dispatch a new
           deployment
           request.
