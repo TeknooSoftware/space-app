@@ -103,7 +103,7 @@ security:
         - {
             path: '^/account/user/access/recovery',
             requires_channel: https,
-            allow_if: "is_granted('PUBLIC_ACCESS') and !is_granted('ROLE_RECOVERY') and !is_authenticated()"
+            allow_if: "is_granted('PUBLIC_ACCESS') and !is_granted('ROLE_RECOVERY') and null === user"
         }
         - {
             path: '^/my-settings/update-password',
@@ -122,14 +122,14 @@ security:
         - {
             path: '^/account/subscription',
             requires_channel: https,
-            allow_if: "is_granted('PUBLIC_ACCESS') and !is_granted('ROLE_RECOVERY') and !is_authenticated()"
+            allow_if: "is_granted('PUBLIC_ACCESS') and !is_granted('ROLE_RECOVERY') and null === user"
         }
         #Account : 2fa
         - { path: '^/2fa/auth', roles: [IS_AUTHENTICATED_2FA_IN_PROGRESS], requires_channel: https }
         #Account : 2fa of a user, also without account (ROLE_PENDING)
         - {
             path: '^/2fa/',
-            allow_if: "is_granted('ROLE_USER') or is_granted('ROLE_PENDING')",
+            allow_if: "is_fully_authenticated() && (is_granted('ROLE_USER') or is_granted('ROLE_PENDING'))",
             requires_channel: https
         }
         #Api : admin area

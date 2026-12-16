@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "e105da09ae89aff1be417a098eb5fe7b",
+    "content-hash": "930e27e78dbd398ec052f71d38f5ac8f",
     "packages": [
         {
             "name": "bacon/bacon-qr-code",
@@ -12177,16 +12177,16 @@
         },
         {
             "name": "teknoo/east-foundation-symfony",
-            "version": "9.6.0",
+            "version": "9.6.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/TeknooSoftware/east-foundation-symfony.git",
-                "reference": "d718f88f385d1229cdf6b7cd873833e5705d7c9e"
+                "reference": "3ef5f10442b4ea1ef04a68e6b25a317699ab2a38"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/TeknooSoftware/east-foundation-symfony/zipball/d718f88f385d1229cdf6b7cd873833e5705d7c9e",
-                "reference": "d718f88f385d1229cdf6b7cd873833e5705d7c9e",
+                "url": "https://api.github.com/repos/TeknooSoftware/east-foundation-symfony/zipball/3ef5f10442b4ea1ef04a68e6b25a317699ab2a38",
+                "reference": "3ef5f10442b4ea1ef04a68e6b25a317699ab2a38",
                 "shasum": ""
             },
             "require": {
@@ -12202,7 +12202,7 @@
                 "symfony/serializer": "^6.4.24||^7.4||^8.1",
                 "symfony/yaml": "^6.4.24||^7.4||^8.1",
                 "teknoo/bridge-phpdi-symfony": "^7.1.2",
-                "teknoo/east-foundation": "^9.6",
+                "teknoo/east-foundation": "^9.6.1",
                 "teknoo/immutable": "^3.0.22",
                 "teknoo/recipe": "^7.2.2",
                 "teknoo/states": "^7.1.2"
@@ -12251,8 +12251,8 @@
                     "type": "patreon"
                 }
             ],
-            "time": "2026-12-01T22:15:44+00:00",
-            "published-time": "2026-12-01T22:16:28+00:00"
+            "time": "2026-12-16T13:53:13+00:00",
+            "published-time": "2026-12-16T13:53:32+00:00"
         },
         {
             "name": "teknoo/east-paas",
