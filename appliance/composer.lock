@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "c8e718245b2cd9b294a867b1e604e036",
+    "content-hash": "e105da09ae89aff1be417a098eb5fe7b",
     "packages": [
         {
             "name": "bacon/bacon-qr-code",
@@ -1811,16 +1811,16 @@
         },
         {
             "name": "knpuniversity/oauth2-client-bundle",
-            "version": "v2.20.3",
+            "version": "v2.20.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/knpuniversity/oauth2-client-bundle.git",
-                "reference": "24afc60c1cfccebe2d3614ebd9ddf81a4cc3f98f"
+                "reference": "55e6243113caa13cda2c106514b0e8a56ccf5f08"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/knpuniversity/oauth2-client-bundle/zipball/24afc60c1cfccebe2d3614ebd9ddf81a4cc3f98f",
-                "reference": "24afc60c1cfccebe2d3614ebd9ddf81a4cc3f98f",
+                "url": "https://api.github.com/repos/knpuniversity/oauth2-client-bundle/zipball/55e6243113caa13cda2c106514b0e8a56ccf5f08",
+                "reference": "55e6243113caa13cda2c106514b0e8a56ccf5f08",
                 "shasum": ""
             },
             "require": {
@@ -1865,10 +1865,10 @@
             ],
             "support": {
                 "issues": "https://github.com/knpuniversity/oauth2-client-bundle/issues",
-                "source": "https://github.com/knpuniversity/oauth2-client-bundle/tree/v2.20.3"
+                "source": "https://github.com/knpuniversity/oauth2-client-bundle/tree/v2.20.4"
             },
-            "time": "2026-12-14T18:50:55+00:00",
-            "published-time": "2026-12-14T18:53:26+00:00"
+            "time": "2026-12-16T19:02:56+00:00",
+            "published-time": "2026-12-16T19:03:57+00:00"
         },
         {
             "name": "laminas/laminas-code",
@@ -1935,16 +1935,16 @@
         },
         {
             "name": "laminas/laminas-diactoros",
-            "version": "3.10.1",
+            "version": "3.10.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/laminas/laminas-diactoros.git",
-                "reference": "b8c8c3cd636e3b56fb421688470ce14fffa231d2"
+                "reference": "b2c57f790a3e3157de8d97e9036a2a5483dde2be"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/laminas/laminas-diactoros/zipball/b8c8c3cd636e3b56fb421688470ce14fffa231d2",
-                "reference": "b8c8c3cd636e3b56fb421688470ce14fffa231d2",
+                "url": "https://api.github.com/repos/laminas/laminas-diactoros/zipball/b2c57f790a3e3157de8d97e9036a2a5483dde2be",
+                "reference": "b2c57f790a3e3157de8d97e9036a2a5483dde2be",
                 "shasum": ""
             },
             "require": {
@@ -2020,8 +2020,8 @@
                     "type": "custom"
                 }
             ],
-            "time": "2026-12-04T14:56:46+00:00",
-            "published-time": "2026-12-04T14:57:48+00:00"
+            "time": "2026-12-16T19:49:14+00:00",
+            "published-time": "2026-12-16T19:56:42+00:00"
         },
         {
             "name": "laravel/serializable-closure",
@@ -4627,16 +4627,16 @@
         },
         {
             "name": "scheb/2fa-backup-code",
-            "version": "v8.9.1",
+            "version": "v8.10.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/scheb/2fa-backup-code.git",
-                "reference": "8cbc983eb452151c7982329f6dc05fe22730cdf9"
+                "reference": "c2d255dff55382dddd73db7597d24257f295f5f8"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/scheb/2fa-backup-code/zipball/8cbc983eb452151c7982329f6dc05fe22730cdf9",
-                "reference": "8cbc983eb452151c7982329f6dc05fe22730cdf9",
+                "url": "https://api.github.com/repos/scheb/2fa-backup-code/zipball/c2d255dff55382dddd73db7597d24257f295f5f8",
+                "reference": "c2d255dff55382dddd73db7597d24257f295f5f8",
                 "shasum": ""
             },
             "require": {
@@ -4670,7 +4670,7 @@
                 "two-step"
             ],
             "support": {
-                "source": "https://github.com/scheb/2fa-backup-code/tree/v8.9.1"
+                "source": "https://github.com/scheb/2fa-backup-code/tree/v8.10.0"
             },
             "funding": [
                 {
@@ -4678,21 +4678,21 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-06T12:54:02+00:00",
-            "published-time": "2026-12-10T21:49:46+00:00"
+            "time": "2026-12-15T20:01:34+00:00",
+            "published-time": "2026-12-16T20:16:09+00:00"
         },
         {
             "name": "scheb/2fa-bundle",
-            "version": "v8.9.1",
+            "version": "v8.10.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/scheb/2fa-bundle.git",
-                "reference": "2cd26c40ab08d5173986bcea91037ab742b9a71b"
+                "reference": "79700c65f1b6170de8016a7f746a879cc242457e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/scheb/2fa-bundle/zipball/2cd26c40ab08d5173986bcea91037ab742b9a71b",
-                "reference": "2cd26c40ab08d5173986bcea91037ab742b9a71b",
+                "url": "https://api.github.com/repos/scheb/2fa-bundle/zipball/79700c65f1b6170de8016a7f746a879cc242457e",
+                "reference": "79700c65f1b6170de8016a7f746a879cc242457e",
                 "shasum": ""
             },
             "require": {
@@ -4744,7 +4744,7 @@
                 "two-step"
             ],
             "support": {
-                "source": "https://github.com/scheb/2fa-bundle/tree/v8.9.1"
+                "source": "https://github.com/scheb/2fa-bundle/tree/v8.10.0"
             },
             "funding": [
                 {
@@ -4752,21 +4752,21 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-10T21:38:09+00:00",
-            "published-time": "2026-12-10T21:49:47+00:00"
+            "time": "2026-12-15T20:01:49+00:00",
+            "published-time": "2026-12-16T20:18:14+00:00"
         },
         {
             "name": "scheb/2fa-google-authenticator",
-            "version": "v8.9.1",
+            "version": "v8.10.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/scheb/2fa-google-authenticator.git",
-                "reference": "7196800a76fed2ed4de4eadff024d60817ef33ce"
+                "reference": "4b87d30321626807f4c10267b9197d2bda51d79b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/scheb/2fa-google-authenticator/zipball/7196800a76fed2ed4de4eadff024d60817ef33ce",
-                "reference": "7196800a76fed2ed4de4eadff024d60817ef33ce",
+                "url": "https://api.github.com/repos/scheb/2fa-google-authenticator/zipball/4b87d30321626807f4c10267b9197d2bda51d79b",
+                "reference": "4b87d30321626807f4c10267b9197d2bda51d79b",
                 "shasum": ""
             },
             "require": {
@@ -4804,7 +4804,7 @@
                 "two-step"
             ],
             "support": {
-                "source": "https://github.com/scheb/2fa-google-authenticator/tree/v8.9.1"
+                "source": "https://github.com/scheb/2fa-google-authenticator/tree/v8.10.0"
             },
             "funding": [
                 {
@@ -4812,21 +4812,21 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-06T12:54:02+00:00",
-            "published-time": "2026-12-10T21:50:42+00:00"
+            "time": "2026-12-15T20:01:34+00:00",
+            "published-time": "2026-12-16T20:18:14+00:00"
         },
         {
             "name": "scheb/2fa-totp",
-            "version": "v8.9.1",
+            "version": "v8.10.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/scheb/2fa-totp.git",
-                "reference": "35ca1fd2d1f1422e1c1bc9047fd9622044fe4150"
+                "reference": "42709909d1507d57ea8f778a2a8816d2a8f2a399"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/scheb/2fa-totp/zipball/35ca1fd2d1f1422e1c1bc9047fd9622044fe4150",
-                "reference": "35ca1fd2d1f1422e1c1bc9047fd9622044fe4150",
+                "url": "https://api.github.com/repos/scheb/2fa-totp/zipball/42709909d1507d57ea8f778a2a8816d2a8f2a399",
+                "reference": "42709909d1507d57ea8f778a2a8816d2a8f2a399",
                 "shasum": ""
             },
             "require": {
@@ -4864,7 +4864,7 @@
                 "two-step"
             ],
             "support": {
-                "source": "https://github.com/scheb/2fa-totp/tree/v8.9.1"
+                "source": "https://github.com/scheb/2fa-totp/tree/v8.10.0"
             },
             "funding": [
                 {
@@ -4872,8 +4872,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-06T12:54:02+00:00",
-            "published-time": "2026-12-10T21:50:50+00:00"
+            "time": "2026-12-15T20:01:34+00:00",
+            "published-time": "2026-12-16T20:16:09+00:00"
         },
         {
             "name": "spomky-labs/aes-key-wrap",
