@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "930e27e78dbd398ec052f71d38f5ac8f",
+    "content-hash": "bdbef0206a443404a865ea94b94febef",
     "packages": [
         {
             "name": "bacon/bacon-qr-code",
@@ -1211,16 +1211,16 @@
         },
         {
             "name": "guzzlehttp/guzzle",
-            "version": "8.8.0",
+            "version": "8.8.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/guzzle/guzzle.git",
-                "reference": "e36dbec8b6ba03509000a76fbc4752a6a06feb19"
+                "reference": "fbc5dc33a2e3acbac915b72caa9a61340c4103e4"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/e36dbec8b6ba03509000a76fbc4752a6a06feb19",
-                "reference": "e36dbec8b6ba03509000a76fbc4752a6a06feb19",
+                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/fbc5dc33a2e3acbac915b72caa9a61340c4103e4",
+                "reference": "fbc5dc33a2e3acbac915b72caa9a61340c4103e4",
                 "shasum": ""
             },
             "require": {
@@ -1318,7 +1318,7 @@
             ],
             "support": {
                 "issues": "https://github.com/guzzle/guzzle/issues",
-                "source": "https://github.com/guzzle/guzzle/tree/8.8.0"
+                "source": "https://github.com/guzzle/guzzle/tree/8.8.1"
             },
             "funding": [
                 {
@@ -1334,8 +1334,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-15T23:26:41+00:00",
-            "published-time": "2026-12-15T23:27:11+00:00"
+            "time": "2026-12-17T00:46:46+00:00",
+            "published-time": "2026-12-17T00:48:01+00:00"
         },
         {
             "name": "guzzlehttp/promises",
@@ -1424,16 +1424,16 @@
         },
         {
             "name": "guzzlehttp/psr7",
-            "version": "3.6.2",
+            "version": "3.7.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/guzzle/psr7.git",
-                "reference": "508025c8526a1b38b6a00e2323e574aeab168e48"
+                "reference": "97cc897a292daba6e5d89d864d9012edb8d2d2f4"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/guzzle/psr7/zipball/508025c8526a1b38b6a00e2323e574aeab168e48",
-                "reference": "508025c8526a1b38b6a00e2323e574aeab168e48",
+                "url": "https://api.github.com/repos/guzzle/psr7/zipball/97cc897a292daba6e5d89d864d9012edb8d2d2f4",
+                "reference": "97cc897a292daba6e5d89d864d9012edb8d2d2f4",
                 "shasum": ""
             },
             "require": {
@@ -1525,7 +1525,7 @@
             ],
             "support": {
                 "issues": "https://github.com/guzzle/psr7/issues",
-                "source": "https://github.com/guzzle/psr7/tree/3.6.2"
+                "source": "https://github.com/guzzle/psr7/tree/3.7.0"
             },
             "funding": [
                 {
@@ -1541,8 +1541,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-15T23:17:36+00:00",
-            "published-time": "2026-12-15T23:18:28+00:00"
+            "time": "2026-12-17T02:59:12+00:00",
+            "published-time": "2026-12-17T02:59:37+00:00"
         },
         {
             "name": "illuminate/collections",
@@ -11820,16 +11820,16 @@
         },
         {
             "name": "teknoo/east-common",
-            "version": "4.13.0",
+            "version": "4.13.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/TeknooSoftware/east-common.git",
-                "reference": "49e24e304b5cee4a8f211c5ab275d63dfbfd7724"
+                "reference": "fd8737a96a55bfb030f7ee84d7b25062aad08d38"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/TeknooSoftware/east-common/zipball/49e24e304b5cee4a8f211c5ab275d63dfbfd7724",
-                "reference": "49e24e304b5cee4a8f211c5ab275d63dfbfd7724",
+                "url": "https://api.github.com/repos/TeknooSoftware/east-common/zipball/fd8737a96a55bfb030f7ee84d7b25062aad08d38",
+                "reference": "fd8737a96a55bfb030f7ee84d7b25062aad08d38",
                 "shasum": ""
             },
             "require": {
@@ -11977,8 +11977,8 @@
                     "type": "patreon"
                 }
             ],
-            "time": "2026-12-02T21:31:24+00:00",
-            "published-time": "2026-12-02T21:35:27+00:00"
+            "time": "2026-12-17T10:05:28+00:00",
+            "published-time": "2026-12-17T10:08:15+00:00"
         },
         {
             "name": "teknoo/east-common-symfony",
@@ -15011,12 +15011,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/Roave/SecurityAdvisories.git",
-                "reference": "d072ce867ff2d00d8f611a1384c1896708d0befe"
+                "reference": "16e4afa70dbcbecaca57588db95f17a6d6cc6592"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Roave/SecurityAdvisories/zipball/d072ce867ff2d00d8f611a1384c1896708d0befe",
-                "reference": "d072ce867ff2d00d8f611a1384c1896708d0befe",
+                "url": "https://api.github.com/repos/Roave/SecurityAdvisories/zipball/16e4afa70dbcbecaca57588db95f17a6d6cc6592",
+                "reference": "16e4afa70dbcbecaca57588db95f17a6d6cc6592",
                 "shasum": ""
             },
             "conflict": {
@@ -15580,7 +15580,7 @@
                 "maatwebsite/excel": ">=3.1.8,<3.1.70",
                 "macropay-solutions/laravel-crud-wizard-free": "<3.4.17",
                 "maestroerror/php-heic-to-jpg": "<1.0.5",
-                "magento/community-edition": "<2.4.6.0-patch13|>=2.4.7.0-beta1,<2.4.7.0-patch8|>=2.4.8.0-beta1,<2.4.8.0-patch3|>=2.4.9.0-alpha1,<2.4.9.0-alpha3|==2.4.9",
+                "magento/community-edition": "<=2.4.6.0-patch15|>=2.4.7.0-beta1,<=2.4.7.0-patch10|>=2.4.8.0-beta1,<=2.4.8.0-patch5|>=2.4.9.0-alpha1,<=2.4.9.0-beta1|==2.4.9",
                 "magento/core": "<=1.9.4.5",
                 "magento/magento1ce": "<1.9.4.3-dev",
                 "magento/magento1ee": ">=1,<1.14.4.3-dev",
@@ -16295,8 +16295,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-16T15:49:55+00:00",
-            "published-time": "2026-12-16T15:50:00+00:00"
+            "time": "2026-12-16T22:55:23+00:00",
+            "published-time": "2026-12-16T22:55:28+00:00"
         },
         {
             "name": "sebastian/cli-parser",

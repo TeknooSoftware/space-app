@@ -37,7 +37,7 @@
         "doctrine/mongodb-odm-bundle": "^5.6.2",
         "doctrine/persistence": "^4.2.1",
         "endroid/qr-code": "^6.4.0",
-        "guzzlehttp/guzzle": "^7.17.0||^8.8.0",
+        "guzzlehttp/guzzle": "^7.17.0||^8.8.1",
         "knpuniversity/oauth2-client-bundle": "^2.20.4",
         "illuminate/contracts": "^13.48.0",
         "illuminate/collections": "^13.48.0",
