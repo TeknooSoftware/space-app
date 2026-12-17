@@ -1,5 +1,25 @@
 # Teknoo Software - Space - Change Log
 
+## [2.7.4] - 2026-12-17
+### Stable Release
+
+#### Security
+- Update of Scheb 2FA to 8.10.0: `IS_AUTHENTICATED` is no longer granted while the two-factor authentication is in
+  progress (GHSA-mm2v-6mcw-h2p4), with other security fixes
+- Update of Guzzle to 8.8.1 (GHSA-jxpx-53gf-mvvw)
+- Update of Laminas Diactoros to 3.10.2 (GHSA-7g2x-rqrq-p53h)
+
+#### Fixes
+- API: when a project is updated, the fields of its Git repository and of its image registry that are not sent keep
+  their value. They were reset. To empty a field, send `""` or `null`
+- `make update` and `make dev-update` now update the dependencies: they only installed the locked versions
+
+#### Evolutions
+- Updated components
+  - East Common 4.13.1
+  - Guzzle PSR-7 3.7.0 and Illuminate 13.48.0
+  - KnpU OAuth2 Client Bundle 2.20.4
+
 ## [2.7.3] - 2026-12-16
 ### Stable Release
 
