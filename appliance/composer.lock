@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "79d0926c608fc9e9fadbdbe76788bb29",
+    "content-hash": "241d84629922c8bb00a17d875a515aee",
     "packages": [
         {
             "name": "bacon/bacon-qr-code",
@@ -675,16 +675,16 @@
         },
         {
             "name": "doctrine/mongodb-odm",
-            "version": "2.17.4",
+            "version": "2.17.5",
             "source": {
                 "type": "git",
                 "url": "https://github.com/doctrine/mongodb-odm.git",
-                "reference": "81f98861aecd8b78f22dfc159951091c3e275796"
+                "reference": "2f95a18734d8c93a22ed80705173508c5a3a8e15"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/doctrine/mongodb-odm/zipball/81f98861aecd8b78f22dfc159951091c3e275796",
-                "reference": "81f98861aecd8b78f22dfc159951091c3e275796",
+                "url": "https://api.github.com/repos/doctrine/mongodb-odm/zipball/2f95a18734d8c93a22ed80705173508c5a3a8e15",
+                "reference": "2f95a18734d8c93a22ed80705173508c5a3a8e15",
                 "shasum": ""
             },
             "require": {
@@ -782,7 +782,7 @@
             ],
             "support": {
                 "issues": "https://github.com/doctrine/mongodb-odm/issues",
-                "source": "https://github.com/doctrine/mongodb-odm/tree/2.17.4"
+                "source": "https://github.com/doctrine/mongodb-odm/tree/2.17.5"
             },
             "funding": [
                 {
@@ -798,21 +798,21 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-10-26T11:08:40+00:00",
-            "published-time": "2026-11-06T09:46:54+00:00"
+            "time": "2026-12-18T13:10:13+00:00",
+            "published-time": "2026-12-18T15:48:46+00:00"
         },
         {
             "name": "doctrine/mongodb-odm-bundle",
-            "version": "5.6.2",
+            "version": "5.6.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/doctrine/DoctrineMongoDBBundle.git",
-                "reference": "708d562b61e2d2516f23b8e9db25b9180dace3bc"
+                "reference": "d0b69b43e37f3cd957d7b2b5564f61a73d77ce25"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/doctrine/DoctrineMongoDBBundle/zipball/708d562b61e2d2516f23b8e9db25b9180dace3bc",
-                "reference": "708d562b61e2d2516f23b8e9db25b9180dace3bc",
+                "url": "https://api.github.com/repos/doctrine/DoctrineMongoDBBundle/zipball/d0b69b43e37f3cd957d7b2b5564f61a73d77ce25",
+                "reference": "d0b69b43e37f3cd957d7b2b5564f61a73d77ce25",
                 "shasum": ""
             },
             "require": {
@@ -885,10 +885,10 @@
             ],
             "support": {
                 "issues": "https://github.com/doctrine/DoctrineMongoDBBundle/issues",
-                "source": "https://github.com/doctrine/DoctrineMongoDBBundle/tree/5.6.2"
+                "source": "https://github.com/doctrine/DoctrineMongoDBBundle/tree/5.6.3"
             },
-            "time": "2026-12-01T09:26:34+00:00",
-            "published-time": "2026-12-11T19:20:38+00:00"
+            "time": "2026-12-18T15:44:31+00:00",
+            "published-time": "2026-12-18T15:45:13+00:00"
         },
         {
             "name": "doctrine/persistence",
