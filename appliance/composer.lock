@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "47521b869deb4b4a06a3403496b8fffc",
+    "content-hash": "ae7da0a97263cf6345d4695fea8a668f",
     "packages": [
         {
             "name": "bacon/bacon-qr-code",
@@ -12253,16 +12253,16 @@
         },
         {
             "name": "teknoo/east-paas",
-            "version": "5.11.10",
+            "version": "5.11.11",
             "source": {
                 "type": "git",
                 "url": "https://github.com/TeknooSoftware/east-paas.git",
-                "reference": "df83552f3a8bd1abafea06917e516db3788022c6"
+                "reference": "b9b14185ae0769fcb834527b39aa29eeb0ca052d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/TeknooSoftware/east-paas/zipball/df83552f3a8bd1abafea06917e516db3788022c6",
-                "reference": "df83552f3a8bd1abafea06917e516db3788022c6",
+                "url": "https://api.github.com/repos/TeknooSoftware/east-paas/zipball/b9b14185ae0769fcb834527b39aa29eeb0ca052d",
+                "reference": "b9b14185ae0769fcb834527b39aa29eeb0ca052d",
                 "shasum": ""
             },
             "require": {
@@ -12296,7 +12296,7 @@
                 "nikic/php-parser": "^5.7",
                 "php-http/discovery": "^1.20",
                 "php-http/mock-client": "^1.6.1",
-                "phpseclib/phpseclib": "^4",
+                "phpseclib/phpseclib": "^4.0.5",
                 "phpstan/extension-installer": "^1.4.3",
                 "phpstan/phpstan": "^2.2.14",
                 "phpunit/phpunit": "^13.0.1",
@@ -12409,8 +12409,8 @@
                     "type": "patreon"
                 }
             ],
-            "time": "2026-12-15T13:04:07+00:00",
-            "published-time": "2026-12-15T13:09:23+00:00"
+            "time": "2026-12-21T09:32:09+00:00",
+            "published-time": "2026-12-21T09:34:53+00:00"
         },
         {
             "name": "teknoo/east-paas-symfony",
@@ -14389,11 +14389,11 @@
         },
         {
             "name": "phpstan/phpstan",
-            "version": "2.4.0",
+            "version": "2.4.1",
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/phpstan/phpstan/zipball/ea68c21b4f16a6969196a8c663dcf58e7bae5504",
-                "reference": "ea68c21b4f16a6969196a8c663dcf58e7bae5504",
+                "url": "https://api.github.com/repos/phpstan/phpstan/zipball/bbf7021779e4d878e07921175373886dc8464944",
+                "reference": "bbf7021779e4d878e07921175373886dc8464944",
                 "shasum": ""
             },
             "require": {
@@ -14449,8 +14449,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-04T09:27:29+00:00",
-            "published-time": "2026-12-04T09:28:08+00:00"
+            "time": "2026-12-21T22:18:31+00:00",
+            "published-time": "2026-12-21T22:18:53+00:00"
         },
         {
             "name": "phpstan/phpstan-symfony",
@@ -15009,12 +15009,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/Roave/SecurityAdvisories.git",
-                "reference": "eff7bbffd8dd73f42a5756fb72c3716a1cfa001c"
+                "reference": "56bdbca6ed7eb103a389205297070c386b3a8e57"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Roave/SecurityAdvisories/zipball/eff7bbffd8dd73f42a5756fb72c3716a1cfa001c",
-                "reference": "eff7bbffd8dd73f42a5756fb72c3716a1cfa001c",
+                "url": "https://api.github.com/repos/Roave/SecurityAdvisories/zipball/56bdbca6ed7eb103a389205297070c386b3a8e57",
+                "reference": "56bdbca6ed7eb103a389205297070c386b3a8e57",
                 "shasum": ""
             },
             "conflict": {
@@ -16085,7 +16085,7 @@
                 "twig/html-extra": ">=3.12,<3.31.1",
                 "twig/intl-extra": "<3.26",
                 "twig/markdown-extra": "<3.31.1",
-                "twig/twig": "<3.31.1",
+                "twig/twig": "<3.32.1",
                 "typicms/core": "<12.0.5|>=13,<13.0.9|>=14,<14.0.27|>=15,<15.0.29|>=16,<16.1.7",
                 "typo3/cms": "<9.5.29|>=10,<10.4.35|>=11,<11.5.23|>=12,<12.2",
                 "typo3/cms-backend": "<10.4.63|>=11,<11.5.57|>=12,<12.4.52|>=13,<13.4.42|>=14,<14.3.14",
@@ -16297,8 +16297,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-19T15:24:47+00:00",
-            "published-time": "2026-12-19T15:24:52+00:00"
+            "time": "2026-12-21T12:38:18+00:00",
+            "published-time": "2026-12-21T12:38:22+00:00"
         },
         {
             "name": "sebastian/cli-parser",
