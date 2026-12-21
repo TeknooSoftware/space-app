@@ -1,5 +1,22 @@
 # Teknoo Software - Space - Change Log
 
+## [2.7.5] - 2026-12-21
+### Stable Release
+
+#### Security
+- Update of Twig to 3.32.1: fixes of the sandbox mode, and of the `autoescape` strategy in macros and `embed` tags
+  (CVE-2026-156285, CVE-2026-156286, CVE-2026-156287, CVE-2026-156288)
+- Update of phpseclib to 4.0.5 (GHSA-r4vx-8c4x-f5m8, GHSA-3c9g-3m49-9wp6, GHSA-v9pj-8jqg-p4f2, GHSA-mh3j-5pvc-v99p,
+  GHSA-h45f-634f-m67v)
+
+#### Evolutions
+- Updated components
+  - East Common 4.14.0
+  - Doctrine MongoDB ODM 2.17.5 and Doctrine MongoDB ODM Bundle 5.6.3
+  - PHP-DI 7.1.2, Scheb 2FA 8.11.0 and Twig Extra Bundle 3.32.0
+- Updated development tools
+  - PHP Code Coverage 14.6.4, `sebastian/diff` 9.0.2 and `staabm/side-effects-detector` 1.0.6
+
 ## [2.7.4] - 2026-12-17
 ### Stable Release
 
