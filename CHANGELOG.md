@@ -1,5 +1,22 @@
 # Teknoo Software - Space - Change Log
 
+## [2.7.6] - 2026-12-25
+### Stable Release
+
+#### Security
+- Update of PKI Framework to 1.7.0, used by the passkeys (GHSA-p4fv-3wh4-fgcj)
+
+#### Evolutions
+- Updated components
+  - East PaaS 5.11.11
+  - Guzzle Promises 3.2.1, Guzzle PSR-7 3.8.0 and Illuminate 13.49.0
+  - PHP-HTTP Client Common 2.8.0 and PHP-HTTP Discovery 1.22.0
+  - `web-auth/webauthn-lib` 5.4.1, `web-auth/cose-lib` 4.9.1, CBOR PHP 3.5.1 and AES Key Wrap 7.0.2
+  - OTPHP 11.6.1
+- Updated development tools
+  - PHPUnit 13.5.6 with PHP Code Coverage 14.7.2 and `sebastian/global-state` 9.0.3
+  - PHPStan 2.4.1
+
 ## [2.7.5] - 2026-12-21
 ### Stable Release
 
