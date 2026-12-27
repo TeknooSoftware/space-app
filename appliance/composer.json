@@ -112,7 +112,7 @@
         "twig/extra-bundle": "^3.32.0",
         "twig/inky-extra": "^3.26",
         "twig/twig": "^3.32.1",
-        "web-auth/webauthn-lib": "^5.4.1"
+        "web-auth/webauthn-lib": "^5.4.2"
     },
     "require-dev": {
         "behat/behat": "^4.1.1",
