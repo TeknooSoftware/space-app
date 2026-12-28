@@ -1,5 +1,22 @@
 # Teknoo Software - Space - Change Log
 
+## [2.7.7] - 2026-12-29
+### Stable Release
+
+#### Security
+- Update of Email Validator to 4.0.7: SMTP command injection and quadratic CPU use (GHSA-gqww-hx7q-rvqm,
+  GHSA-8fc8-4g95-gg3h)
+- Update of PHP-HTTP Client Common to 2.8.1 and PHP-HTTP Message to 1.17.0: cookies of unrelated domains are no longer
+  accepted or sent (GHSA-c864-42vw-6fh2, GHSA-3586-q26c-8wh6)
+- Update of Masterminds HTML5 to 2.15.1, used by the tests (GHSA-c8mh-53w2-xfxq, GHSA-87m3-7x6p-7883,
+  GHSA-qx53-78cf-2vg2)
+
+#### Evolutions
+- Updated components
+  - Doctrine MongoDB ODM 2.18.0 and Doctrine MongoDB ODM Bundle 5.7.0
+  - Guzzle 8.9.1 and Guzzle Promises 3.3.0
+  - `phpdocumentor/type-resolver` 2.1.1 and `web-auth/webauthn-lib` 5.4.2
+
 ## [2.7.6] - 2026-12-25
 ### Stable Release
 
