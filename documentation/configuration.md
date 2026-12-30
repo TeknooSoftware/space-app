@@ -324,17 +324,6 @@ HTTPS and the domain of Space. Read by the web process only.
 SPACE_PASSKEY_RP_ID=space.example.com
 ```
 
-#### SPACE_PASSKEY_RP_NAME
-
-- **Type**: String
-- **Optional**: Yes
-- **Default**: `Teknoo Space`
-- **Description**: Name of Space given to the authenticators. Some of them show it beside the passkey
-
-```bash
-SPACE_PASSKEY_RP_NAME="Teknoo Space"
-```
-
 #### SPACE_PASSKEY_ALLOWED_ORIGINS
 
 - **Type**: String (origins, comma separated)

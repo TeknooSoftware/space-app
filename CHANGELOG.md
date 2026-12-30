@@ -1,5 +1,17 @@
 # Teknoo Software - Space - Change Log
 
+## [2.7.8] - 2026-12-30
+### Stable Release
+
+#### Evolutions
+- The env var `SPACE_PASSKEY_RP_NAME` is no longer used: the authenticators receive the domain of Space
+  (`SPACE_PASSKEY_RP_ID`) in its place. It can be removed once this version is deployed
+- Updated components
+  - East Common 4.14.1 and `web-auth/webauthn-lib` 6.0.0
+  - Illuminate 13.50.0, League OAuth2 Client 2.10.1, OTPHP 11.6.2 and PHP-DI 7.1.3
+- Updated development tools
+  - PHPUnit 13.5.7 with PHP Code Coverage 14.7.3
+
 ## [2.7.7] - 2026-12-29
 ### Stable Release
 

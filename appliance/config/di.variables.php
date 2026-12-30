@@ -48,7 +48,6 @@ return [
 
     //Passkeys (WebAuthn): disabled when the relying party id is empty
     'teknoo.east.common.passkeys.rp_id' => env('SPACE_PASSKEY_RP_ID', ''),
-    'teknoo.east.common.passkeys.rp_name' => env('SPACE_PASSKEY_RP_NAME', 'Teknoo Space'),
     'teknoo.east.common.passkeys.allowed_origins' => static function (): ArrayObject {
         $origins = [];
         foreach (explode(',', (string) ($_ENV['SPACE_PASSKEY_ALLOWED_ORIGINS'] ?? '')) as $origin) {
