@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "950296aa9ce5b9a2dd3ec6c3cce94808",
+    "content-hash": "f3dd2664e5af5d28e5cf67f27a76961a",
     "packages": [
         {
             "name": "bacon/bacon-qr-code",
@@ -1061,16 +1061,16 @@
         },
         {
             "name": "endroid/qr-code",
-            "version": "6.4.3",
+            "version": "6.4.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/endroid/qr-code.git",
-                "reference": "53cc4d532f954c9bf64885c0eda73993125a48c4"
+                "reference": "669921eff24488880384416ccab6f9248333c94e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/endroid/qr-code/zipball/53cc4d532f954c9bf64885c0eda73993125a48c4",
-                "reference": "53cc4d532f954c9bf64885c0eda73993125a48c4",
+                "url": "https://api.github.com/repos/endroid/qr-code/zipball/669921eff24488880384416ccab6f9248333c94e",
+                "reference": "669921eff24488880384416ccab6f9248333c94e",
                 "shasum": ""
             },
             "require": {
@@ -1121,7 +1121,7 @@
             ],
             "support": {
                 "issues": "https://github.com/endroid/qr-code/issues",
-                "source": "https://github.com/endroid/qr-code/tree/6.4.3"
+                "source": "https://github.com/endroid/qr-code/tree/6.4.4"
             },
             "funding": [
                 {
@@ -1129,8 +1129,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2027-01-01T10:21:57+00:00",
-            "published-time": "2027-01-01T10:22:05+00:00"
+            "time": "2027-01-01T19:07:43+00:00",
+            "published-time": "2027-01-01T19:14:27+00:00"
         },
         {
             "name": "friendsofphp/proxy-manager-lts",
@@ -12076,16 +12076,16 @@
         },
         {
             "name": "teknoo/east-foundation",
-            "version": "9.6.1",
+            "version": "9.6.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/TeknooSoftware/east-foundation.git",
-                "reference": "72eba30f012784688b3bf542bf89e586b1da2564"
+                "reference": "912cc25a42f2a42d676a6b5375bdc68247732279"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/TeknooSoftware/east-foundation/zipball/72eba30f012784688b3bf542bf89e586b1da2564",
-                "reference": "72eba30f012784688b3bf542bf89e586b1da2564",
+                "url": "https://api.github.com/repos/TeknooSoftware/east-foundation/zipball/912cc25a42f2a42d676a6b5375bdc68247732279",
+                "reference": "912cc25a42f2a42d676a6b5375bdc68247732279",
                 "shasum": ""
             },
             "require": {
@@ -12177,21 +12177,21 @@
                     "type": "patreon"
                 }
             ],
-            "time": "2026-12-16T13:45:19+00:00",
-            "published-time": "2026-12-16T13:57:46+00:00"
+            "time": "2027-01-01T20:29:20+00:00",
+            "published-time": "2027-01-01T20:30:32+00:00"
         },
         {
             "name": "teknoo/east-foundation-symfony",
-            "version": "9.6.1",
+            "version": "9.6.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/TeknooSoftware/east-foundation-symfony.git",
-                "reference": "3ef5f10442b4ea1ef04a68e6b25a317699ab2a38"
+                "reference": "fec5ceba4ecf6e26ede1f873ece07ee447e1f3ba"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/TeknooSoftware/east-foundation-symfony/zipball/3ef5f10442b4ea1ef04a68e6b25a317699ab2a38",
-                "reference": "3ef5f10442b4ea1ef04a68e6b25a317699ab2a38",
+                "url": "https://api.github.com/repos/TeknooSoftware/east-foundation-symfony/zipball/fec5ceba4ecf6e26ede1f873ece07ee447e1f3ba",
+                "reference": "fec5ceba4ecf6e26ede1f873ece07ee447e1f3ba",
                 "shasum": ""
             },
             "require": {
@@ -12207,7 +12207,7 @@
                 "symfony/serializer": "^6.4.24||^7.4||^8.1",
                 "symfony/yaml": "^6.4.24||^7.4||^8.1",
                 "teknoo/bridge-phpdi-symfony": "^7.1.2",
-                "teknoo/east-foundation": "^9.6.1",
+                "teknoo/east-foundation": "^9.6.2",
                 "teknoo/immutable": "^3.0.22",
                 "teknoo/recipe": "^7.2.2",
                 "teknoo/states": "^7.1.2"
@@ -12256,8 +12256,8 @@
                     "type": "patreon"
                 }
             ],
-            "time": "2026-12-16T13:53:13+00:00",
-            "published-time": "2026-12-16T13:53:32+00:00"
+            "time": "2027-01-01T20:31:34+00:00",
+            "published-time": "2027-01-01T20:31:56+00:00"
         },
         {
             "name": "teknoo/east-paas",
